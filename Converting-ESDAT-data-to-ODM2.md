@@ -104,7 +104,7 @@ Set ODM2Core.FeatureActions.ActionID = Actions.ActionID
 Results for Sensor-Based Data
 
 Set ODM2Core.Results.ResultID = 
-Set ODM2Core.Results.ResultUUID = SampleC
+Set ODM2Core.Results.ResultUUID = SampleCode
 Set ODM2Core.Results.FeatureActionID = 
 Set ODM2Core.Results.ResultTypeCV = 
 Set ODM2Core.Results.VariableID = 
@@ -115,10 +115,16 @@ Set ODM2Core.Results.ResultDateTime =
 Set ODM2Core.Results.ValidDateTime = NULL
 Set ODM2Core.Results.ValidDateTimeUTCOffset = NULL
 Set ODM2Core.Results.StatusCV = 
-Set ODM2Core.Results.SampledMediumCV = 
+Set ODM2Core.Results.SampledMediumCV = Matrix_Type
 Set ODM2Core.Results.ValueCount = 
 Set ODM2Core.Results.IntendedObservationSpacing = 
 
+Result Extensions
+
+Set ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID =   
+Set ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID =  
+Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID =  
+Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue =  Lab_Sample_ID , Lab_Report_Number, Sample_Type
 
 SamplingFeatures and Specimens
 
