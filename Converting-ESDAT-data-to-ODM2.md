@@ -12,7 +12,7 @@ ODM2ExtensionProperties
 ODM2SamplingFeatures
 ODM2Results
 ODM2Annotations
-ODM2CV (or it will when we implement it)
+ODM2CV 
 
 ### Sample File:
 
@@ -36,10 +36,7 @@ Set ODM2SamplingFeatures.Sites.Longitude =
 Set ODM2SamplingFeatures.Sites.LatLongDatumID = 
 
 
-Set ODM2Core.Units.UnitsID = 
-Set ODM2Core.Units.UnitsTypeCV = e
-Set ODM2Core.Units.UnitsAbbreviation = 
-Set ODM2Core.Units.UnitsName = 
+
 
 
 Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
@@ -70,11 +67,11 @@ Set ODM2.Methods.OrganizationID =
 Organizations
 
 Set ODM2Core.Organizations.OrganizationID = Identity
-Set ODM2Core.Organizations.OrganizationTypeCV = 'AnalyticalLaboratory'
-Set ODM2Core.Organizations.OrganizationCode = 'Maxxam'
+Set ODM2Core.Organizations.OrganizationTypeCV = 'Company'
+Set ODM2Core.Organizations.OrganizationCode = First 3 letters of Org Name
 Set ODM2Core.Organization.OrganizationName = Lab_Name
-Set ODM2Core.Organization.OrganizationDescription = 'An analytical laboratory'
-Set ODM2Core.Organization.OrganizationLink = 'www.maxxam.ca'
+Set ODM2Core.Organization.OrganizationDescription = 'A company providing field crew'
+Set ODM2Core.Organization.OrganizationLink = 'www.hatfieldgroup.ca' or other
 Set ODM2Core.Organization.ParentOrganizationID = NULL
 
 Methods
@@ -105,25 +102,26 @@ Set ODM2Core.Affiliations.PrimaryAddress =
 Set ODM2Core.Affiliations.PersonLink = 
 
 
+Set ODM2.Actions.ActionID = identity
+Set ODM2.Actions.ActionTypeCV = 'Instrument Deployment'
+Set ODM2.Actions.BeginDateTime = ??
+Set ODM2.Actions.EndDateTime = Sampled_Date_Time
+Set ODM2.Actions.EndDateTimeUTCOffset = NULL
+Set ODM2.Actions.ActionDescription = 'Sample collection'
+Set ODM2.Actions.ActionFileLink = NULL
 
-Set ODM2.Actions.ActionID = O
-Set ODM2.Actions.ActionTypeCV =
-Set ODM2.Actions.BeginDateTime = 
-Set ODM2.Actions.EndDateTime = 
-Set ODM2.Actions.ActionDescription = 
-Set ODM2.Actions.ActionFileLink = 
-Set ODM2.ActionBy.ActionID = 
-Set ODM2.ActionBy.AffiliationID = 
-Set ODM2.ActionBy.IsActionLead = 
-Set ODM2.ActionBy.RoleDescription = 
+Set ODM2.ActionBy.ActionID = Actions.ActionID
+Set ODM2.ActionBy.AffiliationID = People.PersonID
+Set ODM2.ActionBy.IsActionLead = true/false
+Set ODM2.ActionBy.RoleDescription = 'Field Technician'
 
-Set ODM2Core.FeatureActions.SamplingFeatureID = 
-Set ODM2Core.FeatureActions.ActionID = 
+Set ODM2Core.FeatureActions.SamplingFeatureID = SamplingFeatures.SamplingFeatureUUID
+Set ODM2Core.FeatureActions.ActionID = Actions.ActionID
 
 Results for Sensor-Based Data
 
 Set ODM2Core.Results.ResultID = 
-Set ODM2Core.Results.ResultUUID =
+Set ODM2Core.Results.ResultUUID = SampleC
 Set ODM2Core.Results.FeatureActionID = 
 Set ODM2Core.Results.ResultTypeCV = 
 Set ODM2Core.Results.VariableID = 
@@ -289,3 +287,8 @@ Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID =
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
 
 ### Chemistry File:
+
+Set ODM2Core.Units.UnitsID = 
+Set ODM2Core.Units.UnitsTypeCV = 
+Set ODM2Core.Units.UnitsAbbreviation = 
+Set ODM2Core.Units.UnitsName = 
