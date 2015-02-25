@@ -1,6 +1,6 @@
 This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema. 
 
-The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample as a whole, whereas the chemistry file includes the various analytes.
+The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory.
 
 Required ODM2 Schemas
 
@@ -20,11 +20,11 @@ Adding records to ODM2Core.SamplingFeatures:
 
 Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID
 Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'
-Set ODM2Core.SamplingFeatures.SamplingFeatureCode = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureName = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = 
-Set ODM2Core.SamplingFeatures.FeatureGeometry = null
+Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'
+Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL
+Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL
+Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL
+Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL
 Set ODM2Core.SamplingFeatures.Elevation_m = Depth
 Set ODM2Core.SamplingFeautres.ElevationDatumCV = null
 
@@ -69,19 +69,15 @@ Set ODM2.Methods.OrganizationID =
 
 Organizations
 
-Set ODM2Core.Organizations.OrganizationID = 
-Set ODM2Core.Organizations.OrganizationTypeCV = 
-Set ODM2Core.Organizations.OrganizationCode = 
-Set ODM2Core.Organization.OrganizationName = 
-Set ODM2Core.Organization.OrganizationDescription = 
-Set ODM2Core.Organization.OrganizationLink = 
-Set ODM2Core.Organization.ParentOrganizationID = 
-Set ODM2.Organizations.OrganizationTypeCV = 'Analytical Laboratory'
-Set ODM2.Organizations.OrganizationCode = 
-Set ODM2.Organizations.OrganizationName = 
-Set ODM2.Organizations.OrganizationDescription = 
-Set ODM2.Organizations.OrganizationLink = NULL 
-Set ODM2.Organizations.ParentOrganizationID = 
+Set ODM2Core.Organizations.OrganizationID = Identity
+Set ODM2Core.Organizations.OrganizationTypeCV = 'AnalyticalLaboratory'
+Set ODM2Core.Organizations.OrganizationCode = 'Maxxam'
+Set ODM2Core.Organization.OrganizationName = Lab_Name
+Set ODM2Core.Organization.OrganizationDescription = 'An analytical laboratory'
+Set ODM2Core.Organization.OrganizationLink = 'www.maxxam.ca'
+Set ODM2Core.Organization.ParentOrganizationID = NULL
+
+Methods
 
 Set ODM2.Methods.MethodID = 
 Set ODM2.Methods.MethodTypeCV = 
@@ -292,3 +288,4 @@ Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
 
+### Chemistry File:
