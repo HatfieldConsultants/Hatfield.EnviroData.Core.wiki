@@ -243,61 +243,52 @@ The "Sample collection" Activities are related to the "Sample analysis" Actions 
 
 Note: @MaxActionID and @SampleCount have to be calculated before either of the "Sample collection" or "Sample analysis" Actions are created in the database.
 
-Set ODM2Core.RelatedActions.ActionID = ODM1.Samples.SampleID + @MaxActionID - the "Sample collection" Action
-Set ODM2Core.RelatedActions.RelationshipTypeCV = 'isSampleCollectionFor' - this is supposed to be a CV, but I just made it up for now. The term I used asserts that the Action recorded by ActionID (the "Sample collection" Action) *isSampleCollectionFor** the Action recorded in RelatedActionID (the "Sample analysis" Action).
-Set ODM2Core.RelatedActions.RelatedActionID = ODM1.Samples.SampleID + @MaxActionID + @SampleCount - the "Sample analysis" Action
+Set ODM2Core.RelatedActions.ActionID = 
+Set ODM2Core.RelatedActions.RelationshipTypeCV = 
+Set ODM2Core.RelatedActions.RelatedActionID = 
+
 MeasurementResults for Sample-based Results
 
 Add the records for each Measurement Result to the MeasurementResults table.
 
-Set ODM2Results.MeasurementResults.ResultID = @MaxResultID + ODM1.DataValues.ValueID
+Set ODM2Results.MeasurementResults.ResultID = 
 Set ODM2Results.MeasurementResults.XLocation = NULL
 Set ODM2Results.MeasurementResults.XLocationUnitsID = NULL
 Set ODM2Results.MeasurementResults.YLocation = NULL
 Set ODM2Results.MeasurementResults.YLocationUnitsID = NULL
-Set ODM2Results.MeasurementResults.ZLocation = ODM1.DataValues.OffsetValue
-Set ODM2Results.MeasurementResults.ZLocationUnitsID = ODM1.OffsetTypes.OffsetUnitsID
-Set ODM2Results.MeasurementResults.SpatialReferenceID = ODM2SamplingFeatures.SpatialReferences.SpatialReferenceID - Here I have to get the SpatialReferenceID for the ODM1 OffsetTypes that I added to ODM2 as SpatialReferences
-Set ODM2Results.MeasurementResults.CensorCodeCV = ODM1.DataValues.CensorCode
+Set ODM2Results.MeasurementResults.ZLocation = 
+Set ODM2Results.MeasurementResults.ZLocationUnitsID = 
+Set ODM2Results.MeasurementResults.SpatialReferenceID = 
+Set ODM2Results.MeasurementResults.CensorCodeCV =
 Set ODM2Results.MeasurementResults.QualityCodeCV = NULL
-Set ODM2Results.MeasurementResults.AggregationStatisticCV = ODM1.Variables.DataType
-Set ODM2Results.MeasurementResults.TimeAggregationInterval = ODM1.SeriesCatalog.TimeSupport
-Set ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = ODM1.SeriesCatalog.TimeUnitsName
-NOTE: I handled the ODM1 Offset the same as for TimeSeries Results. See the notes above about potential problems.
+Set ODM2Results.MeasurementResults.AggregationStatisticCV = 
+Set ODM2Results.MeasurementResults.TimeAggregationInterval = 
+Set ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = 
 
 MeasurementResultValues for Sample-based Results
 
 Add the DataValues from the Sample-based data in ODM1 to ODM2 as ResultValues.
 
-Set ODM2Results.MeasurementResultValues.ValueID = ODM1.DataValues.ValueID
-Set ODM2Results.MeasurementResultValues.ResultID = @MaxResultID + ODM1.DataValues.ValueID
-Set ODM2Results.ResultValues.DataValue = ODM1.DataValues.DataValue
-Set ODM2Results.ResultValues.ValueDateTime = ODM1.DataValues.LocalDateTime
-Set ODM2Results.ResultValues.ValueDateTimeUTCOffset = ODM1.DataValues.UTCOffset
-Annotations for ResultValues
+Set ODM2Results.MeasurementResultValues.ValueID = 
+Set ODM2Results.MeasurementResultValues.ResultID = 
+Set ODM2Results.ResultValues.DataValue = 
+Set ODM2Results.ResultValues.ValueDateTime =
+Set ODM2Results.ResultValues.ValueDateTimeUTCOffset = 
 
-I need to add the DataValue Qualifiers from ODM1 to ODM2. DataValue Qualifiers were the only types of Annotations supported by ODM1.
+Annotations for ResultValues
 
 Adding records to the ODM2Annotations.Annotations table:
 
-Set ODM2Annotations.Annotations.AnnotationID = ODM1.Qualifiers.QualifierID - I can do this because DataValue Qualifiers are the only Annotations in ODM1
-Set ODM2Annotations.Annotations.AnnotationTypeCV = 'Data Value Qualifier' - this needs to eventually conform to a CV
-Set ODM2Annotations.Annotations.AnnotationCode = ODM1.Qualifiers.QualifierCode
-Set ODM2Annotations.Annotations.AnnotationText = ODM1.Qualifiers.QualifierDescription - had to truncate this to 500 characters to match ODM2 schema. ODM1 allowed more characters.
-Set ODM2Annotations.Annotations.AnnotationDateTime = NULL - I really don't know anything about when these annotations were applied
+Set ODM2Annotations.Annotations.AnnotationID = 
+Set ODM2Annotations.Annotations.AnnotationTypeCV = 
+Set ODM2Annotations.Annotations.AnnotationCode = 
+Set ODM2Annotations.Annotations.AnnotationText =
+Set ODM2Annotations.Annotations.AnnotationDateTime = NULL 
 Set ODM2Annotations.Annotations.AnnotationUTCOffset = NULL
 Set ODM2Annotations.Annotations.AnnotatorID = NULL
-Adding records to the ODM2Annotations.TimeSeriesResultValueAnnotations table:
 
-Set ODM2Annotations.TimeSeriesResultValueAnnotations.ValueID = ODM1.DataValues.ValueID - I can do this because I preserved the ValueIDs when I moved the data across
-Set ODM2Annotations.TimeSeriesResultValueAnnotations.AnnotationID = ODM1.DataValues.QualifierID - I can do this because I used the QualifierIDs from ODM1 as the AnnotationIDs in ODM2
 Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
-Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = ODM1.DataValues.ValueID - I can do this because I preserved the ValueIDs when I moved the data across
-Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = ODM1.DataValues.QualifierID - I can do this because I used the QualifierIDs from ODM1 as the AnnotationIDs in ODM2
-(0 Records added to ODM2Annotations.MeasurementResultValueAnnotations)
+Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
+Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
 
-TODO:
-
-Modify some fields that should conform to CVs to use accepted CV values.
-Status 
