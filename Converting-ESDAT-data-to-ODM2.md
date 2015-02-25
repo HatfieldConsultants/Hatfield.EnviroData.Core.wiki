@@ -29,30 +29,13 @@ Set ODM2Core.SamplingFeatures.Elevation_m = Depth
 Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
 
 
-Set ODM2SamplingFeatures.Sites.SamplingFeautureID = 
-Set ODM2SamplingFeatures.Sites.SiteTypeCV = 
-Set ODM2SamplingFeatures.Sites.Latitude = 
-Set ODM2SamplingFeatures.Sites.Longitude = 
-Set ODM2SamplingFeatures.Sites.LatLongDatumID = 
+Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
+Set ODM2SamplingFeatures.Sites.SiteTypeCV =   
+Set ODM2SamplingFeatures.Sites.Latitude =   
+Set ODM2SamplingFeatures.Sites.Longitude =   
+Set ODM2SamplingFeatures.Sites.LatLongDatumID =   
 
 
-
-
-
-Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
-Set ODM2Core.ProcessingLevels.ProcessingLevelCode = 
-Set ODM2Core.ProcessingLevels.Definition = 
-Set ODM2Core.ProcessingLevels.Explanation = 
-
-Variables
-
-Set ODM2Core.Variables.VariableID = 
-Set ODM2Core.Variables.VariableTypeCV = 
-Set ODM2Core.Variables.VariableCode = 
-Set ODM2Core.Variables.VaribleNameCV = 
-Set ODM2Core.Variables.VariableDefinition = 
-Set ODM2Core.Variables.SpeciationCV = 
-Set ODM2Core.Variables.NoDataValue = 
 
 Methods
 
@@ -76,11 +59,11 @@ Set ODM2Core.Organization.ParentOrganizationID = NULL
 
 Methods
 
-Set ODM2.Methods.MethodID = 
-Set ODM2.Methods.MethodTypeCV = 
-Set ODM2.Methods.MethodCode =
-Set ODM2.Methods.MethodName =
-Set ODM2.Methods.MethodDescription = 
+Set ODM2.Methods.MethodID = identity
+Set ODM2.Methods.MethodTypeCV = 'Observation'
+Set ODM2.Methods.MethodCode = ''
+Set ODM2.Methods.MethodName = ''
+Set ODM2.Methods.MethodDescription = NULL
 Set ODM2.Methods.MethodLink = 
 Set ODM2.Methods.OrganizationID = 
 
@@ -288,7 +271,22 @@ Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID =
 
 ### Chemistry File:
 
-Set ODM2Core.Units.UnitsID = 
-Set ODM2Core.Units.UnitsTypeCV = 
-Set ODM2Core.Units.UnitsAbbreviation = 
-Set ODM2Core.Units.UnitsName = 
+Set ODM2Core.Units.UnitsID =   
+Set ODM2Core.Units.UnitsTypeCV =   
+Set ODM2Core.Units.UnitsAbbreviation =   
+Set ODM2Core.Units.UnitsName =   
+
+Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
+Set ODM2Core.ProcessingLevels.ProcessingLevelCode = 
+Set ODM2Core.ProcessingLevels.Definition = 
+Set ODM2Core.ProcessingLevels.Explanation = 
+
+Variables
+
+Set ODM2Core.Variables.VariableID =   
+Set ODM2Core.Variables.VariableTypeCV =   
+Set ODM2Core.Variables.VariableCode =   
+Set ODM2Core.Variables.VaribleNameCV =   
+Set ODM2Core.Variables.VariableDefinition =  
+Set ODM2Core.Variables.SpeciationCV =   
+Set ODM2Core.Variables.NoDataValue =   
