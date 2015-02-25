@@ -29,6 +29,8 @@ Set ODM2Core.SamplingFeatures.Elevation_m = Depth
 Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
 
 
+Sites
+
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
 Set ODM2SamplingFeatures.Sites.SiteTypeCV =   
 Set ODM2SamplingFeatures.Sites.Latitude =   
@@ -46,6 +48,7 @@ Set ODM2.Methods.MethodName =
 Set ODM2.Methods.MethodDescription = 
 Set ODM2.Methods.MethodLink =
 Set ODM2.Methods.OrganizationID = 
+
 
 Organizations
 
@@ -98,10 +101,12 @@ Set ODM2.ActionBy.AffiliationID = People.PersonID
 Set ODM2.ActionBy.IsActionLead = true/false
 Set ODM2.ActionBy.RoleDescription = 'Field Technician'
 
+Feature Actions
+
 Set ODM2Core.FeatureActions.SamplingFeatureID = SamplingFeatures.SamplingFeatureUUID
 Set ODM2Core.FeatureActions.ActionID = Actions.ActionID
 
-Results for Sensor-Based Data
+Results 
 
 Set ODM2Core.Results.ResultID = 
 Set ODM2Core.Results.ResultUUID = SampleCode
@@ -126,6 +131,47 @@ Set ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID =
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID =  
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue =  Lab_Sample_ID , Lab_Report_Number, Sample_Type
 
+Result Annotations
+
+Set Annotations.ResultAnnotations.BridgeID =  
+Set Annotations.ResultAnnotations.ResultID =  
+Set Annotations.ResultAnnotations.AnnotationID =  
+Set Annotations.ResultAnnotations.BeginDateTime =  
+Set Annotations.ResultAnnotations.EndDateTime =  
+
+Set Annotations.Annotations.AnnotationID =  
+Set Annotations.Annotations.AnnotationTypeCV =  
+Set Annotations.Annotations.AnnotationCode =  
+Set Annotations.Annotations.AnnotationText = Lab_Comments  
+Set Annotations.Annotations.AnnotationDateTime =  `
+Set Annotations.Annotations.AnnotationUTCOffset =  
+Set Annotations.Annotations.AnnotatorID =  
+Set Annotations.Annotations.CitationID =  
+ 
+
+
+### Chemistry File:
+
+Set ODM2Core.Units.UnitsID =   
+Set ODM2Core.Units.UnitsTypeCV =   Result_Unit
+Set ODM2Core.Units.UnitsAbbreviation =   
+Set ODM2Core.Units.UnitsName =   
+
+Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
+Set ODM2Core.ProcessingLevels.ProcessingLevelCode = 
+Set ODM2Core.ProcessingLevels.Definition = 
+Set ODM2Core.ProcessingLevels.Explanation = 
+
+Variables
+
+Set ODM2Core.Variables.VariableID =   
+Set ODM2Core.Variables.VariableTypeCV =   
+Set ODM2Core.Variables.VariableCode =   
+Set ODM2Core.Variables.VaribleNameCV =   
+Set ODM2Core.Variables.VariableDefinition =  
+Set ODM2Core.Variables.SpeciationCV =   
+Set ODM2Core.Variables.NoDataValue =   
+
 SamplingFeatures and Specimens
 
 Set ODM2Core.SamplingFeatures.SamplingFeatureID = 
@@ -142,7 +188,7 @@ Specimens in ODM2SamplingFeatures.Specimens:
 Set ODM2SamplingFeatures.Specimens.SamplingFeatureID = 
 Set ODM2SamplingFeatures.Specimens.SpecimenTypeCV = 
 Set ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
-Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen = 
+Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
 
 Specimens in ODM2SamplingFeatures.RelatedFeatures:
 
@@ -274,25 +320,3 @@ Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
-
-### Chemistry File:
-
-Set ODM2Core.Units.UnitsID =   
-Set ODM2Core.Units.UnitsTypeCV =   
-Set ODM2Core.Units.UnitsAbbreviation =   
-Set ODM2Core.Units.UnitsName =   
-
-Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
-Set ODM2Core.ProcessingLevels.ProcessingLevelCode = 
-Set ODM2Core.ProcessingLevels.Definition = 
-Set ODM2Core.ProcessingLevels.Explanation = 
-
-Variables
-
-Set ODM2Core.Variables.VariableID =   
-Set ODM2Core.Variables.VariableTypeCV =   
-Set ODM2Core.Variables.VariableCode =   
-Set ODM2Core.Variables.VaribleNameCV =   
-Set ODM2Core.Variables.VariableDefinition =  
-Set ODM2Core.Variables.SpeciationCV =   
-Set ODM2Core.Variables.NoDataValue =   
