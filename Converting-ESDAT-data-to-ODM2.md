@@ -18,15 +18,15 @@ ODM2CV
 
 Adding records to ODM2Core.SamplingFeatures:
 
-Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID
-Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'
-Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'
-Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL
-Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL
-Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL
-Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL
-Set ODM2Core.SamplingFeatures.Elevation_m = Depth
-Set ODM2Core.SamplingFeautres.ElevationDatumCV = null
+Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID  
+Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'  
+Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'  
+Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL  
+Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL  
+Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL  
+Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL  
+Set ODM2Core.SamplingFeatures.Elevation_m = Depth  
+Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
 
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID = 
