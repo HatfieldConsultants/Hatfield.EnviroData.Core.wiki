@@ -53,8 +53,9 @@ Set ODM2SamplingFeatures.Sites.LatLongDatumID =
 
 ## Methods
 
-Set ODM2.Methods.MethodID = identity
-Set ODM2.Methods.MethodTypeCV:  
+ODM2.Methods.MethodID:  
+- identity
+ODM2.Methods.MethodTypeCV:  
 - 'Observation' when making a site visit (sample file), 'SpecimenAnalysis' when the lab analyses a sample (chemistry file)  
 Set ODM2.Methods.MethodCode:  
 - ''
@@ -67,22 +68,22 @@ Set ODM2.Methods.MethodLink:
 Set ODM2.Methods.OrganizationID:
 - Organizations.OrganizationID (First the Organization responsible for the sample collection, i.e. Hatfield, and then the lab performing the analysis i.e. Maxxam)  
 
-Set ODM2.Methods.MethodID = identity
-Set ODM2.Methods.MethodTypeCV = 'SpecimenAnalysis'
-Set ODM2.Methods.MethodCode = ''
-Set ODM2.Methods.MethodName NULL  
-Set ODM2.Methods.MethodDescription = '' OR NULL  
-Set ODM2.Methods.MethodLink = NULL  
-Set ODM2.Methods.OrganizationID =  -- should match the lab performing the analysis  
 ## Organizations
 
-Set ODM2Core.Organizations.OrganizationID = Identity
-Set ODM2Core.Organizations.OrganizationTypeCV = 'Company'
-Set ODM2Core.Organizations.OrganizationCode = First 3 letters of Org Name
-Set ODM2Core.Organization.OrganizationName = Lab_Name
-Set ODM2Core.Organization.OrganizationDescription = 'A company providing field crew'
-Set ODM2Core.Organization.OrganizationLink = 'www.hatfieldgroup.ca' or other
-Set ODM2Core.Organization.ParentOrganizationID = NULL
+ODM2Core.Organizations.OrganizationID:  
+- Identity
+ODM2Core.Organizations.OrganizationTypeCV:  
+-'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
+ODM2Core.Organizations.OrganizationCode:  
+- First 3 letters of Org Name  
+ODM2Core.Organization.OrganizationName:  
+- Lab_Name  
+ODM2Core.Organization.OrganizationDescription:  
+- 'A company providing field crew'
+ODM2Core.Organization.OrganizationLink:  
+- 'www.hatfieldgroup.ca' or other
+ODM2Core.Organization.ParentOrganizationID:  
+- NULL
 
 
 ## People
