@@ -18,9 +18,9 @@ ODM2CV
 ## SamplingFeatures:
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
--When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
+- When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
--'Site' for a sample file, 'Specimen' for a chemistry file
+- 'Site' for a sample file, 'Specimen' for a chemistry file
 Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'  
 Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL, or Site name, or Specimen name
 Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL, 'Lake', 'Water Quality Sample', etc...  
