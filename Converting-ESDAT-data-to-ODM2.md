@@ -1,4 +1,4 @@
-This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema. 
+**This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema.** 
 
 The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory.
 
@@ -15,19 +15,24 @@ ODM2Annotations
 ODM2CV 
 
 
-## Adding records to ODM2Core.SamplingFeatures:
+## SamplingFeatures:
 
-Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID  
-Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'  
+Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
+Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site' for a sample file, 'Specimen' for a chemistry file
 Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'  
-Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL  
-Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL  
+Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL, or Site name, or Specimen name
+Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL, 'Lake', 'Water Quality Sample', etc...  
 Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL  
 Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL  
 Set ODM2Core.SamplingFeatures.Elevation_m = Depth  
-Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
+Set ODM2Core.SamplingFeautres.ElevationDatumCV = NULL  
 
+## Specimen
 
+Set ODM2SamplingFeatures.Specimens.SamplingFeatureID = 
+Set ODM2SamplingFeatures.Specimens.SpecimenTypeCV = 
+Set ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
+Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
 ## Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
@@ -331,4 +336,3 @@ Set ODM2.DataQuality.DataQualityValue = UCL, LCL, EQL
 Set ODM2.DataQuality.DataQualityValueUnitsID = EQL_Units 
 Set ODM2.DataQuality.DataQualityDescription = ''   
 Set ODM2.DataQuality.DataQualityLink = NULL  
-
