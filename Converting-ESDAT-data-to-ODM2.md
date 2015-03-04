@@ -18,23 +18,23 @@ ODM2CV
 ## SamplingFeatures:
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
-- When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID  
+- When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID    
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- 'Site' for a sample file, 'Specimen' for a chemistry file
+- 'Site' for a sample file, 'Specimen' for a chemistry file    
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
-- '???'  
+- '???'      
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
-- NULL, or Site name, or Specimen name
+- NULL, or Site name, or Specimen name    
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- NULL, 'Lake', 'Water Quality Sample', etc...  
+- NULL, 'Lake', 'Water Quality Sample', etc...      
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
-- NULL  
+- NULL     
 ODM2Core.SamplingFeatures.FeatureGeometry:  
-- NULL   
+- NULL      
 ODM2Core.SamplingFeatures.Elevation_m:  
-- Depth  
+- Depth     
 ODM2Core.SamplingFeautres.ElevationDatumCV:  
-- NULL  
+- NULL      
 
 ## Specimen
 
