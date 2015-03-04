@@ -16,7 +16,7 @@ ODM2CV
 
 ### Sample File:
 
-Adding records to ODM2Core.SamplingFeatures:
+## Adding records to ODM2Core.SamplingFeatures:
 
 Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID  
 Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'  
@@ -29,7 +29,7 @@ Set ODM2Core.SamplingFeatures.Elevation_m = Depth
 Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
 
 
-Sites
+## Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
 Set ODM2SamplingFeatures.Sites.SiteTypeCV =   
@@ -39,7 +39,7 @@ Set ODM2SamplingFeatures.Sites.LatLongDatumID =
 
 
 
-Methods
+## Methods
 
 Set ODM2Core.Methods.MethodID = 
 Set ODM2.Methods.MethodTypeCV =
@@ -50,7 +50,7 @@ Set ODM2.Methods.MethodLink =
 Set ODM2.Methods.OrganizationID = 
 
 
-Organizations
+## Organizations
 
 Set ODM2Core.Organizations.OrganizationID = Identity
 Set ODM2Core.Organizations.OrganizationTypeCV = 'Company'
@@ -60,7 +60,7 @@ Set ODM2Core.Organization.OrganizationDescription = 'A company providing field c
 Set ODM2Core.Organization.OrganizationLink = 'www.hatfieldgroup.ca' or other
 Set ODM2Core.Organization.ParentOrganizationID = NULL
 
-Methods
+## Methods
 
 Set ODM2.Methods.MethodID = identity
 Set ODM2.Methods.MethodTypeCV = 'Observation'
@@ -70,12 +70,12 @@ Set ODM2.Methods.MethodDescription = NULL
 Set ODM2.Methods.MethodLink = 
 Set ODM2.Methods.OrganizationID = 
 
-People
+## People
 
 Set ODM2Core.People.PersonFirstName = 
 Set ODM2Core.People.PersonLastName = 
 
-Affiliations
+## Affiliations
 
 Set ODM2Core.Affiliations.PersonID = 
 Set ODM2Core.Affiliations.OrganizationID = 
@@ -101,12 +101,12 @@ Set ODM2.ActionBy.AffiliationID = People.PersonID
 Set ODM2.ActionBy.IsActionLead = true/false
 Set ODM2.ActionBy.RoleDescription = 'Field Technician'
 
-Feature Actions
+## Feature Actions
 
 Set ODM2Core.FeatureActions.SamplingFeatureID = SamplingFeatures.SamplingFeatureUUID
 Set ODM2Core.FeatureActions.ActionID = Actions.ActionID
 
-Results 
+## Results 
 
 Set ODM2Core.Results.ResultID = 
 Set ODM2Core.Results.ResultUUID = SampleCode
@@ -124,14 +124,14 @@ Set ODM2Core.Results.SampledMediumCV = Matrix_Type
 Set ODM2Core.Results.ValueCount = 
 Set ODM2Core.Results.IntendedObservationSpacing = 
 
-Result Extensions
+## Result Extensions
 
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID =   
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID =  
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID =  
 Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue =  Lab_Sample_ID , Lab_Report_Number, Sample_Type
 
-Result Annotations
+## Result Annotations
 
 Set Annotations.ResultAnnotations.BridgeID =  
 Set Annotations.ResultAnnotations.ResultID =  
@@ -162,7 +162,7 @@ Set ODM2Core.ProcessingLevels.ProcessingLevelCode =
 Set ODM2Core.ProcessingLevels.Definition = 
 Set ODM2Core.ProcessingLevels.Explanation = 
 
-Variables
+## Variables
 
 Set ODM2Core.Variables.VariableID =   
 Set ODM2Core.Variables.VariableTypeCV =   
@@ -172,7 +172,7 @@ Set ODM2Core.Variables.VariableDefinition =
 Set ODM2Core.Variables.SpeciationCV =   
 Set ODM2Core.Variables.NoDataValue =   
 
-SamplingFeatures and Specimens
+## SamplingFeatures and Specimens
 
 Set ODM2Core.SamplingFeatures.SamplingFeatureID = 
 Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Specimen'
@@ -190,7 +190,7 @@ Set ODM2SamplingFeatures.Specimens.SpecimenTypeCV =
 Set ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
 Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
 
-Specimens in ODM2SamplingFeatures.RelatedFeatures:
+## Specimens in ODM2SamplingFeatures.RelatedFeatures:
 
 Set ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID = 
 Set ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV = 
@@ -222,7 +222,7 @@ Populate ODM2Core.FeatureActions for "Sample collection" Actions: Now I need to 
 Set ODM2Core.FeatureActions.SamplingFeatureID = 
 Set ODM2Core.FeatureActions.ActionID = 
 
-Sample Analysis Actions
+## Sample Analysis Actions
 
 The "Sample analysis" Actions on the Specimens I just created for my water quality samples are the Actions that create the Measurement Results. So, I need to create a "Sample analysis" Action for each Specimen to link it to its Result. I don't have any information about the dates and times at which the "Sample analysis" Actions occurred and so I am just going to use the dates and times recorded with the DataValues in the ODM1 database.
 
@@ -247,7 +247,7 @@ Populate ODM2Core.FeatureActions for "Sample analysis" Actions: Now I need to ad
 Set ODM2Core.FeatureActions.SamplingFeatureID = 
 Set ODM2Core.FeatureActions.ActionID = 
 
-Results
+## Results
 
 For my sample based data, each Result record will detail a "Measurement" Result that has a single ResultValue. First I had to insert a record for the Measurement ResultType in the ResultTypesCV table. I used the temporary specimen info table I created and the table variable I created to get the inserted records back from the FeatureActions table to generate all of the Results information.
 
@@ -266,7 +266,7 @@ Set ODM2Core.Results.StatusCV = 'Complete'
 Set ODM2Core.Results.SampledMediumCV = 
 Set ODM2Core.Results.ValueCount = 1
 
-Related Actions
+## Related Actions
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
@@ -276,7 +276,7 @@ Set ODM2Core.RelatedActions.ActionID =
 Set ODM2Core.RelatedActions.RelationshipTypeCV = 
 Set ODM2Core.RelatedActions.RelatedActionID = 
 
-MeasurementResults for Sample-based Results
+## MeasurementResults for Sample-based Results
 
 Add the records for each Measurement Result to the MeasurementResults table.
 
@@ -294,7 +294,7 @@ Set ODM2Results.MeasurementResults.AggregationStatisticCV =
 Set ODM2Results.MeasurementResults.TimeAggregationInterval = 
 Set ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = 
 
-MeasurementResultValues for Sample-based Results
+## MeasurementResultValues for Sample-based Results
 
 Add the DataValues from the Sample-based data in ODM1 to ODM2 as ResultValues.
 
@@ -304,9 +304,9 @@ Set ODM2Results.ResultValues.DataValue =
 Set ODM2Results.ResultValues.ValueDateTime =
 Set ODM2Results.ResultValues.ValueDateTimeUTCOffset = 
 
-Annotations for ResultValues
+## Annotations for ResultValues
 
-Adding records to the ODM2Annotations.Annotations table:
+## Adding records to the ODM2Annotations.Annotations table:
 
 Set ODM2Annotations.Annotations.AnnotationID = 
 Set ODM2Annotations.Annotations.AnnotationTypeCV = 
@@ -316,7 +316,7 @@ Set ODM2Annotations.Annotations.AnnotationDateTime = NULL
 Set ODM2Annotations.Annotations.AnnotationUTCOffset = NULL
 Set ODM2Annotations.Annotations.AnnotatorID = NULL
 
-Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
+## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
