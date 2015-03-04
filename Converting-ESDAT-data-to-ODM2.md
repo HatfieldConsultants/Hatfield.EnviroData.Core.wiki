@@ -21,13 +21,20 @@ ODM2Core.SamplingFeatures.SamplingFeatureUUID:
 - When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
 - 'Site' for a sample file, 'Specimen' for a chemistry file
-Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'  
-Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL, or Site name, or Specimen name
-Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL, 'Lake', 'Water Quality Sample', etc...  
-Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL  
-Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL  
-Set ODM2Core.SamplingFeatures.Elevation_m = Depth  
-Set ODM2Core.SamplingFeautres.ElevationDatumCV = NULL  
+ODM2Core.SamplingFeatures.SamplingFeatureCode: 
+- '???'  
+ODM2Core.SamplingFeatures.SamplingFeatureName: 
+- NULL, or Site name, or Specimen name
+ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
+- NULL, 'Lake', 'Water Quality Sample', etc...  
+ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
+- NULL  
+ODM2Core.SamplingFeatures.FeatureGeometry:  
+- NULL   
+ODM2Core.SamplingFeatures.Elevation_m:  
+- Depth  
+ODM2Core.SamplingFeautres.ElevationDatumCV:  
+- NULL  
 
 ## Specimen
 
@@ -47,14 +54,26 @@ Set ODM2SamplingFeatures.Sites.LatLongDatumID =
 ## Methods
 
 Set ODM2.Methods.MethodID = identity
-Set ODM2.Methods.MethodTypeCV = 'Observation'
+Set ODM2.Methods.MethodTypeCV:  
+- 'Observation' when making a site visit (sample file), 'SpecimenAnalysis' when the lab analyses a sample (chemistry file)  
+Set ODM2.Methods.MethodCode:  
+- ''
+Set ODM2.Methods.MethodName:  
+- Could be NULL during a sampling action, and match to 'Method_Name' in the chemistry file during analysis  
+Set ODM2.Methods.MethodDescription:  
+- NULL  
+Set ODM2.Methods.MethodLink:  
+- NULL 
+Set ODM2.Methods.OrganizationID:
+- Organizations.OrganizationID (First the Organization responsible for the sample collection, i.e. Hatfield, and then the lab performing the analysis i.e. Maxxam)  
+
+Set ODM2.Methods.MethodID = identity
+Set ODM2.Methods.MethodTypeCV = 'SpecimenAnalysis'
 Set ODM2.Methods.MethodCode = ''
-Set ODM2.Methods.MethodName = ''
-Set ODM2.Methods.MethodDescription = NULL
-Set ODM2.Methods.MethodLink = 
-Set ODM2.Methods.OrganizationID =  
-
-
+Set ODM2.Methods.MethodName NULL  
+Set ODM2.Methods.MethodDescription = '' OR NULL  
+Set ODM2.Methods.MethodLink = NULL  
+Set ODM2.Methods.OrganizationID =  -- should match the lab performing the analysis  
 ## Organizations
 
 Set ODM2Core.Organizations.OrganizationID = Identity
@@ -299,17 +318,6 @@ Set ODM2Annotations.Annotations.AnnotatorID = NULL
 
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID =  
-
-
-## Methods
-
-Set ODM2.Methods.MethodID = identity
-Set ODM2.Methods.MethodTypeCV = 'SpecimenAnalysis'
-Set ODM2.Methods.MethodCode = ''
-Set ODM2.Methods.MethodName = Method_Name  
-Set ODM2.Methods.MethodDescription = '' OR NULL  
-Set ODM2.Methods.MethodLink = NULL  
-Set ODM2.Methods.OrganizationID = Organizations.OrganizationID -- should match the lab performing the analysis  
 
 
 ## Data Quality
