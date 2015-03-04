@@ -17,8 +17,10 @@ ODM2CV
 
 ## SamplingFeatures:
 
-Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
-Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site' for a sample file, 'Specimen' for a chemistry file
+ODM2Core.SamplingFeatures.SamplingFeatureUUID:
+-When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID .
+ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:
+-'Site' for a sample file, 'Specimen' for a chemistry file
 Set ODM2Core.SamplingFeatures.SamplingFeatureCode = '???'  
 Set ODM2Core.SamplingFeatures.SamplingFeatureName = NULL, or Site name, or Specimen name
 Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = NULL, 'Lake', 'Water Quality Sample', etc...  
@@ -166,23 +168,6 @@ Set ODM2Core.Variables.VariableDefinition =
 Set ODM2Core.Variables.SpeciationCV =   
 Set ODM2Core.Variables.NoDataValue =   
 
-## SamplingFeatures and Specimens
-
-Set ODM2Core.SamplingFeatures.SamplingFeatureID = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Specimen'
-Set ODM2Core.SamplingFeatures.SamplingFeatureCode = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureName = 
-Set ODM2Core.SamplingFeatures.SamplingFeatureDescription = 'Water Quality Sample' 
-Set ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV = NULL - not applicable for Specimens
-Set ODM2Core.SamplingFeatures.FeatureGeometry = NULL - not applicable for Specimens
-Set ODM2Core.SamplingFeatures.Elevation_m = NULL - not applicable for Specimens
-Set ODM2Core.SamplingFeatures.ElevationDatumCV = NULL - not applicable for Specimens
-Specimens in ODM2SamplingFeatures.Specimens: 
-
-Set ODM2SamplingFeatures.Specimens.SamplingFeatureID = 
-Set ODM2SamplingFeatures.Specimens.SpecimenTypeCV = 
-Set ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
-Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
 
 ## Specimens in ODM2SamplingFeatures.RelatedFeatures:
 
