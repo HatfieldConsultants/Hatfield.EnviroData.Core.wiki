@@ -38,16 +38,15 @@ Set ODM2SamplingFeatures.Sites.Longitude =
 Set ODM2SamplingFeatures.Sites.LatLongDatumID =   
 
 
-
 #### Methods
 
-Set ODM2Core.Methods.MethodID = 
-Set ODM2.Methods.MethodTypeCV =
-Set ODM2.Methods.MethodCode = 
-Set ODM2.Methods.MethodName = 
-Set ODM2.Methods.MethodDescription = 
-Set ODM2.Methods.MethodLink =
-Set ODM2.Methods.OrganizationID = 
+Set ODM2.Methods.MethodID = identity
+Set ODM2.Methods.MethodTypeCV = 'Observation'
+Set ODM2.Methods.MethodCode = ''
+Set ODM2.Methods.MethodName = ''
+Set ODM2.Methods.MethodDescription = NULL
+Set ODM2.Methods.MethodLink = 
+Set ODM2.Methods.OrganizationID =  
 
 
 #### Organizations
@@ -60,15 +59,6 @@ Set ODM2Core.Organization.OrganizationDescription = 'A company providing field c
 Set ODM2Core.Organization.OrganizationLink = 'www.hatfieldgroup.ca' or other
 Set ODM2Core.Organization.ParentOrganizationID = NULL
 
-#### Methods
-
-Set ODM2.Methods.MethodID = identity
-Set ODM2.Methods.MethodTypeCV = 'Observation'
-Set ODM2.Methods.MethodCode = ''
-Set ODM2.Methods.MethodName = ''
-Set ODM2.Methods.MethodDescription = NULL
-Set ODM2.Methods.MethodLink = 
-Set ODM2.Methods.OrganizationID = 
 
 #### People
 
@@ -319,4 +309,15 @@ Set ODM2Annotations.Annotations.AnnotatorID = NULL
 #### Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
-Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
+Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID =  
+
+
+#### Methods
+
+Set ODM2.Methods.MethodID = identity
+Set ODM2.Methods.MethodTypeCV = 'SpecimenAnalysis'
+Set ODM2.Methods.MethodCode = ''
+Set ODM2.Methods.MethodName = Method_Name  
+Set ODM2.Methods.MethodDescription = '' OR NULL  
+Set ODM2.Methods.MethodLink = NULL  
+Set ODM2.Methods.OrganizationID = Organizations.OrganizationID -- should match the lab performing the analysis  
