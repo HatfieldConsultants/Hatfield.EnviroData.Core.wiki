@@ -16,7 +16,7 @@ ODM2CV
 
 ### Sample File:
 
-## Adding records to ODM2Core.SamplingFeatures:
+#### Adding records to ODM2Core.SamplingFeatures:
 
 Set ODM2Core.SamplingFeatures.SamplingFeatureUUID = Field_ID  
 Set ODM2Core.SamplingFeatures.SamplingFeatureTypeCV = 'Site'  
@@ -29,7 +29,7 @@ Set ODM2Core.SamplingFeatures.Elevation_m = Depth
 Set ODM2Core.SamplingFeautres.ElevationDatumCV = null  
 
 
-## Sites
+#### Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
 Set ODM2SamplingFeatures.Sites.SiteTypeCV =   
@@ -276,7 +276,7 @@ Set ODM2Core.RelatedActions.ActionID =
 Set ODM2Core.RelatedActions.RelationshipTypeCV = 
 Set ODM2Core.RelatedActions.RelatedActionID = 
 
-## MeasurementResults for Sample-based Results
+#### MeasurementResults for Sample-based Results
 
 Add the records for each Measurement Result to the MeasurementResults table.
 
@@ -294,7 +294,7 @@ Set ODM2Results.MeasurementResults.AggregationStatisticCV =
 Set ODM2Results.MeasurementResults.TimeAggregationInterval = 
 Set ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = 
 
-## MeasurementResultValues for Sample-based Results
+#### MeasurementResultValues for Sample-based Results
 
 Add the DataValues from the Sample-based data in ODM1 to ODM2 as ResultValues.
 
@@ -304,9 +304,9 @@ Set ODM2Results.ResultValues.DataValue =
 Set ODM2Results.ResultValues.ValueDateTime =
 Set ODM2Results.ResultValues.ValueDateTimeUTCOffset = 
 
-## Annotations for ResultValues
+#### Annotations for ResultValues
 
-## Adding records to the ODM2Annotations.Annotations table:
+#### Adding records to the ODM2Annotations.Annotations table:
 
 Set ODM2Annotations.Annotations.AnnotationID = 
 Set ODM2Annotations.Annotations.AnnotationTypeCV = 
@@ -316,7 +316,7 @@ Set ODM2Annotations.Annotations.AnnotationDateTime = NULL
 Set ODM2Annotations.Annotations.AnnotationUTCOffset = NULL
 Set ODM2Annotations.Annotations.AnnotatorID = NULL
 
-## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
+#### Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
 Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID = 
