@@ -108,126 +108,243 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
-Set ODM2Core.People.PersonFirstName = 
-Set ODM2Core.People.PersonLastName = 
+ODM2Core.People.PersonFirstName:
+- Write the sampler or analyzer's first name here 
+
+ODM2Core.People.PersonLastName: 
+- Write the sampler or analyzer's last name here
 
 ## Affiliations
 
-Set ODM2Core.Affiliations.PersonID = 
-Set ODM2Core.Affiliations.OrganizationID = 
-Set ODM2Core.Affiliations.IsPrimaryOrganizationContact = 
-Set ODM2Core.Affiliations.AffiliationStartDate = 
-Set ODM2Core.Affiliations.AffiliationEndDate = 
-Set ODM2Core.Affiliations.PrimaryPhone = 
-Set ODM2Core.Affiliations.PrimaryEmail = 
-Set ODM2Core.Affiliations.PrimaryAddress = 
-Set ODM2Core.Affiliations.PersonLink = 
+ODM2Core.Affiliations.PersonID:  
+- 
+
+ODM2Core.Affiliations.OrganizationID:  
+-
+
+ODM2Core.Affiliations.IsPrimaryOrganizationContact:   
+-  
+
+ODM2Core.Affiliations.AffiliationStartDate:   
+-  
+
+ODM2Core.Affiliations.AffiliationEndDate:   
+-  
+
+ODM2Core.Affiliations.PrimaryPhone:  
+- 
+ 
+ODM2Core.Affiliations.PrimaryEmail:  
+-  
+
+ODM2Core.Affiliations.PrimaryAddress:  
+- 
+
+ODM2Core.Affiliations.PersonLink:  
+- 
 
 
-Set ODM2.Actions.ActionID = identity
-Set ODM2.Actions.ActionTypeCV = 'Instrument Deployment'
-Set ODM2.Actions.BeginDateTime = ??
-Set ODM2.Actions.EndDateTime = Sampled_Date_Time
-Set ODM2.Actions.EndDateTimeUTCOffset = NULL
-Set ODM2.Actions.ActionDescription = 'Sample collection'
-Set ODM2.Actions.ActionFileLink = NULL
+ODM2.Actions.ActionID:  
+- identity
 
-Set ODM2.ActionBy.ActionID = Actions.ActionID
-Set ODM2.ActionBy.AffiliationID = People.PersonID
-Set ODM2.ActionBy.IsActionLead = true/false
-Set ODM2.ActionBy.RoleDescription = 'Field Technician'
+ODM2.Actions.ActionTypeCV:  
+- 'Instrument Deployment'
+
+ODM2.Actions.BeginDateTime:  
+- ??
+
+ODM2.Actions.EndDateTime:  
+- Sampled_Date_Time
+
+ODM2.Actions.EndDateTimeUTCOffset:  
+- NULL
+
+ODM2.Actions.ActionDescription:   
+- 'Sample collection'
+
+ODM2.Actions.ActionFileLink:    
+- NULL  
+
+##Action By
+
+ODM2.ActionBy.ActionID:  
+- Actions.ActionID
+
+ODM2.ActionBy.AffiliationID:  
+- People.PersonID
+
+ODM2.ActionBy.IsActionLead:  
+- true/false
+
+ODM2.ActionBy.RoleDescription:  
+- 'Field Technician'
 
 ## Feature Actions
 
-Set ODM2Core.FeatureActions.SamplingFeatureID = SamplingFeatures.SamplingFeatureUUID
-Set ODM2Core.FeatureActions.ActionID = Actions.ActionID
+ODM2Core.FeatureActions.SamplingFeatureID:  
+- SamplingFeatures.SamplingFeatureUUID
+
+ODM2Core.FeatureActions.ActionID:  
+- Actions.ActionID
 
 ## Results 
 
-Set ODM2Core.Results.ResultID = 
-Set ODM2Core.Results.ResultUUID = SampleCode
-Set ODM2Core.Results.FeatureActionID = 
-Set ODM2Core.Results.ResultTypeCV = 
-Set ODM2Core.Results.VariableID = 
-Set ODM2Core.Results.UnitsID = 
-Set ODM2Core.Results.TaxonomicClassifierID = 
-Set ODM2Core.Results.ProcessingLevelID = 
-Set ODM2Core.Results.ResultDateTime = 
-Set ODM2Core.Results.ValidDateTime = NULL
-Set ODM2Core.Results.ValidDateTimeUTCOffset = NULL
-Set ODM2Core.Results.StatusCV = 
-Set ODM2Core.Results.SampledMediumCV = Matrix_Type
-Set ODM2Core.Results.ValueCount = 
-Set ODM2Core.Results.IntendedObservationSpacing = 
+ODM2Core.Results.ResultID: 
+
+
+ODM2Core.Results.ResultUUID: 
+- SampleCode
+
+ODM2Core.Results.FeatureActionID: 
+- 
+
+ODM2Core.Results.ResultTypeCV: 
+- 'Measurement'
+
+ODM2Core.Results.VariableID:
+- 
+
+ODM2Core.Results.UnitsID:
+- 
+
+ODM2Core.Results.TaxonomicClassifierID: 
+- 
+
+ODM2Core.Results.ProcessingLevelID: 
+- 
+
+ODM2Core.Results.ResultDateTime: 
+- 
+
+ODM2Core.Results.ValidDateTime:  
+- 
+
+ODM2Core.Results.ValidDateTimeUTCOffset:   
+- NULL
+
+
+ODM2Core.Results.StatusCV:  
+- 'Complete'
+
+ODM2Core.Results.SampledMediumCV:  
+- Matrix_Type
+
+
+ODM2Core.Results.ValueCount: 
+- 
+
+ODM2Core.Results.IntendedObservationSpacing: 
+- 
+
 
 ## Result Extensions
 
-Set ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID =   
-Set ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID =  
-Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID =  
-Set ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue =  Lab_Sample_ID , Lab_Report_Number, Sample_Type
+ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
+- 
+
+ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
+- 
+
+ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
+- 
+
+ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
+- Lab_Sample_ID , Lab_Report_Number, Sample_Type
 
 ## Result Annotations
 
-Set Annotations.ResultAnnotations.BridgeID =  
-Set Annotations.ResultAnnotations.ResultID =  
-Set Annotations.ResultAnnotations.AnnotationID =  
-Set Annotations.ResultAnnotations.BeginDateTime =  
-Set Annotations.ResultAnnotations.EndDateTime =  
+Annotations.ResultAnnotations.BridgeID:  
 
-Set Annotations.Annotations.AnnotationID =  
-Set Annotations.Annotations.AnnotationTypeCV =  
-Set Annotations.Annotations.AnnotationCode =  
-Set Annotations.Annotations.AnnotationText = Lab_Comments  
-Set Annotations.Annotations.AnnotationDateTime =  `
-Set Annotations.Annotations.AnnotationUTCOffset =  
-Set Annotations.Annotations.AnnotatorID =  
-Set Annotations.Annotations.CitationID =  
+
+Annotations.ResultAnnotations.ResultID:  
+
+
+Annotations.ResultAnnotations.AnnotationID:  
+
+
+Annotations.ResultAnnotations.BeginDateTime:  
+
+
+Annotations.ResultAnnotations.EndDateTime:  
+
+
+Annotations.Annotations.AnnotationID:  
+-  
+
+Annotations.Annotations.AnnotationTypeCV:    
+-  
+
+Annotations.Annotations.AnnotationCode:  
+-  
+
+Annotations.Annotations.AnnotationText:  
+- Lab_Comments  
+
+Annotations.Annotations.AnnotationDateTime:  
+
+  `
+Annotations.Annotations.AnnotationUTCOffset:  
+
+
+Annotations.Annotations.AnnotatorID:  
+
+  
+Annotations.Annotations.CitationID:  
+  
  
 
 
 ## Chemistry File:
 
-Set ODM2Core.Units.UnitsID =   
-Set ODM2Core.Units.UnitsTypeCV =   Result_Unit
-Set ODM2Core.Units.UnitsAbbreviation =   
-Set ODM2Core.Units.UnitsName =   
+ODM2Core.Units.UnitsID:  
+- 
 
-Set ODM2Core.ProcessingLevels.ProcessingLevelID = 
-Set ODM2Core.ProcessingLevels.ProcessingLevelCode = 
-Set ODM2Core.ProcessingLevels.Definition = 
-Set ODM2Core.ProcessingLevels.Explanation = 
+ODM2Core.Units.UnitsTypeCV :  
+- Result_Unit
+
+ODM2Core.Units.UnitsAbbreviation:   
+- 
+
+ODM2Core.Units.UnitsName:   
+
+
+## Processing Levels
+
+ODM2Core.ProcessingLevels.ProcessingLevelID = 
+ODM2Core.ProcessingLevels.ProcessingLevelCode = 
+ODM2Core.ProcessingLevels.Definition = 
+ODM2Core.ProcessingLevels.Explanation = 
 
 ## Variables
 
-Set ODM2Core.Variables.VariableID =   
-Set ODM2Core.Variables.VariableTypeCV =   
-Set ODM2Core.Variables.VariableCode =   
-Set ODM2Core.Variables.VaribleNameCV =   
-Set ODM2Core.Variables.VariableDefinition =  
-Set ODM2Core.Variables.SpeciationCV =   
-Set ODM2Core.Variables.NoDataValue =   
+ODM2Core.Variables.VariableID =   
+ODM2Core.Variables.VariableTypeCV =   
+ODM2Core.Variables.VariableCode =   
+ODM2Core.Variables.VaribleNameCV =   
+ODM2Core.Variables.VariableDefinition =  
+ODM2Core.Variables.SpeciationCV =   
+ODM2Core.Variables.NoDataValue =   
 
 
 ## Specimens in ODM2SamplingFeatures.RelatedFeatures:
 
-Set ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID = 
-Set ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV = 
-Set ODM2SamplingFeatures.FeatureParents.RelatedFeatureID = 
-Set ODM2SamplingFeatures.FeatureParents.SpatialOffsetID = NULL - don't need this for any of my samples
+ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID = 
+ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV = 
+ODM2SamplingFeatures.FeatureParents.RelatedFeatureID = 
+ODM2SamplingFeatures.FeatureParents.SpatialOffsetID = NULL - don't need this for any of my samples
 Sample Collection Actions
 
 Since I have a bunch of water quality samples (Specimens) in my ODM1 database, I need to create a "Sample collection" Action for each sample. Make sure to filter out DataValues that do not have a sample (e.g., include only DataValues where ODM1.DataValues.SampleID IS NOT NULL).
 
-Set ODM2Core.Actions.ActionID = 
-Set ODM2Core.Actions.ActionTypeCV = 'Sample collection'
-Set ODM2Core.Actions.MethodID = 
-Set ODM2Core.Actions.BeginDateTime = 
-Set ODM2Core.Actions.BeginDateTimeUTCOffset = 
-Set ODM2Core.Actions.EndDateTime = 
-Set ODM2Core.Actions.EndDateTimeUTCOffset = 
-Set ODM2Core.Actions.ActionDescription = 'Sample collection'
-Set ODM2Core.Actions.ActionFileLink = 
+ODM2Core.Actions.ActionID = 
+ODM2Core.Actions.ActionTypeCV = 'Sample collection'
+ODM2Core.Actions.MethodID = 
+ODM2Core.Actions.BeginDateTime = 
+ODM2Core.Actions.BeginDateTimeUTCOffset = 
+ODM2Core.Actions.EndDateTime = 
+ODM2Core.Actions.EndDateTimeUTCOffset = 
+ODM2Core.Actions.ActionDescription = 'Sample collection'
+ODM2Core.Actions.ActionFileLink = 
 
 Populate ODM2Core.ActionBy for "Sample collection" Actions: Each "Sample collection" action is performed by a person. In ODM1, I only have the person that is affiliated with the Source record. So, I arbitrarily use that person as the "Sample collector".
 
@@ -238,53 +355,36 @@ Set ODM2Core.ActionBy.RoleDescription = 'Sample collector'
 
 Populate ODM2Core.FeatureActions for "Sample collection" Actions: Now I need to add records to the FeatureActions table linking the "Sample collection" Actions to the Specimen SamplingFeatures that were collected.
 
-Set ODM2Core.FeatureActions.SamplingFeatureID = 
-Set ODM2Core.FeatureActions.ActionID = 
+ODM2Core.FeatureActions.SamplingFeatureID = 
+ODM2Core.FeatureActions.ActionID = 
 
 ## Sample Analysis Actions
 
 The "Sample analysis" Actions on the Specimens I just created for my water quality samples are the Actions that create the Measurement Results. So, I need to create a "Sample analysis" Action for each Specimen to link it to its Result. I don't have any information about the dates and times at which the "Sample analysis" Actions occurred and so I am just going to use the dates and times recorded with the DataValues in the ODM1 database.
 
-Set ODM2Core.Actions.ActionID = 
-Set ODM2Core.Actions.ActionTypeCV = 'Sample analysis'
-Set ODM2Core.Actions.MethodID = ODM2.Methods.MethodID - this is the MethodID for the appropriate LabMethod from ODM1, which I have already added to the database
-Set ODM2Core.Actions.BeginDateTime =
-Set ODM2Core.Actions.BeginDateTimeUTCOffset = 
-Set ODM2Core.Actions.EndDateTime = 
-Set ODM2Core.Actions.EndDateTimeUTCOffset = 
-Set ODM2Core.Actions.ActionDescription = 'Sample laboratory analysis'
-Set ODM2Core.Actions.ActionFileLink = NULL
+ODM2Core.Actions.ActionID = 
+ODM2Core.Actions.ActionTypeCV = 'Sample analysis'
+ODM2Core.Actions.MethodID = ODM2.Methods.MethodID - this is the MethodID for the appropriate LabMethod from ODM1, which I have already added to the database
+
+ODM2Core.Actions.BeginDateTime =
+ODM2Core.Actions.BeginDateTimeUTCOffset = 
+ODM2Core.Actions.EndDateTime = 
+ODM2Core.Actions.EndDateTimeUTCOffset = 
+ODM2Core.Actions.ActionDescription = 'Sample laboratory analysis'
+ODM2Core.Actions.ActionFileLink = NULL
 
 ## Action By
 
-Set ODM2Core.ActionBy.ActionID = 
-Set ODM2Core.ActionBy.AffiliationID = 
-Set ODM2Core.ActionBy.IsActionLead = 1
-Set ODM2Core.ActionBy.RoleDescription = 'Analyst'
+ODM2Core.ActionBy.ActionID = 
+ODM2Core.ActionBy.AffiliationID = 
+ODM2Core.ActionBy.IsActionLead = 1
+ODM2Core.ActionBy.RoleDescription = 'Analyst'
 
 ## Feature Actions
 
 
-Set ODM2Core.FeatureActions.SamplingFeatureID = 
-Set ODM2Core.FeatureActions.ActionID = 
-
-## Results
-
-
-Set ODM2Core.Results.ResultID = 
-Set ODM2Core.Results.FeatureActionID = 
-Set ODM2Core.Results.ResultTypeCV = 'Measurement'
-Set ODM2Core.Results.VariableID = 
-Set ODM2Core.Results.UnitsID = 
-Set ODM2Core.Results.TaxonomicClassifierID = NULL
-Set ODM2Core.Results.ProcessingLevelID = 1
-Set ODM2Core.Results.ResultDateTime = 
-Set ODM2Core.Results.ResultDateTimeUTCOffset = 
-Set ODM2Core.Results.ValidDateTime = NULL
-Set ODM2Core.Results.ValidDateTimeUTCOffset = NULL
-Set ODM2Core.Results.StatusCV = 'Complete'
-Set ODM2Core.Results.SampledMediumCV = 
-Set ODM2Core.Results.ValueCount = 1
+ODM2Core.FeatureActions.SamplingFeatureID = 
+ODM2Core.FeatureActions.ActionID = 
 
 ## Related Actions
 
@@ -292,61 +392,74 @@ The "Sample collection" Activities are related to the "Sample analysis" Actions 
 
 Note: @MaxActionID and @SampleCount have to be calculated before either of the "Sample collection" or "Sample analysis" Actions are created in the database.
 
-Set ODM2Core.RelatedActions.ActionID = 
-Set ODM2Core.RelatedActions.RelationshipTypeCV = 
-Set ODM2Core.RelatedActions.RelatedActionID = 
+ODM2Core.RelatedActions.ActionID = 
+ODM2Core.RelatedActions.RelationshipTypeCV = 
+ODM2Core.RelatedActions.RelatedActionID = 
 
 ## MeasurementResults for Sample-based Results
 
 Add the records for each Measurement Result to the MeasurementResults table.
 
-Set ODM2Results.MeasurementResults.ResultID = 
-Set ODM2Results.MeasurementResults.XLocation = NULL
-Set ODM2Results.MeasurementResults.XLocationUnitsID = NULL
-Set ODM2Results.MeasurementResults.YLocation = NULL
-Set ODM2Results.MeasurementResults.YLocationUnitsID = NULL
-Set ODM2Results.MeasurementResults.ZLocation = 
-Set ODM2Results.MeasurementResults.ZLocationUnitsID = 
-Set ODM2Results.MeasurementResults.SpatialReferenceID = 
-Set ODM2Results.MeasurementResults.CensorCodeCV =
-Set ODM2Results.MeasurementResults.QualityCodeCV = NULL
-Set ODM2Results.MeasurementResults.AggregationStatisticCV = 
-Set ODM2Results.MeasurementResults.TimeAggregationInterval = 
-Set ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = 
+ODM2Results.MeasurementResults.ResultID = 
+ODM2Results.MeasurementResults.XLocation = NULL
+ODM2Results.MeasurementResults.XLocationUnitsID = NULL
+ODM2Results.MeasurementResults.YLocation = NULL
+ODM2Results.MeasurementResults.YLocationUnitsID = NULL
+ODM2Results.MeasurementResults.ZLocation = 
+ODM2Results.MeasurementResults.ZLocationUnitsID = 
+ODM2Results.MeasurementResults.SpatialReferenceID = 
+ODM2Results.MeasurementResults.CensorCodeCV =
+ODM2Results.MeasurementResults.QualityCodeCV = NULL
+ODM2Results.MeasurementResults.AggregationStatisticCV = 
+ODM2Results.MeasurementResults.TimeAggregationInterval = 
+ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID = 
 
 ## MeasurementResultValues for Sample-based Results
 
 
-Set ODM2Results.MeasurementResultValues.ValueID = 
-Set ODM2Results.MeasurementResultValues.ResultID = 
-Set ODM2Results.ResultValues.DataValue = 
-Set ODM2Results.ResultValues.ValueDateTime = Analysed_Date  
-Set ODM2Results.ResultValues.ValueDateTimeUTCOffset = 
+ODM2Results.MeasurementResultValues.ValueID = 
+ODM2Results.MeasurementResultValues.ResultID = 
+ODM2Results.ResultValues.DataValue = 
+ODM2Results.ResultValues.ValueDateTime = Analysed_Date  
+ODM2Results.ResultValues.ValueDateTimeUTCOffset = 
 
 ## Annotations for ResultValues
 
 ## Adding records to the ODM2Annotations.Annotations table:
 
-Set ODM2Annotations.Annotations.AnnotationID = 
-Set ODM2Annotations.Annotations.AnnotationTypeCV = 
-Set ODM2Annotations.Annotations.AnnotationCode = 
-Set ODM2Annotations.Annotations.AnnotationText =
-Set ODM2Annotations.Annotations.AnnotationDateTime = NULL 
-Set ODM2Annotations.Annotations.AnnotationUTCOffset = NULL
-Set ODM2Annotations.Annotations.AnnotatorID = NULL
+ODM2Annotations.Annotations.AnnotationID = 
+ODM2Annotations.Annotations.AnnotationTypeCV = 
+ODM2Annotations.Annotations.AnnotationCode = 
+ODM2Annotations.Annotations.AnnotationText =
+ODM2Annotations.Annotations.AnnotationDateTime = NULL 
+ODM2Annotations.Annotations.AnnotationUTCOffset = NULL
+ODM2Annotations.Annotations.AnnotatorID = NULL
 
 ## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
-Set ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
-Set ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID =  
+ODM2Annotations.MeasurementResultValueAnnotations.ValueID = 
+ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID =  
 
 
 ## Data Quality
 
-Set ODM2.DataQuality.DataQualityID = identity   
-Set ODM2.DataQuality.DataQualityTypeCV = 'MethodDetectionLimit', 'LowerConfidenceLimit', etc.
-Set ODM2.DataQuality.DataQualityCode = 'ECL', 'LCL', etc   
-Set ODM2.DataQuality.DataQualityValue = UCL, LCL, EQL 
-Set ODM2.DataQuality.DataQualityValueUnitsID = EQL_Units 
-Set ODM2.DataQuality.DataQualityDescription = ''   
-Set ODM2.DataQuality.DataQualityLink = NULL  
+ODM2.DataQuality.DataQualityID:  
+- identity
+   
+ODM2.DataQuality.DataQualityTypeCV:  
+- 'MethodDetectionLimit', 'LowerConfidenceLimit', etc.
+
+ODM2.DataQuality.DataQualityCode:  
+- 'ECL', 'LCL', etc   
+
+ODM2.DataQuality.DataQualityValue:  
+- UCL, LCL, EQL 
+
+ODM2.DataQuality.DataQualityValueUnitsID:  
+- EQL_Units 
+
+ODM2.DataQuality.DataQualityDescription:  
+- ''
+   
+ODM2.DataQuality.DataQualityLink:  
+- NULL  
