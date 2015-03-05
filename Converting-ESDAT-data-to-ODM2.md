@@ -38,17 +38,18 @@ ODM2Core.SamplingFeatures.FeatureGeometry:
 - NULL      
 
 ODM2Core.SamplingFeatures.Elevation_m:  
-- Depth     
+- Depth (from sample file)     
 
 ODM2Core.SamplingFeautres.ElevationDatumCV:  
 - NULL      
 
 ## Specimen
 
-Set ODM2SamplingFeatures.Specimens.SamplingFeatureID = 
-Set ODM2SamplingFeatures.Specimens.SpecimenTypeCV = 
-Set ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
-Set ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
+ODM2SamplingFeatures.Specimens.SamplingFeatureID = 
+ODM2SamplingFeatures.Specimens.SpecimenTypeCV = 
+ODM2SamplingFeatures.Specimens.SpecimenMediumCV = 
+ODM2SamplingFeatures.Specimens.IsFieldSpecimen =  
+
 ## Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID =   
@@ -61,18 +62,22 @@ Set ODM2SamplingFeatures.Sites.LatLongDatumID =
 ## Methods
 
 ODM2.Methods.MethodID:  
-- identity
+- identity  
+
 ODM2.Methods.MethodTypeCV:  
 - 'Observation' when making a site visit (sample file), 'SpecimenAnalysis' when the lab analyses a sample (chemistry file)  
-Set ODM2.Methods.MethodCode:  
+
+ODM2.Methods.MethodCode:  
 - ''
 Set ODM2.Methods.MethodName:  
 - Could be NULL during a sampling action, and match to 'Method_Name' in the chemistry file during analysis  
 Set ODM2.Methods.MethodDescription:  
 - NULL  
-Set ODM2.Methods.MethodLink:  
+
+ODM2.Methods.MethodLink:  
 - NULL 
-Set ODM2.Methods.OrganizationID:
+
+ODM2.Methods.OrganizationID:
 - Organizations.OrganizationID (First the Organization responsible for the sample collection, i.e. Hatfield, and then the lab performing the analysis i.e. Maxxam)  
 
 ## Organizations
