@@ -114,7 +114,7 @@ ODM2Core.People.PersonFirstName:
 ODM2Core.People.PersonLastName: 
 - Write the sampler or analyzer's last name here
 
-## Affiliations
+## Affiliations  
 
 ODM2Core.Affiliations.PersonID:  
 - 
