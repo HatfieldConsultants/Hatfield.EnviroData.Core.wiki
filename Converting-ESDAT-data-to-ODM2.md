@@ -94,7 +94,7 @@ ODM2Core.Organizations.OrganizationCode:
 - First 3 letters of Org Name  
 
 ODM2Core.Organization.OrganizationName:  
-- Lab_Name  
+- Lab_Name, for the chemistry file  
 
 ODM2Core.Organization.OrganizationDescription:  
 - 'A company providing field crew'
@@ -108,34 +108,37 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
+ODM2Core.People.PersonFirstName:  
+- identity
+
 ODM2Core.People.PersonFirstName:
-- Write the sampler or analyzer's first name here 
+- sampler or analyzer's first name 
 
 ODM2Core.People.PersonLastName: 
-- Write the sampler or analyzer's last name here
+- sampler or analyzer's last name 
 
 ## Affiliations  
 
 ODM2Core.Affiliations.PersonID:  
-- 
+- People.PersonID
 
 ODM2Core.Affiliations.OrganizationID:  
--
+- Organization.OrganizationID
 
 ODM2Core.Affiliations.IsPrimaryOrganizationContact:   
--  
+- NULL
 
 ODM2Core.Affiliations.AffiliationStartDate:   
--  
+- Now
 
 ODM2Core.Affiliations.AffiliationEndDate:   
--  
+- NULL
 
 ODM2Core.Affiliations.PrimaryPhone:  
-- 
+- NULL
  
 ODM2Core.Affiliations.PrimaryEmail:  
--  
+-  ''
 
 ODM2Core.Affiliations.PrimaryAddress:  
 - 
@@ -143,6 +146,7 @@ ODM2Core.Affiliations.PrimaryAddress:
 ODM2Core.Affiliations.PersonLink:  
 - 
 
+## Actions
 
 ODM2.Actions.ActionID:  
 - identity
