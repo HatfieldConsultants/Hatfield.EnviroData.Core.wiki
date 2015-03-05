@@ -135,16 +135,16 @@ ODM2Core.Affiliations.AffiliationEndDate:
 - NULL
 
 ODM2Core.Affiliations.PrimaryPhone:  
-- NULL
+- NULL  
  
 ODM2Core.Affiliations.PrimaryEmail:  
--  ''
+-  ''  
 
 ODM2Core.Affiliations.PrimaryAddress:  
-- 
+-  
 
 ODM2Core.Affiliations.PersonLink:  
-- 
+- NULL  
 
 ## Actions
 
@@ -152,7 +152,7 @@ ODM2.Actions.ActionID:
 - identity
 
 ODM2.Actions.ActionTypeCV:  
-- 'Instrument Deployment'
+- 'Instrument Deployment', 'Sample collection', 'Specimen Analysis'
 
 ODM2.Actions.BeginDateTime:  
 - ??
@@ -164,7 +164,7 @@ ODM2.Actions.EndDateTimeUTCOffset:
 - NULL
 
 ODM2.Actions.ActionDescription:   
-- 'Sample collection'
+- 'Sample collection', 'Specimen Analysis' or whatever it is
 
 ODM2.Actions.ActionFileLink:    
 - NULL  
@@ -194,34 +194,34 @@ ODM2Core.FeatureActions.ActionID:
 ## Results 
 
 ODM2Core.Results.ResultID: 
-
+- identity
 
 ODM2Core.Results.ResultUUID: 
 - SampleCode
 
-ODM2Core.Results.FeatureActionID: 
-- 
+ODM2Core.Results.FeatureActionID:  
+- FeatureActions.FeatureActionID
 
 ODM2Core.Results.ResultTypeCV: 
-- 'Measurement'
+- 'Measurement', '???'
 
 ODM2Core.Results.VariableID:
-- 
+- Variable.VariableID
 
 ODM2Core.Results.UnitsID:
-- 
+- Units.UnitID, Result_Unit from chemistry file
 
 ODM2Core.Results.TaxonomicClassifierID: 
-- 
+- NULL
 
 ODM2Core.Results.ProcessingLevelID: 
-- 
+- ProcessingLevel.ProcessingLevelID
 
 ODM2Core.Results.ResultDateTime: 
-- 
+- NULL
 
 ODM2Core.Results.ValidDateTime:  
-- 
+- NULL
 
 ODM2Core.Results.ValidDateTimeUTCOffset:   
 - NULL
@@ -231,11 +231,11 @@ ODM2Core.Results.StatusCV:
 - 'Complete'
 
 ODM2Core.Results.SampledMediumCV:  
-- Matrix_Type
+- Matrix_Type for sample file, for chem file obtain from COC?
 
 
 ODM2Core.Results.ValueCount: 
-- 
+- 1
 
 ODM2Core.Results.IntendedObservationSpacing: 
 - 
@@ -282,7 +282,7 @@ Annotations.Annotations.AnnotationCode:
 -  
 
 Annotations.Annotations.AnnotationText:  
-- Lab_Comments  
+- Lab_Comments from sample file, Comments from chem file  
 
 Annotations.Annotations.AnnotationDateTime:  
 
@@ -296,9 +296,7 @@ Annotations.Annotations.AnnotatorID:
 Annotations.Annotations.CitationID:  
   
  
-
-
-## Chemistry File:
+## Units
 
 ODM2Core.Units.UnitsID:  
 - 
@@ -310,7 +308,7 @@ ODM2Core.Units.UnitsAbbreviation:
 - 
 
 ODM2Core.Units.UnitsName:   
-
+-  
 
 ## Processing Levels
 
@@ -338,17 +336,6 @@ ODM2SamplingFeatures.FeatureParents.RelatedFeatureID =
 ODM2SamplingFeatures.FeatureParents.SpatialOffsetID = NULL - don't need this for any of my samples
 Sample Collection Actions
 
-Since I have a bunch of water quality samples (Specimens) in my ODM1 database, I need to create a "Sample collection" Action for each sample. Make sure to filter out DataValues that do not have a sample (e.g., include only DataValues where ODM1.DataValues.SampleID IS NOT NULL).
-
-ODM2Core.Actions.ActionID = 
-ODM2Core.Actions.ActionTypeCV = 'Sample collection'
-ODM2Core.Actions.MethodID = 
-ODM2Core.Actions.BeginDateTime = 
-ODM2Core.Actions.BeginDateTimeUTCOffset = 
-ODM2Core.Actions.EndDateTime = 
-ODM2Core.Actions.EndDateTimeUTCOffset = 
-ODM2Core.Actions.ActionDescription = 'Sample collection'
-ODM2Core.Actions.ActionFileLink = 
 
 Populate ODM2Core.ActionBy for "Sample collection" Actions: Each "Sample collection" action is performed by a person. In ODM1, I only have the person that is affiliated with the Source record. So, I arbitrarily use that person as the "Sample collector".
 
