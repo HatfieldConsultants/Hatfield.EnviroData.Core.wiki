@@ -30,7 +30,8 @@ ODM2Core.SamplingFeatures.SamplingFeatureName:
 - NULL, or Site name, or Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- NULL, 'Lake', 'Water Quality Sample', etc...      
+- NULL, 'Lake', 'Water Quality Sample', etc...  
+    
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
 - NULL     
 
@@ -71,6 +72,7 @@ ODM2.Methods.MethodCode:
 - ''
 Set ODM2.Methods.MethodName:  
 - Could be NULL during a sampling action, and match to 'Method_Name' in the chemistry file during analysis  
+
 Set ODM2.Methods.MethodDescription:  
 - NULL  
 
@@ -84,16 +86,22 @@ ODM2.Methods.OrganizationID:
 
 ODM2Core.Organizations.OrganizationID:  
 - Identity
+
 ODM2Core.Organizations.OrganizationTypeCV:  
 -'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
+
 ODM2Core.Organizations.OrganizationCode:  
 - First 3 letters of Org Name  
+
 ODM2Core.Organization.OrganizationName:  
 - Lab_Name  
+
 ODM2Core.Organization.OrganizationDescription:  
 - 'A company providing field crew'
+
 ODM2Core.Organization.OrganizationLink:  
 - 'www.hatfieldgroup.ca' or other
+
 ODM2Core.Organization.ParentOrganizationID:  
 - NULL
 
