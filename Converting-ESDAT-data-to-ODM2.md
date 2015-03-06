@@ -322,22 +322,22 @@ ODM2Core.ProcessingLevels.Explanation =
 ODM2Core.Variables.VariableID:
 - ChemCode (chemistry file)  
 
-ODM2Core.Variables.VariableTypeCV:
+ODM2Core.Variables.VariableTypeCV:  
 - 
    
-ODM2Core.Variables.VariableCode:
+ODM2Core.Variables.VariableCode:  
 - 
      
-ODM2Core.Variables.VaribleNameCV:
+ODM2Core.Variables.VaribleNameCV:  
 - OriginalChemName
      
-ODM2Core.Variables.VariableDefinition:
+ODM2Core.Variables.VariableDefinition:  
 -  
     
-ODM2Core.Variables.SpeciationCV:
+ODM2Core.Variables.SpeciationCV:  
 -  
      
-ODM2Core.Variables.NoDataValue:
+ODM2Core.Variables.NoDataValue:  
 - 
      
 
