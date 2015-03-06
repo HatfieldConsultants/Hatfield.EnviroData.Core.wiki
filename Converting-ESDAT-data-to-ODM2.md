@@ -253,7 +253,7 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:
 - 
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Lab_Sample_ID , Lab_Report_Number, Sample_Type
+- Lab_Sample_ID , Lab_Report_Number, Sample_Type (Sample file)
 
 ## Result Annotations
 
@@ -319,21 +319,42 @@ ODM2Core.ProcessingLevels.Explanation =
 
 ## Variables
 
-ODM2Core.Variables.VariableID =   
-ODM2Core.Variables.VariableTypeCV =   
-ODM2Core.Variables.VariableCode =   
-ODM2Core.Variables.VaribleNameCV =   
-ODM2Core.Variables.VariableDefinition =  
-ODM2Core.Variables.SpeciationCV =   
-ODM2Core.Variables.NoDataValue =   
+ODM2Core.Variables.VariableID:
+- ChemCode (chemistry file)  
+
+ODM2Core.Variables.VariableTypeCV:
+- 
+   
+ODM2Core.Variables.VariableCode:
+- 
+     
+ODM2Core.Variables.VaribleNameCV:
+- OriginalChemName
+     
+ODM2Core.Variables.VariableDefinition:
+-  
+    
+ODM2Core.Variables.SpeciationCV:
+-  
+     
+ODM2Core.Variables.NoDataValue:
+- 
+     
 
 
-## Specimens in ODM2SamplingFeatures.RelatedFeatures:
+## RelatedFeatures:
 
-ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID = 
-ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV = 
-ODM2SamplingFeatures.FeatureParents.RelatedFeatureID = 
-ODM2SamplingFeatures.FeatureParents.SpatialOffsetID = NULL - don't need this for any of my samples
+ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID:  
+- 
+ 
+ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV: 
+-  
+
+ODM2SamplingFeatures.FeatureParents.RelatedFeatureID: 
+- Parent_Sample (sample file)
+
+ODM2SamplingFeatures.FeatureParents.SpatialOffsetID: 
+- NULL - don't need this for any of my samples
 Sample Collection Actions
 
 
@@ -454,3 +475,24 @@ ODM2.DataQuality.DataQualityDescription:
    
 ODM2.DataQuality.DataQualityLink:  
 - NULL  
+
+## DataSets
+
+ODM2.DataSets.DataSetID:
+- 
+
+ODM2.DataSets.DataSetUUID:
+-  SDG ()
+
+ODM2.DataSets.DataSetTypeCV:
+-  
+
+ODM2.DataSets.DataSetCode:
+-  
+
+ODM2.DataSets.DataSetTitle:
+-  
+
+ODM2.DataSets.DataSetAbstract:
+-  
+
