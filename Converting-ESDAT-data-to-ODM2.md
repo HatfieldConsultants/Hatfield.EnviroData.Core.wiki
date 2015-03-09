@@ -199,7 +199,7 @@ ODM2.ActionBy.IsActionLead:
 - true/false
 
 ODM2.ActionBy.RoleDescription:  
-- 'Field Technician'
+- 'Field Technician', 'Analyst'
 
 ## Feature Actions
 
@@ -395,82 +395,6 @@ ODM2SamplingFeatures.FeatureParents.RelatedFeatureID:
 
 ODM2SamplingFeatures.FeatureParents.SpatialOffsetID: 
 - NULL 
-
-## Sample Collection Actions
-
-Populate ODM2Core.ActionBy for "Sample collection" Actions: Each "Sample collection" action is performed by a person. In ODM1, I only have the person that is affiliated with the Source record. So, I arbitrarily use that person as the "Sample collector".
-
-Set ODM2Core.ActionBy.ActionID:  
-- ''
-    
-Set ODM2Core.ActionBy.AffiliationID:  
-- ''
-    
-Set ODM2Core.ActionBy.IsActionLead:  
-- 1
-
-Set ODM2Core.ActionBy.RoleDescription:  
-- 'Sample collector'
-
-Populate ODM2Core.FeatureActions for "Sample collection" Actions: Now I need to add records to the FeatureActions table linking the "Sample collection" Actions to the Specimen SamplingFeatures that were collected.
-
-ODM2Core.FeatureActions.SamplingFeatureID:  
-- '' 
-    
-ODM2Core.FeatureActions.ActionID:  
-- ''
-    
-## Sample Analysis Actions
-
-The "Sample analysis" Actions on the Specimens I just created for my water quality samples are the Actions that create the Measurement Results. So, I need to create a "Sample analysis" Action for each Specimen to link it to its Result. I don't have any information about the dates and times at which the "Sample analysis" Actions occurred and so I am just going to use the dates and times recorded with the DataValues in the ODM1 database.
-
-ODM2Core.Actions.ActionID:  
-- 
-    
-ODM2Core.Actions.ActionTypeCV:  
-- 'Sample analysis'
-ODM2Core.Actions.MethodID:  
-- ODM2.Methods.MethodID 
-
-ODM2Core.Actions.BeginDateTime:  
-- ''
-   
-ODM2Core.Actions.BeginDateTimeUTCOffset:  
-- ''
-    
-ODM2Core.Actions.EndDateTime:  
-- ''
-    
-ODM2Core.Actions.EndDateTimeUTCOffset:  
-- '' 
-    
-ODM2Core.Actions.ActionDescription:  
-- 'Sample laboratory analysis'
-
-ODM2Core.Actions.ActionFileLink:  
-- NULL
-
-## Action By
-
-ODM2Core.ActionBy.ActionID:  
-- ''
-    
-ODM2Core.ActionBy.AffiliationID:  
-- ''
-    
-ODM2Core.ActionBy.IsActionLead:  
-- 1
-
-ODM2Core.ActionBy.RoleDescription:  
-- 'Analyst'
-
-## Feature Actions
-
-ODM2Core.FeatureActions.SamplingFeatureID:  
-- ''
-    
-ODM2Core.FeatureActions.ActionID:  
-- ''
     
 
 ## Related Actions
@@ -614,7 +538,7 @@ ODM2.DataQuality.DataQualityLink:
 ## DataSets
 
 ODM2.DataSets.DataSetID:
-- 
+- ''
 
 ODM2.DataSets.DataSetUUID:
 -  SDG ()
