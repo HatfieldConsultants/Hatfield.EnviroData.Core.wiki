@@ -50,31 +50,31 @@ ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - ''
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- 
+- ''
  
 ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- 
+- ''
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
-- 
+- ''
    
 
 ## Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
-- 
+- ''
     
 Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- 
+- ''
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- 
+- ''
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- 
+- ''
     
 Set ODM2SamplingFeatures.Sites.LatLongDatumID:
-- 
+- ''
     
 
 ## Methods
@@ -256,19 +256,19 @@ ODM2Core.Results.ValueCount:
 - 1
 
 ODM2Core.Results.IntendedObservationSpacing: 
-- 
+- ''
 
 
 ## Result Extensions
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
 - Lab_Sample_ID , Lab_Report_Number (sample file)
@@ -276,13 +276,13 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:
 ## Sampling Feature Extensions
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- 
+- ''
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
 - Sample_Type (Sample file)
@@ -293,25 +293,25 @@ Annotations.ResultAnnotations.BridgeID:
 
 
 Annotations.ResultAnnotations.ResultID:  
-
+- ''
 
 Annotations.ResultAnnotations.AnnotationID:  
-
+- ''
 
 Annotations.ResultAnnotations.BeginDateTime:  
-
+- ''
 
 Annotations.ResultAnnotations.EndDateTime:  
-
+- ''
 
 Annotations.Annotations.AnnotationID:  
--  
+- ''
 
 Annotations.Annotations.AnnotationTypeCV:    
--  
+- ''
 
 Annotations.Annotations.AnnotationCode:  
--  
+- ''
 
 Annotations.Annotations.AnnotationText:  
 - Lab_Comments (sample file), Comments (chemistry file)  
@@ -331,30 +331,30 @@ Annotations.Annotations.CitationID:
 ## Units
 
 ODM2Core.Units.UnitsID:  
-- 
+- ''
 
 ODM2Core.Units.UnitsTypeCV :  
 - Result_Unit
 
 ODM2Core.Units.UnitsAbbreviation:   
-- 
+- ''
 
 ODM2Core.Units.UnitsName:   
--  
+- '' 
 
 ## Processing Levels
 
 ODM2Core.ProcessingLevels.ProcessingLevelID:  
-- 
+- ''
     
 ODM2Core.ProcessingLevels.ProcessingLevelCode:  
-- 
+- ''
     
 ODM2Core.ProcessingLevels.Definition:  
-- 
+- ''
    
 ODM2Core.ProcessingLevels.Explanation:  
-- 
+- ''
     
 
 ## Variables
@@ -363,32 +363,32 @@ ODM2Core.Variables.VariableID:
 - ChemCode (chemistry file)  
 
 ODM2Core.Variables.VariableTypeCV:  
-- 
+- ''
    
 ODM2Core.Variables.VariableCode:  
-- 
+- ''
      
 ODM2Core.Variables.VaribleNameCV:  
 - OriginalChemName
      
 ODM2Core.Variables.VariableDefinition:  
--  
+- '' 
     
 ODM2Core.Variables.SpeciationCV:  
--  
+- '' 
      
 ODM2Core.Variables.NoDataValue:  
-- 
+- ''
      
 
 
 ## RelatedFeatures:
 
 ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID:  
-- 
+- ''
  
 ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV: 
--  
+- '' 
 
 ODM2SamplingFeatures.FeatureParents.RelatedFeatureID: 
 - Parent_Sample (sample file)
@@ -401,10 +401,10 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 Populate ODM2Core.ActionBy for "Sample collection" Actions: Each "Sample collection" action is performed by a person. In ODM1, I only have the person that is affiliated with the Source record. So, I arbitrarily use that person as the "Sample collector".
 
 Set ODM2Core.ActionBy.ActionID:  
-- 
+- ''
     
 Set ODM2Core.ActionBy.AffiliationID:  
-- 
+- ''
     
 Set ODM2Core.ActionBy.IsActionLead:  
 - 1
@@ -415,10 +415,10 @@ Set ODM2Core.ActionBy.RoleDescription:
 Populate ODM2Core.FeatureActions for "Sample collection" Actions: Now I need to add records to the FeatureActions table linking the "Sample collection" Actions to the Specimen SamplingFeatures that were collected.
 
 ODM2Core.FeatureActions.SamplingFeatureID:  
-- 
+- '' 
     
 ODM2Core.FeatureActions.ActionID:  
-- 
+- ''
     
 ## Sample Analysis Actions
 
@@ -433,16 +433,16 @@ ODM2Core.Actions.MethodID:
 - ODM2.Methods.MethodID 
 
 ODM2Core.Actions.BeginDateTime:  
-- 
+- ''
    
 ODM2Core.Actions.BeginDateTimeUTCOffset:  
-- 
+- ''
     
 ODM2Core.Actions.EndDateTime:  
-- 
+- ''
     
 ODM2Core.Actions.EndDateTimeUTCOffset:  
-- 
+- '' 
     
 ODM2Core.Actions.ActionDescription:  
 - 'Sample laboratory analysis'
@@ -453,10 +453,10 @@ ODM2Core.Actions.ActionFileLink:
 ## Action By
 
 ODM2Core.ActionBy.ActionID:  
-- 
+- ''
     
 ODM2Core.ActionBy.AffiliationID:  
-- 
+- ''
     
 ODM2Core.ActionBy.IsActionLead:  
 - 1
@@ -467,10 +467,10 @@ ODM2Core.ActionBy.RoleDescription:
 ## Feature Actions
 
 ODM2Core.FeatureActions.SamplingFeatureID:  
-- 
+- ''
     
 ODM2Core.FeatureActions.ActionID:  
-- 
+- ''
     
 
 ## Related Actions
@@ -480,13 +480,13 @@ The "Sample collection" Activities are related to the "Sample analysis" Actions 
 Note: @MaxActionID and @SampleCount have to be calculated before either of the "Sample collection" or "Sample analysis" Actions are created in the database.
 
 ODM2Core.RelatedActions.ActionID:  
-- 
+- ''
     
 ODM2Core.RelatedActions.RelationshipTypeCV:  
-- 
+- ''
     
 ODM2Core.RelatedActions.RelatedActionID:  
-- 
+- ''
     
 
 ## MeasurementResults for Sample-based Results
@@ -494,7 +494,7 @@ ODM2Core.RelatedActions.RelatedActionID:
 Add the records for each Measurement Result to the MeasurementResults table.
 
 ODM2Results.MeasurementResults.ResultID:  
-- 
+- ''
     
 ODM2Results.MeasurementResults.XLocation:  
 - NULL
@@ -509,47 +509,47 @@ ODM2Results.MeasurementResults.YLocationUnitsID:
 - NULL
 
 ODM2Results.MeasurementResults.ZLocation:  
-- 
+- '' 
 
 ODM2Results.MeasurementResults.ZLocationUnitsID:  
-- 
+- ''
     
 ODM2Results.MeasurementResults.SpatialReferenceID:  
-- 
+- ''
     
 ODM2Results.MeasurementResults.CensorCodeCV:  
-- 
+- ''
    
 ODM2Results.MeasurementResults.QualityCodeCV:  
 - NULL
 
 ODM2Results.MeasurementResults.AggregationStatisticCV:  
-- 
+- ''
   
 ODM2Results.MeasurementResults.TimeAggregationInterval:  
-- 
+- ''
     
 ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID:  
-- 
+- ''
     
 
 ## MeasurementResultValues for Sample-based Results
 
 
 ODM2Results.MeasurementResultValues.ValueID:  
-- 
+- ''
     
 ODM2Results.MeasurementResultValues.ResultID:  
-- 
+- '' 
     
 ODM2Results.ResultValues.DataValue:  
-- 
+- ''
     
 ODM2Results.ResultValues.ValueDateTime:  
 - Analysed_Date  
 
 ODM2Results.ResultValues.ValueDateTimeUTCOffset:  
-- 
+- ''
     
 
 ## Annotations for ResultValues
@@ -557,16 +557,16 @@ ODM2Results.ResultValues.ValueDateTimeUTCOffset:
 ## Adding records to the ODM2Annotations.Annotations table:
 
 ODM2Annotations.Annotations.AnnotationID:  
-- 
+- ''
     
 ODM2Annotations.Annotations.AnnotationTypeCV:  
-- 
+- ''
     
 ODM2Annotations.Annotations.AnnotationCode:  
-- 
+- ''
     
 ODM2Annotations.Annotations.AnnotationText:  
-- 
+- ''
    
 ODM2Annotations.Annotations.AnnotationDateTime:  
 - NULL
@@ -581,10 +581,10 @@ ODM2Annotations.Annotations.AnnotatorID:
 ## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 ODM2Annotations.MeasurementResultValueAnnotations.ValueID:  
-- 
+- ''
    
 ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:  
-- 
+- ''
      
 
 
@@ -620,13 +620,13 @@ ODM2.DataSets.DataSetUUID:
 -  SDG ()
 
 ODM2.DataSets.DataSetTypeCV:
--  
+- ''
 
 ODM2.DataSets.DataSetCode:
--  
+- ''  
 
 ODM2.DataSets.DataSetTitle:
--  
+- ''  
 
 ODM2.DataSets.DataSetAbstract:
--  
+- '' 
