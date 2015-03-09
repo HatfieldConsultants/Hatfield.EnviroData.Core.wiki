@@ -159,7 +159,7 @@ ODM2Core.Affiliations.PrimaryEmail:
 -  ''  
 
 ODM2Core.Affiliations.PrimaryAddress:  
--  
+- ''
 
 ODM2Core.Affiliations.PersonLink:  
 - NULL  
