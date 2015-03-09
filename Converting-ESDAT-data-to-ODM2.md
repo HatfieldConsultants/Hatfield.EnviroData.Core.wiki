@@ -554,3 +554,14 @@ ODM2.DataSets.DataSetTitle:
 
 ODM2.DataSets.DataSetAbstract:
 - '' 
+
+## DataSet Results
+
+ODM2.DataSetsResults.BridgeID  
+- ''
+
+ODM2.DataSetsResults.DataSetID  
+- ''
+
+ODM2.DataSetsResults.ResultID  
+- ''
