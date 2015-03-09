@@ -6,13 +6,13 @@ Required ODM2 Schemas
 
 The following ODM2 schemas are required for the transformation:
 
-ODM2Core
-ODM2DataQuality
-ODM2ExtensionProperties
-ODM2SamplingFeatures
-ODM2Results
-ODM2Annotations
-ODM2CV 
+- ODM2Core
+- ODM2DataQuality
+- ODM2ExtensionProperties
+- ODM2SamplingFeatures
+- ODM2Results
+- ODM2Annotations
+- ODM2CV 
 
 
 ## SamplingFeatures:
