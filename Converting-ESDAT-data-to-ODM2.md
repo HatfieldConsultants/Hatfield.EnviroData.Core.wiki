@@ -47,7 +47,7 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 ## Specimen
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
-- 
+- ''
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
 - 
