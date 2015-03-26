@@ -106,7 +106,7 @@ ODM2Core.Organizations.OrganizationID:
 - Identity
 
 ODM2Core.Organizations.OrganizationTypeCV:  
--'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
+- 'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
 
 ODM2Core.Organizations.OrganizationCode:  
 - First 3 letters of Org Name  
