@@ -138,28 +138,34 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
-ODM2Core.People.PersonFirstName:  
-- identity
+ODM2Core.People.PersonID:  
+- Identity Column
 
-ODM2Core.People.PersonFirstName:
-- sampler or analyzer's first name 
+ODM2Core.People.PersonFirstName:  
+- Obtain from CoC??
+
+ODM2Core.People.PersonMiddleName:
+- NULL
 
 ODM2Core.People.PersonLastName: 
-- sampler or analyzer's last name 
+- Obtain from CoC?? 
 
 ## Affiliations  
+
+ODM2Core.Affiliations.AffiliationID:  
+- Identity column
 
 ODM2Core.Affiliations.PersonID:  
 - People.PersonID
 
 ODM2Core.Affiliations.OrganizationID:  
-- Organization.OrganizationID
+- Organization.OrganizationID (might vary depending on Sample or Chemistry file context)
 
 ODM2Core.Affiliations.IsPrimaryOrganizationContact:   
 - NULL
 
 ODM2Core.Affiliations.AffiliationStartDate:   
-- Now
+- Obtain from CoC, or DateTime.Now??
 
 ODM2Core.Affiliations.AffiliationEndDate:   
 - NULL
@@ -168,10 +174,10 @@ ODM2Core.Affiliations.PrimaryPhone:
 - NULL  
  
 ODM2Core.Affiliations.PrimaryEmail:  
--  ''  
+-  'dummy text'??  
 
 ODM2Core.Affiliations.PrimaryAddress:  
-- ''
+- NULL
 
 ODM2Core.Affiliations.PersonLink:  
 - NULL  
