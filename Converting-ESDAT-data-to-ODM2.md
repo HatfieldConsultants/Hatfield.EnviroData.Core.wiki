@@ -1,4 +1,4 @@
-**This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations** 
+***This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
 The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory.
 
@@ -14,6 +14,7 @@ The following ODM2 schemas are required for the transformation:
 - ODM2Annotations
 - ODM2CV 
 
+**This document is structured as to go through each entity in the ODM and relate columns to sample/chemistry files from various laboratories**  
 
 ## SamplingFeatures:
 
