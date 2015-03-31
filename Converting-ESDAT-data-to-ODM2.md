@@ -34,7 +34,8 @@ ODM2Core.SamplingFeatures.SamplingFeatureName:
 - Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- NULL, 'Lake', 'Water Quality Sample', etc...  
+- NULL, or from Chain of Custody  
+
     
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
 - NULL     
@@ -43,7 +44,8 @@ ODM2Core.SamplingFeatures.FeatureGeometry:
 - NULL      
 
 ODM2Core.SamplingFeatures.Elevation_m:  
-- Depth (from sample file)     
+- NULL, or  
+- Sample file --> Depth 
 
 ODM2Core.SamplingFeautres.ElevationDatumCV:  
 - NULL      
@@ -51,16 +53,16 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 ## Specimen
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
-- ''
+- References SamplingFeatures.SamplingFeatureUUID  
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- ''
+- Obtain from Chain of Custody (e.g., aquatic sample, core, etc.)  
  
 ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- ''
+- Obtain from Chain of Custody (i.e. water, sediment, etc.)
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
-- ''
+- true
    
 
 ## Sites
