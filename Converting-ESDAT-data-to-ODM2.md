@@ -68,34 +68,36 @@ ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 ## Sites
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
-- ''
+- References SamplingFeatures.SamplingFeatureUUID 
     
 Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- ''
+- Sample File --> Obtain from CoC, and match to a CV (http://mmisw.org/orr/#http://mmisw.org/ont/odm2/SiteType)  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- ''
+- Sample File --> Obtain from CoC
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- ''
+- Sample File --> Obtain from CoC
     
-Set ODM2SamplingFeatures.Sites.LatLongDatumID:
-- ''
+Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
+- Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
     
 
 ## Methods
 
 ODM2.Methods.MethodID:  
-- identity  
+- Identity column
 
 ODM2.Methods.MethodTypeCV:  
-- 'Observation' (or is it 'Instrument Deployment') when making a site visit (sample file), 'SpecimenAnalysis' when the lab analyses a sample (chemistry file)  
+- Sample File --> 'Observation' (or 'Instrument Deployment') when making a site visit 
+- Chemistry File --> 'SpecimenAnalysis' when the lab analyses a sample  
 
 ODM2.Methods.MethodCode:  
-- ''
+- A text code identifiying the method (e.g., EPA 650.2)??  
 
 Set ODM2.Methods.MethodName:  
-- Could be NULL during a sampling action, and match to 'Method_Name' in the chemistry file during analysis  
+- Sample File -->  'Collection'?? 
+- Chemistry File --> 'Method_Name'   
 
 Set ODM2.Methods.MethodDescription:  
 - NULL  
@@ -104,12 +106,15 @@ ODM2.Methods.MethodLink:
 - NULL 
 
 ODM2.Methods.OrganizationID:
-- Organizations.OrganizationID (First the Organization responsible for the sample collection, i.e. Hatfield, and then the lab performing the analysis i.e. Maxxam)  
+- NULL, or  
+- Organizations.OrganizationID 
+- Sample File --> Organization responsible for the sample collection, i.e. Hatfield
+- Chemistry File --> the lab performing the analysis (i.e. Maxxam)  
 
 ## Organizations
 
 ODM2Core.Organizations.OrganizationID:  
-- Identity
+- Identity column
 
 ODM2Core.Organizations.OrganizationTypeCV:  
 - 'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
@@ -118,13 +123,14 @@ ODM2Core.Organizations.OrganizationCode:
 - First 3 letters of Org Name  
 
 ODM2Core.Organization.OrganizationName:  
-- Lab_Name, for the chemistry file  
+- Chemistry File --> Lab_Name  
+- Sample File --> Get from CoC
 
 ODM2Core.Organization.OrganizationDescription:  
-- 'A company providing field crew'
+- NULL
 
 ODM2Core.Organization.OrganizationLink:  
-- 'www.hatfieldgroup.ca' or other
+- NULL
 
 ODM2Core.Organization.ParentOrganizationID:  
 - NULL
