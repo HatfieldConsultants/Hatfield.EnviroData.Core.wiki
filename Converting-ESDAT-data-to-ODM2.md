@@ -185,22 +185,23 @@ ODM2Core.Affiliations.PersonLink:
 ## Actions
 
 ODM2.Actions.ActionID:  
-- identity
+- Identity column  
 
 ODM2.Actions.ActionTypeCV:  
-- 'Instrument Deployment', 'Sample collection', 'Specimen Analysis'
+- Sample File --> 'Instrument Deployment', 'Sample collection' 
+- Chemistry File --> 'Specimen Analysis'
 
 ODM2.Actions.BeginDateTime:  
-- ??
+- Sample File --> Sampled_Date_Time (applies to Chemistry File as well)
 
 ODM2.Actions.EndDateTime:  
-- Sampled_Date_Time
+- NULL
 
 ODM2.Actions.EndDateTimeUTCOffset:  
 - NULL
 
 ODM2.Actions.ActionDescription:   
-- 'Sample collection', 'Specimen Analysis' or whatever it is
+- NULL
 
 ODM2.Actions.ActionFileLink:    
 - NULL  
