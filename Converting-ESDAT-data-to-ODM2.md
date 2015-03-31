@@ -18,16 +18,20 @@ The following ODM2 schemas are required for the transformation:
 ## SamplingFeatures:
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
-- When referring to the sample file, this maps to Field_ID; for a chemistry file, this references the Sample file's Results.UUID    
+- Sample file --> Field_ID  
+- Chemistry file --> Reference to Sample file's Results.UUID    
 
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- 'Site' for a sample file, 'Specimen' for a chemistry file    
+- Sample file --> Site  
+- Chemistry file --> Specimen       
 
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
-- '???'      
+- NOT NULL, 'A short but meaningful text identifier for the sampling feature.'      
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
-- NULL, or Site name, or Specimen name    
+- NULL, or 
+- Sample file --> Site name (from Chain of Custody)
+- Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
 - NULL, 'Lake', 'Water Quality Sample', etc...  
