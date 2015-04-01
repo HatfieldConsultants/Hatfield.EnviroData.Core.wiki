@@ -461,14 +461,17 @@ The "Sample collection" Activities are related to the "Sample analysis" Actions 
 
 Note: @MaxActionID and @SampleCount have to be calculated before either of the "Sample collection" or "Sample analysis" Actions are created in the database.
 
-ODM2Core.RelatedActions.ActionID:  
+ODM2Core.RelatedActions.RelationID:  
 - ''
+
+ODM2Core.RelatedActions.ActionID:  
+- Action.ActionID
     
 ODM2Core.RelatedActions.RelationshipTypeCV:  
-- ''
+- ??
     
 ODM2Core.RelatedActions.RelatedActionID:  
-- ''
+- Action.ActionID (of the related action)
     
 
 ## MeasurementResults for Sample-based Results
@@ -476,7 +479,7 @@ ODM2Core.RelatedActions.RelatedActionID:
 Add the records for each Measurement Result to the MeasurementResults table.
 
 ODM2Results.MeasurementResults.ResultID:  
-- ''
+- Result.ResultUUID
     
 ODM2Results.MeasurementResults.XLocation:  
 - NULL
@@ -491,28 +494,28 @@ ODM2Results.MeasurementResults.YLocationUnitsID:
 - NULL
 
 ODM2Results.MeasurementResults.ZLocation:  
-- '' 
+- NULL  
 
 ODM2Results.MeasurementResults.ZLocationUnitsID:  
-- ''
+- NULL
     
 ODM2Results.MeasurementResults.SpatialReferenceID:  
-- ''
+- NULL
     
 ODM2Results.MeasurementResults.CensorCodeCV:  
-- ''
+- ??
    
 ODM2Results.MeasurementResults.QualityCodeCV:  
-- NULL
+- ??
 
 ODM2Results.MeasurementResults.AggregationStatisticCV:  
-- ''
+- ??
   
 ODM2Results.MeasurementResults.TimeAggregationInterval:  
-- ''
+- ??
     
 ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID:  
-- ''
+- ??
     
 
 ## MeasurementResultValues for Sample-based Results
