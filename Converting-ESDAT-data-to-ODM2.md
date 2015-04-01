@@ -522,19 +522,19 @@ ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID:
 
 
 ODM2Results.MeasurementResultValues.ValueID:  
-- ''
+- Identity column
     
 ODM2Results.MeasurementResultValues.ResultID:  
-- '' 
+- MeasurementResult.ResultID
     
 ODM2Results.ResultValues.DataValue:  
-- ''
+- Chemistry File --> Result
     
 ODM2Results.ResultValues.ValueDateTime:  
 - Analysed_Date  
 
 ODM2Results.ResultValues.ValueDateTimeUTCOffset:  
-- ''
+- ??
     
 
 ## Annotations for ResultValues
