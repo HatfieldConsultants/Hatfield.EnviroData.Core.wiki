@@ -578,22 +578,27 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 ## Data Quality
 
 ODM2.DataQuality.DataQualityID:  
-- identity
+- Identity column
    
 ODM2.DataQuality.DataQualityTypeCV:  
-- 'MethodDetectionLimit', 'LowerConfidenceLimit', etc.
+- 'MethodDetectionLimit'  
+- 'LowerConfidenceLimit'  
 
 ODM2.DataQuality.DataQualityCode:  
-- 'ECL', 'LCL', etc   
+- ECL 
+- LCL
+- EQL   
 
 ODM2.DataQuality.DataQualityValue:  
-- UCL, LCL, EQL 
+- UCL
+- LCL
+- EQL 
 
 ODM2.DataQuality.DataQualityValueUnitsID:  
 - EQL_Units 
 
 ODM2.DataQuality.DataQualityDescription:  
-- ''
+- NULL
    
 ODM2.DataQuality.DataQualityLink:  
 - NULL  
@@ -601,30 +606,30 @@ ODM2.DataQuality.DataQualityLink:
 ## DataSets
 
 ODM2.DataSets.DataSetID:
-- ''
+- Identity column
 
 ODM2.DataSets.DataSetUUID:
--  SDG ()
+-  SDG ??
 
 ODM2.DataSets.DataSetTypeCV:
-- ''
+- ??
 
 ODM2.DataSets.DataSetCode:
-- ''  
+- ??  
 
 ODM2.DataSets.DataSetTitle:
-- ''  
+- Obtain from CoC ??
 
 ODM2.DataSets.DataSetAbstract:
-- '' 
+- ?? 
 
 ## DataSet Results
 
 ODM2.DataSetsResults.BridgeID  
-- ''
+- NULL
 
 ODM2.DataSetsResults.DataSetID  
-- ''
+- DataSet.DataSetID
 
 ODM2.DataSetsResults.ResultID  
-- ''
+- Result.ResultID
