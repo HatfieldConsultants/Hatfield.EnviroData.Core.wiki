@@ -382,65 +382,72 @@ Annotations.Annotations.CitationID:
 ## Units
 
 ODM2Core.Units.UnitsID:  
-- ''
+- Identity column
 
 ODM2Core.Units.UnitsTypeCV :  
 - Result_Unit
 
 ODM2Core.Units.UnitsAbbreviation:   
-- ''
+- Take first 2 2 letters of column below
 
 ODM2Core.Units.UnitsName:   
-- '' 
+- Result_Unit
+
+ODM2Core.Units.UnitsLink:   
+- NULL 
 
 ## Processing Levels
 
 ODM2Core.ProcessingLevels.ProcessingLevelID:  
-- ''
+- Identity column
     
 ODM2Core.ProcessingLevels.ProcessingLevelCode:  
-- ''
+- ??
     
 ODM2Core.ProcessingLevels.Definition:  
-- ''
+- NULL
    
 ODM2Core.ProcessingLevels.Explanation:  
-- ''
+- NULL
     
 
 ## Variables
 
 ODM2Core.Variables.VariableID:
-- ChemCode (chemistry file)  
+- Chemistry File --> ChemCode   
 
 ODM2Core.Variables.VariableTypeCV:  
-- ''
+- Chemical??
    
 ODM2Core.Variables.VariableCode:  
-- ''
+- Take first 2 letters of variable name??
      
 ODM2Core.Variables.VaribleNameCV:  
-- OriginalChemName
+- Chemistry File --> OriginalChemName
      
 ODM2Core.Variables.VariableDefinition:  
-- '' 
+- NULL 
     
 ODM2Core.Variables.SpeciationCV:  
-- '' 
+- NULL 
      
 ODM2Core.Variables.NoDataValue:  
-- ''
+- ??
      
 
 
 ## RelatedFeatures:
 
+ODM2SamplingFeatures.RelatedFeatures.RelationID
+- Identity column
+
 ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID:  
-- ''
+- SamplingFeature.SamplingFeatureUUID
  
 ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV: 
-- '' 
-
+- Sample File --> 'IsParentOf'   
+- Chemistry File --> 'IsChildOf'  
+ 
 ODM2SamplingFeatures.FeatureParents.RelatedFeatureID: 
 - Parent_Sample (sample file)
 
