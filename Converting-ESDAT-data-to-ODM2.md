@@ -539,19 +539,18 @@ ODM2Results.ResultValues.ValueDateTimeUTCOffset:
 
 ## Annotations for ResultValues
 
-## Adding records to the ODM2Annotations.Annotations table:
 
 ODM2Annotations.Annotations.AnnotationID:  
-- ''
+- Identity Column
     
 ODM2Annotations.Annotations.AnnotationTypeCV:  
-- ''
+- ??
     
 ODM2Annotations.Annotations.AnnotationCode:  
-- ''
+- NULL
     
 ODM2Annotations.Annotations.AnnotationText:  
-- ''
+- ??
    
 ODM2Annotations.Annotations.AnnotationDateTime:  
 - NULL
@@ -565,11 +564,14 @@ ODM2Annotations.Annotations.AnnotatorID:
 
 ## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
+ODM2Annotations.MeasurementResultValueAnnotations.BridgeID:  
+- NULL
+
 ODM2Annotations.MeasurementResultValueAnnotations.ValueID:  
-- ''
+- MeasurementResultValues.ValueID
    
 ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:  
-- ''
+- Annotation.AnnotationID
      
 
 
