@@ -1,6 +1,6 @@
 ***This document covers the transformation of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data to the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
-The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory. This document is structured as to go through each entity in the ODM and relate columns to the data in the aforementioned documents.
+The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory. This document is structured as to go through each entity in the ODM and relate its columns to the data in the aforementioned documents.
 
 Required ODM2 Schemas
 
@@ -208,25 +208,31 @@ ODM2.Actions.ActionFileLink:
 
 ## Action By
 
+ODM2.ActionBy.BridgeID:  
+- Primary key for a bridge table, enabling many-to-many joins. ??
+
 ODM2.ActionBy.ActionID:  
 - Actions.ActionID
 
 ODM2.ActionBy.AffiliationID:  
-- People.PersonID
+- Affiliations.AffiliationID
 
 ODM2.ActionBy.IsActionLead:  
-- true/false
+- true??
 
 ODM2.ActionBy.RoleDescription:  
-- 'Field Technician', 'Analyst'
+- NULL
 
 ## Feature Actions
 
+ODM2Core.FeatureActions.FeatureActionID:  
+- Identity column  
+
 ODM2Core.FeatureActions.SamplingFeatureID:  
-- SamplingFeatures.SamplingFeatureUUID
+- SamplingFeatures.SamplingFeatureUUID  
 
 ODM2Core.FeatureActions.ActionID:  
-- Actions.ActionID
+- Actions.ActionID  
 
 ## Results 
 
