@@ -237,22 +237,22 @@ ODM2Core.FeatureActions.ActionID:
 ## Results 
 
 ODM2Core.Results.ResultID: 
-- identity
+- Identity column
 
 ODM2Core.Results.ResultUUID: 
-- SampleCode
+- Chemistry File --> SampleCode
 
 ODM2Core.Results.FeatureActionID:  
 - FeatureActions.FeatureActionID
 
 ODM2Core.Results.ResultTypeCV: 
-- 'Measurement', '???'
+- 'Measurement'?? (CV term describing the result type (e.g., time series, measurement, etc.))
 
 ODM2Core.Results.VariableID:
 - Variable.VariableID
 
 ODM2Core.Results.UnitsID:
-- Units.UnitID, Result_Unit from chemistry file
+- Units.UnitID
 
 ODM2Core.Results.TaxonomicClassifierID: 
 - NULL
@@ -269,89 +269,115 @@ ODM2Core.Results.ValidDateTime:
 ODM2Core.Results.ValidDateTimeUTCOffset:   
 - NULL
 
-
 ODM2Core.Results.StatusCV:  
-- 'Complete'
+- NULL
 
 ODM2Core.Results.SampledMediumCV:  
-- Matrix_Type for sample file, for chem file obtain from COC?
-
+- Sample File --> Matrix_Type 
+- Chemistry File --> obtain from COC??
 
 ODM2Core.Results.ValueCount: 
-- 1
+- 1 ??
 
-ODM2Core.Results.IntendedObservationSpacing: 
-- ''
-
-
-## Result Extensions
+## Result Extension Properties
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- ''
+- ??
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- ''
+- Result.ResultUUID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- ''
+- Property.PropertyID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Lab_Sample_ID , Lab_Report_Number (sample file)
+- Sample File --> Lab_Sample_ID , Lab_Report_Number  
+
+## Extension Properties - Lab Sample Id
+
+ODM2.Property.PropertyID:
+- Identity column  
+
+ODM2.Property.PropertyName:
+- 'Lab Sample ID'
+
+ODM2.Property.PropertyDescription:
+- NULL
+
+ODM2.Property.PropertyDataTypeCV:
+- ??
+
+## Extension Properties - Lab Report Number
+
+ODM2.Property.PropertyID:
+- Identity column  
+
+ODM2.Property.PropertyName:
+- 'Lab Report Number'
+
+ODM2.Property.PropertyDescription:
+- NULL
+
+ODM2.Property.PropertyDataTypeCV:
+- ??
 
 ## Sampling Feature Extensions
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- ''
+- ??
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- ''
+ODM2ExtensionProperties.ResultExtensionPropertyValues.SamplingFeatureID:  
+- SamplingFeature.SamplingFeatureUUID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- ''
+- Property.PropertyID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Sample_Type (Sample file)
+- Sample File --> Sample_Type
 
 ## Result Annotations
 
 Annotations.ResultAnnotations.BridgeID:  
-
+- ??
 
 Annotations.ResultAnnotations.ResultID:  
-- ''
+- Result.ResultUUID
 
 Annotations.ResultAnnotations.AnnotationID:  
-- ''
+- Annotations.AnnotationID
 
 Annotations.ResultAnnotations.BeginDateTime:  
-- ''
+- Sample_Date_Time
 
 Annotations.ResultAnnotations.EndDateTime:  
-- ''
+- ??
+
+## Annotations
 
 Annotations.Annotations.AnnotationID:  
-- ''
+- Identity column
 
 Annotations.Annotations.AnnotationTypeCV:    
-- ''
+- ??
 
 Annotations.Annotations.AnnotationCode:  
-- ''
+- NULL
 
 Annotations.Annotations.AnnotationText:  
-- Lab_Comments (sample file), Comments (chemistry file)  
+- Sample File --> Lab_Comments 
+- Chemistry File --> Comments
 
 Annotations.Annotations.AnnotationDateTime:  
-- ''
+- NULL
 
 Annotations.Annotations.AnnotationUTCOffset:  
-- ''
+- NULL
 
 Annotations.Annotations.AnnotatorID:  
-- ''
+- NULL
   
 Annotations.Annotations.CitationID:  
-- ''
+- NULL
  
 ## Units
 
