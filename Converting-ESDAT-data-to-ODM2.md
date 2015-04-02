@@ -71,13 +71,13 @@ Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
 - References SamplingFeatures.SamplingFeatureUUID 
     
 Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- Sample File --> Obtain from CoC, and match to a CV (http://mmisw.org/orr/#http://mmisw.org/ont/odm2/SiteType)  
+- Sample File --> Obtain from CoC, and match to a CV (http://mmisw.org/ont/odm2/SiteType), or if unavailable set to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- Sample File --> Obtain from CoC
+- Sample File --> Obtain from CoC ??
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- Sample File --> Obtain from CoC
+- Sample File --> Obtain from CoC ??
     
 Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 - Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
@@ -165,7 +165,7 @@ ODM2Core.Affiliations.IsPrimaryOrganizationContact:
 - NULL
 
 ODM2Core.Affiliations.AffiliationStartDate:   
-- Obtain from CoC, or DateTime.Now??
+- Obtain from CoC, or if unavailable DateTime.Now??
 
 ODM2Core.Affiliations.AffiliationEndDate:   
 - NULL
@@ -274,7 +274,7 @@ ODM2Core.Results.StatusCV:
 
 ODM2Core.Results.SampledMediumCV:  
 - Sample File --> Matrix_Type 
-- Chemistry File --> obtain from COC??
+- Chemistry File --> obtain from COC, or default to 'Unknown' ??
 
 ODM2Core.Results.ValueCount: 
 - 1 ??
