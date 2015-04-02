@@ -30,11 +30,11 @@ ODM2Core.SamplingFeatures.SamplingFeatureCode:
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
 - NULL, or 
-- Sample file --> Site name (from Chain of Custody)
+- Sample file --> Site name (from CoC), or default to '' ??
 - Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- NULL, or from Chain of Custody  
+- obtain from CoC, default to NULL  
 
     
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
@@ -56,10 +56,10 @@ ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- Obtain from Chain of Custody (e.g., aquatic sample, core, etc.)  
+- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to '' ??  
  
 ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- Obtain from Chain of Custody (i.e. water, sediment, etc.)
+- Obtain from CoC (i.e. water, sediment, etc.), or default to '' ??
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 - true
@@ -618,7 +618,7 @@ ODM2.DataSets.DataSetCode:
 - ??  
 
 ODM2.DataSets.DataSetTitle:
-- Obtain from CoC ??
+- Obtain from CoC, or default to '' ??
 
 ODM2.DataSets.DataSetAbstract:
 - ?? 
