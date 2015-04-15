@@ -36,7 +36,7 @@ ODM2Core.SamplingFeatures.SamplingFeatureCode:
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
 - NULL, or 
-- Sample file --> Site name (from CoC), or default to '' ??
+- Sample file --> Site name (from CoC), or default to 'theSpecimenTypeIsUnknown'/individualSample' ??
 - Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
@@ -62,10 +62,10 @@ ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to '' ??  
+- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to 'theSpecimenTypeIsUnknown'/'individualSample'  ??  
  
 ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- Obtain from CoC (i.e. water, sediment, etc.), or default to '' ??
+- Obtain from CoC (i.e. water, sediment, etc.), or default to 'Unknown'/'LiquidAqueous' ??
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 - true
@@ -80,10 +80,10 @@ Set ODM2SamplingFeatures.Sites.SiteTypeCV:
 - Sample File --> Obtain from CoC, and match to a CV (http://mmisw.org/ont/odm2/SiteType), or if unavailable set to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- Sample File --> Obtain from CoC ??
+- Sample File --> Obtain from CoC, or default to 0 ??
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- Sample File --> Obtain from CoC ??
+- Sample File --> Obtain from CoC, or default to 0 ??
     
 Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 - Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
@@ -102,7 +102,7 @@ ODM2.Methods.MethodCode:
 - A text code identifiying the method (e.g., EPA 650.2)??  
 
 Set ODM2.Methods.MethodName:  
-- Sample File -->  'Collection'?? 
+- Sample File --> default to 'Collection'?? 
 - Chemistry File --> 'Method_Name'   
 
 Set ODM2.Methods.MethodDescription:  
@@ -148,13 +148,13 @@ ODM2Core.People.PersonID:
 - Identity Column
 
 ODM2Core.People.PersonFirstName:  
-- Obtain from CoC??
+- Obtain from CoC, or default to ‘’ ??
 
 ODM2Core.People.PersonMiddleName:
 - NULL
 
 ODM2Core.People.PersonLastName: 
-- Obtain from CoC?? 
+- Obtain from CoC, or default to ‘’ ?? 
 
 ## Affiliations  
 
@@ -180,7 +180,7 @@ ODM2Core.Affiliations.PrimaryPhone:
 - NULL  
  
 ODM2Core.Affiliations.PrimaryEmail:  
--  'dummy text'??  
+- Obtain from CoC, or default to ‘’
 
 ODM2Core.Affiliations.PrimaryAddress:  
 - NULL
@@ -252,7 +252,7 @@ ODM2Core.Results.FeatureActionID:
 - FeatureActions.FeatureActionID
 
 ODM2Core.Results.ResultTypeCV: 
-- 'Measurement'?? (CV term describing the result type (e.g., time series, measurement, etc.))
+- 'measurement' ?? 
 
 ODM2Core.Results.VariableID:
 - Variable.VariableID
