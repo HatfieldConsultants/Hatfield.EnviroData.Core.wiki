@@ -31,12 +31,11 @@ ODM2Core.SamplingFeatures.SamplingFeatureCode:
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
 - NULL, or 
-- Sample file --> Site name (from CoC), or default to 'theSpecimenTypeIsUnknown'/individualSample' ??
+- Sample file --> default to '' ??
 - Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
 - obtain from CoC, default to NULL  
-
     
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
 - NULL     
