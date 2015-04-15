@@ -275,7 +275,7 @@ ODM2Core.Results.StatusCV:
 
 ODM2Core.Results.SampledMediumCV:  
 - Sample File --> Matrix_Type 
-- Chemistry File --> obtain from COC, or default to 'Unknown' ??
+- Chemistry File --> obtain from COC, or default to 'liquidAqueous' ??
 
 ODM2Core.Results.ValueCount: 
 - 1 ??
@@ -351,7 +351,7 @@ Annotations.ResultAnnotations.BeginDateTime:
 - Sample_Date_Time
 
 Annotations.ResultAnnotations.EndDateTime:  
-- ??
+- default to DateTime.Now ??
 
 ## Annotations
 
@@ -504,13 +504,13 @@ ODM2Results.MeasurementResults.SpatialReferenceID:
 - NULL
     
 ODM2Results.MeasurementResults.CensorCodeCV:  
-- ??
+- 'greaterThan'/'lessThan'/'nonDetect'/'notCensored'/'presentButNotQuantified' ??
    
 ODM2Results.MeasurementResults.QualityCodeCV:  
-- ??
+- 'bad'/'good'/'marginal'/'none'/'unknown' ??
 
 ODM2Results.MeasurementResults.AggregationStatisticCV:  
-- ??
+- 'average'/'bestEasySystematicEstimator'/'categorical'/'constantOverInterval'/'continuous'/'cumulative'/'incremental'/'maximum'/'median'/'minimum'/'mode'/'sporadic'/'standardDeviation'/'unknown'/'variance'
   
 ODM2Results.MeasurementResults.TimeAggregationInterval:  
 - ??
@@ -545,13 +545,13 @@ ODM2Annotations.Annotations.AnnotationID:
 - Identity Column
     
 ODM2Annotations.Annotations.AnnotationTypeCV:  
-- ??
+- 'resultAnnotation'/'measurementResultValueAnnotation'
     
 ODM2Annotations.Annotations.AnnotationCode:  
 - NULL
     
 ODM2Annotations.Annotations.AnnotationText:  
-- ??
+- default to '' ??
    
 ODM2Annotations.Annotations.AnnotationDateTime:  
 - NULL
@@ -613,16 +613,16 @@ ODM2.DataSets.DataSetUUID:
 -  SDG ??
 
 ODM2.DataSets.DataSetTypeCV:
-- ??
+- 'multiTimeSeries'/'multiVariableSpecimenMeasurements'/'other'/'singleTimeSeries'/'specimenTimeSeries' ??
 
 ODM2.DataSets.DataSetCode:
-- ??  
+- default to '' ??  
 
 ODM2.DataSets.DataSetTitle:
 - Obtain from CoC, or default to '' ??
 
 ODM2.DataSets.DataSetAbstract:
-- ?? 
+- default to '' ?? 
 
 ## DataSet Results
 
