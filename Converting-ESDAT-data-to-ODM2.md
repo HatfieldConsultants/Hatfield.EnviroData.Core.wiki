@@ -311,7 +311,7 @@ ODM2.Property.PropertyDescription:
 - NULL
 
 ODM2.Property.PropertyDataTypeCV:
-- ??
+- 'integer'
 
 ## Extension Properties - Lab Report Number
 
@@ -325,7 +325,7 @@ ODM2.Property.PropertyDescription:
 - NULL
 
 ODM2.Property.PropertyDataTypeCV:
-- ??
+- 'integer'
 
 ## Sampling Feature Extensions
 
