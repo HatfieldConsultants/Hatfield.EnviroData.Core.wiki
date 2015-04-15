@@ -13,7 +13,13 @@ The following ODM2 schemas are required for the transformation:
 - ODM2Results
 - ODM2Annotations
 - ODM2CV 
- 
+
+Some CVs need clarification:
+
+- SpecimenTypeCV  
+- PropertyTypeCV  
+- ResultTypeCV  
+- PropertyDataTypeCV  
 
 ## SamplingFeatures:
 
