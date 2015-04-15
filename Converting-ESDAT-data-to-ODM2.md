@@ -14,12 +14,7 @@ The following ODM2 schemas are required for the transformation:
 - ODM2Annotations
 - ODM2CV 
 
-Some CVs need clarification:
-
-- SpecimenTypeCV  
-- PropertyTypeCV  
-- ResultTypeCV  
-- PropertyDataTypeCV  
+The CVs are available here: http://vocabulary.odm2.org/resulttype/
 
 ## SamplingFeatures:
 
