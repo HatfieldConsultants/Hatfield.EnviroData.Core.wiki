@@ -23,8 +23,8 @@ ODM2Core.SamplingFeatures.SamplingFeatureUUID:
 - Chemistry file --> Reference to Sample file's Results.UUID    
 
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- Sample file --> Site  
-- Chemistry file --> Specimen       
+- Sample file --> 'site'/'waterQualityStation' ??   
+- Chemistry file --> 'specimen'       
 
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
 - NOT NULL, 'A short but meaningful text identifier for the sampling feature.'      
