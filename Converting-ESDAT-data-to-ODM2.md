@@ -56,10 +56,10 @@ ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
  
 ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to 'theSpecimenTypeIsUnknown'/'individualSample'  ??  
+- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to 'individualSample'  
  
 ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- Obtain from CoC (i.e. water, sediment, etc.), or default to 'Unknown'/'LiquidAqueous' ??
+- Obtain from CoC (i.e. water, sediment, etc.), or default to 'LiquidAqueous'
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 - true
@@ -74,10 +74,10 @@ Set ODM2SamplingFeatures.Sites.SiteTypeCV:
 - Sample File --> Obtain from CoC, or default to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- Sample File --> Obtain from CoC, or default to 0 ??
+- Sample File --> Obtain from CoC, or default to -1.79E+308 
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- Sample File --> Obtain from CoC, or default to 0 ??
+- Sample File --> Obtain from CoC, or default to -1.79E+308
     
 Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 - Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
@@ -93,10 +93,10 @@ ODM2.Methods.MethodTypeCV:
 - Chemistry File --> 'SpecimenAnalysis' when the lab analyses a sample  
 
 ODM2.Methods.MethodCode:  
-- Auto incrementing column ??  
+- obtain from CoC or default to ''  
 
 Set ODM2.Methods.MethodName:  
-- Sample File --> default to 'Sample Collection'?? 
+- Sample File --> default to 'Sample Collection' 
 - Chemistry File --> 'Method_Name'   
 
 Set ODM2.Methods.MethodDescription:  
