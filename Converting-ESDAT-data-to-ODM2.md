@@ -124,7 +124,7 @@ ODM2Core.Organizations.OrganizationCode:
 
 ODM2Core.Organization.OrganizationName:  
 - Chemistry File --> Lab_Name  
-- Sample File --> Get from CoC
+- Sample File --> Get from CoC or default to '' 
 
 ODM2Core.Organization.OrganizationDescription:  
 - NULL
@@ -165,7 +165,7 @@ ODM2Core.Affiliations.IsPrimaryOrganizationContact:
 - NULL
 
 ODM2Core.Affiliations.AffiliationStartDate:   
-- Obtain from CoC, or if unavailable DateTime.Now??
+- Obtain from CoC, or if unavailable DateTime.Now ??
 
 ODM2Core.Affiliations.AffiliationEndDate:   
 - NULL
@@ -174,7 +174,7 @@ ODM2Core.Affiliations.PrimaryPhone:
 - NULL  
  
 ODM2Core.Affiliations.PrimaryEmail:  
-- Obtain from CoC, or default to ‘’
+- Obtain from CoC, or default to ''
 
 ODM2Core.Affiliations.PrimaryAddress:  
 - NULL
@@ -460,7 +460,7 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
 ODM2Core.RelatedActions.RelationID:  
-- ''
+- Auto-incrementing identity column
 
 ODM2Core.RelatedActions.ActionID:  
 - Action.ActionID
