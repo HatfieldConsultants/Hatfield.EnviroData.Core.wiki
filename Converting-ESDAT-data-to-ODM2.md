@@ -23,7 +23,7 @@ ODM2Core.SamplingFeatures.SamplingFeatureUUID:
 - Chemistry file --> Reference to Sample file's Results.UUID    
 
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- Sample file --> 'site'/'waterQualityStation' ??   
+- Sample file --> 'site'    
 - Chemistry file --> 'specimen'       
 
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
@@ -31,7 +31,7 @@ ODM2Core.SamplingFeatures.SamplingFeatureCode:
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
 - NULL, or 
-- Sample file --> default to '' ??
+- Sample file --> Obtain from COC or default to '' 
 - Chemistry file --> Specimen name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
