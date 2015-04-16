@@ -19,20 +19,16 @@ The CVs are available here: http://vocabulary.odm2.org/resulttype/
 ## SamplingFeatures:
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
-- Sample file --> Field_ID  
-- Chemistry file --> Reference to Sample file's Results.UUID    
+- Field_ID, Reference to Results.UUID    
 
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- Sample file --> 'site'    
-- Chemistry file --> 'specimen'       
+- 'site', 'specimen'       
 
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
-- NOT NULL, 'A short but meaningful text identifier for the sampling feature.'      
+- default to ''      
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
-- NULL, or 
-- Sample file --> Obtain from COC or default to '' 
-- Chemistry file --> Specimen name    
+- NULL, or obtain from COC or default to '', Specimen_name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
 - obtain from CoC, default to NULL  
@@ -44,8 +40,7 @@ ODM2Core.SamplingFeatures.FeatureGeometry:
 - NULL      
 
 ODM2Core.SamplingFeatures.Elevation_m:  
-- NULL, or  
-- Sample file --> Depth 
+- NULL, or Depth 
 
 ODM2Core.SamplingFeautres.ElevationDatumCV:  
 - NULL      
@@ -74,10 +69,10 @@ Set ODM2SamplingFeatures.Sites.SiteTypeCV:
 - Sample File --> Obtain from CoC, or default to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
-- Sample File --> Obtain from CoC, or default to -1.79E+308 
+- Obtain from CoC, or default to -1.79E+308 
     
 Set ODM2SamplingFeatures.Sites.Longitude:
-- Sample File --> Obtain from CoC, or default to -1.79E+308
+- Obtain from CoC, or default to -1.79E+308
     
 Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 - Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
@@ -89,15 +84,13 @@ ODM2.Methods.MethodID:
 - Identity column
 
 ODM2.Methods.MethodTypeCV:  
-- Sample File --> 'Observation' (or 'Instrument Deployment') when making a site visit 
-- Chemistry File --> 'SpecimenAnalysis' when the lab analyses a sample  
+- 'fieldActivity' when making a site visit, 'specimenAnalysis' when the lab analyses a sample  
 
 ODM2.Methods.MethodCode:  
 - obtain from CoC or default to ''  
 
 Set ODM2.Methods.MethodName:  
-- Sample File --> default to 'Sample Collection' 
-- Chemistry File --> 'Method_Name'   
+- Default to 'Sample Collection', or Method_Name   
 
 Set ODM2.Methods.MethodDescription:  
 - NULL  
@@ -106,10 +99,7 @@ ODM2.Methods.MethodLink:
 - NULL 
 
 ODM2.Methods.OrganizationID:
-- NULL, or  
-- Organizations.OrganizationID 
-- Sample File --> Organization responsible for the sample collection, i.e. Hatfield
-- Chemistry File --> the lab performing the analysis (i.e. Maxxam)  
+- NULL, or Organizations.OrganizationID
 
 ## Organizations
 
@@ -123,8 +113,7 @@ ODM2Core.Organizations.OrganizationCode:
 - First 3 letters of Org Name  
 
 ODM2Core.Organization.OrganizationName:  
-- Chemistry File --> Lab_Name  
-- Sample File --> Get from CoC or default to '' 
+- Lab_Name, get from CoC or default to '' 
 
 ODM2Core.Organization.OrganizationDescription:  
 - NULL
@@ -188,11 +177,10 @@ ODM2.Actions.ActionID:
 - Identity column  
 
 ODM2.Actions.ActionTypeCV:  
-- Sample File --> 'instrumentDeployment', 'specimenCollection' 
-- Chemistry File --> 'specimenAnalysis'
+- 'specimenCollection', 'specimenAnalysis'
 
 ODM2.Actions.BeginDateTime:  
-- Sample File --> Sampled_Date_Time (applies to Chemistry File as well)
+- Sampled_Date_Time 
 
 ODM2.Actions.EndDateTime:  
 - NULL
@@ -218,7 +206,7 @@ ODM2.ActionBy.AffiliationID:
 - Affiliations.AffiliationID
 
 ODM2.ActionBy.IsActionLead:  
-- true??
+- true
 
 ODM2.ActionBy.RoleDescription:  
 - NULL
@@ -240,13 +228,13 @@ ODM2Core.Results.ResultID:
 - Identity column
 
 ODM2Core.Results.ResultUUID: 
-- Chemistry File --> SampleCode
+- SampleCode
 
 ODM2Core.Results.FeatureActionID:  
 - FeatureActions.FeatureActionID
 
 ODM2Core.Results.ResultTypeCV: 
-- 'measurement' ?? 
+- 'measurement' 
 
 ODM2Core.Results.VariableID:
 - Variable.VariableID
@@ -273,8 +261,7 @@ ODM2Core.Results.StatusCV:
 - NULL
 
 ODM2Core.Results.SampledMediumCV:  
-- Sample File --> Matrix_Type 
-- Chemistry File --> obtain from COC, or default to 'liquidAqueous' ??
+- Matrix_Type, obtain from COC, or default to 'liquidAqueous' 
 
 ODM2Core.Results.ValueCount: 
 - 1 ??
@@ -291,7 +278,7 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:
 - Property.PropertyID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Sample File --> Lab_Sample_ID , Lab_Report_Number  
+- Lab_Sample_ID , Lab_Report_Number  
 
 ## Extension Properties - Lab Sample Id
 
@@ -333,7 +320,7 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:
 - Property.PropertyID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Sample File --> Sample_Type
+- Sample_Type
 
 ## Result Annotations
 
@@ -364,8 +351,7 @@ Annotations.Annotations.AnnotationCode:
 - NULL
 
 Annotations.Annotations.AnnotationText:  
-- Sample File --> Lab_Comments 
-- Chemistry File --> Comments
+- Lab_Comments, Comments
 
 Annotations.Annotations.AnnotationDateTime:  
 - NULL
@@ -414,25 +400,25 @@ ODM2Core.ProcessingLevels.Explanation:
 ## Variables
 
 ODM2Core.Variables.VariableID:
-- Chemistry File --> ChemCode   
+- ChemCode   
 
 ODM2Core.Variables.VariableTypeCV:  
 - 'Chemistry'/'WaterQuality'/'Hydrology'/'Unknown' ??
    
 ODM2Core.Variables.VariableCode:  
-- Take first 2 letters of variable name??
+- default to ''
      
 ODM2Core.Variables.VaribleNameCV:  
-- Chemistry File --> OriginalChemName
+- OriginalChemName
      
 ODM2Core.Variables.VariableDefinition:  
 - NULL 
     
 ODM2Core.Variables.SpeciationCV:  
-- 'notApplicable' ?? 
+- 'notApplicable' 
      
 ODM2Core.Variables.NoDataValue:  
-- -9999 ??
+- -9999 
      
 
 
@@ -445,11 +431,10 @@ ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID:
 - SamplingFeature.SamplingFeatureUUID
  
 ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV: 
-- Sample File --> 'IsParentOf'   
-- Chemistry File --> 'IsChildOf'  
+- 'IsParentOf', 'IsChildOf'  
  
 ODM2SamplingFeatures.FeatureParents.RelatedFeatureID: 
-- Parent_Sample (sample file)
+- Parent_Sample 
 
 ODM2SamplingFeatures.FeatureParents.SpatialOffsetID: 
 - NULL 
@@ -466,7 +451,7 @@ ODM2Core.RelatedActions.ActionID:
 - Action.ActionID
     
 ODM2Core.RelatedActions.RelationshipTypeCV:  
-- 'isParentOf'/'isChildOf' ??
+- 'isParentOf', 'isChildOf' ??
     
 ODM2Core.RelatedActions.RelatedActionID:  
 - Action.ActionID (of the related action)
@@ -506,8 +491,8 @@ ODM2Results.MeasurementResults.CensorCodeCV:
 ODM2Results.MeasurementResults.QualityCodeCV:  
 - 'bad'/'good'/'marginal'/'none'/'unknown' ??
 
-ODM2Results.MeasurementResults.AggregationStatisticCV:  
-- 'average'/'bestEasySystematicEstimator'/'categorical'/'constantOverInterval'/'continuous'/'cumulative'/'incremental'/'maximum'/'median'/'minimum'/'mode'/'sporadic'/'standardDeviation'/'unknown'/'variance'
+ODM2Results.MeasurementResults.AggregationStatisticCV:
+- 'average'/'bestEasySystematicEstimator'/'categorical'/'constantOverInterval'/'continuous'/'cumulative'/'incremental'/'maximum'/'median'/'minimum'/'mode'/'sporadic'/'standardDeviation'/'unknown'/'variance' ??
   
 ODM2Results.MeasurementResults.TimeAggregationInterval:  
 - ??
