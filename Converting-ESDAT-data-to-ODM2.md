@@ -71,7 +71,7 @@ Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
 - References SamplingFeatures.SamplingFeatureUUID 
     
 Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- Sample File --> Obtain from CoC, and match to a CV (http://mmisw.org/ont/odm2/SiteType), or if unavailable set to 'Unknown'  
+- Sample File --> Obtain from CoC, or default to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
 - Sample File --> Obtain from CoC, or default to 0 ??
@@ -93,10 +93,10 @@ ODM2.Methods.MethodTypeCV:
 - Chemistry File --> 'SpecimenAnalysis' when the lab analyses a sample  
 
 ODM2.Methods.MethodCode:  
-- A text code identifiying the method (e.g., EPA 650.2)??  
+- Auto incrementing column ??  
 
 Set ODM2.Methods.MethodName:  
-- Sample File --> default to 'Collection'?? 
+- Sample File --> default to 'Sample Collection'?? 
 - Chemistry File --> 'Method_Name'   
 
 Set ODM2.Methods.MethodDescription:  
@@ -142,13 +142,13 @@ ODM2Core.People.PersonID:
 - Identity Column
 
 ODM2Core.People.PersonFirstName:  
-- Obtain from CoC, or default to ‘’ ??
+- Obtain from CoC, or default to ‘’ 
 
 ODM2Core.People.PersonMiddleName:
 - NULL
 
 ODM2Core.People.PersonLastName: 
-- Obtain from CoC, or default to ‘’ ?? 
+- Obtain from CoC, or default to ‘’  
 
 ## Affiliations  
 
@@ -188,8 +188,8 @@ ODM2.Actions.ActionID:
 - Identity column  
 
 ODM2.Actions.ActionTypeCV:  
-- Sample File --> 'Instrument Deployment', 'Sample collection' 
-- Chemistry File --> 'Specimen Analysis'
+- Sample File --> 'instrumentDeployment', 'specimenCollection' 
+- Chemistry File --> 'specimenAnalysis'
 
 ODM2.Actions.BeginDateTime:  
 - Sample File --> Sampled_Date_Time (applies to Chemistry File as well)
@@ -358,7 +358,7 @@ Annotations.Annotations.AnnotationID:
 - Identity column
 
 Annotations.Annotations.AnnotationTypeCV:    
-- ??
+- 'resultAnnotation' ??  
 
 Annotations.Annotations.AnnotationCode:  
 - NULL
@@ -402,7 +402,7 @@ ODM2Core.ProcessingLevels.ProcessingLevelID:
 - Identity column
     
 ODM2Core.ProcessingLevels.ProcessingLevelCode:  
-- ??
+- auto-incrementing column
     
 ODM2Core.ProcessingLevels.Definition:  
 - NULL
@@ -417,7 +417,7 @@ ODM2Core.Variables.VariableID:
 - Chemistry File --> ChemCode   
 
 ODM2Core.Variables.VariableTypeCV:  
-- Chemical??
+- 'Chemistry'/'WaterQuality'/'Hydrology'/'Unknown' ??
    
 ODM2Core.Variables.VariableCode:  
 - Take first 2 letters of variable name??
@@ -429,10 +429,10 @@ ODM2Core.Variables.VariableDefinition:
 - NULL 
     
 ODM2Core.Variables.SpeciationCV:  
-- NULL 
+- 'notApplicable' ?? 
      
 ODM2Core.Variables.NoDataValue:  
-- ??
+- -9999 ??
      
 
 
@@ -459,8 +459,6 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
-Note: @MaxActionID and @SampleCount have to be calculated before either of the "Sample collection" or "Sample analysis" Actions are created in the database.
-
 ODM2Core.RelatedActions.RelationID:  
 - ''
 
@@ -468,7 +466,7 @@ ODM2Core.RelatedActions.ActionID:
 - Action.ActionID
     
 ODM2Core.RelatedActions.RelationshipTypeCV:  
-- ??
+- 'isParentOf'/'isChildOf' ??
     
 ODM2Core.RelatedActions.RelatedActionID:  
 - Action.ActionID (of the related action)
@@ -550,7 +548,7 @@ ODM2Annotations.Annotations.AnnotationCode:
 - NULL
     
 ODM2Annotations.Annotations.AnnotationText:  
-- default to '' ??
+- default to '' 
    
 ODM2Annotations.Annotations.AnnotationDateTime:  
 - NULL
@@ -615,13 +613,13 @@ ODM2.DataSets.DataSetTypeCV:
 - 'multiTimeSeries'/'multiVariableSpecimenMeasurements'/'other'/'singleTimeSeries'/'specimenTimeSeries' ??
 
 ODM2.DataSets.DataSetCode:
-- default to '' ??  
+- default to ''   
 
 ODM2.DataSets.DataSetTitle:
-- Obtain from CoC, or default to '' ??
+- Obtain from CoC, or default to '' 
 
 ODM2.DataSets.DataSetAbstract:
-- default to '' ?? 
+- default to '' 
 
 ## DataSet Results
 
