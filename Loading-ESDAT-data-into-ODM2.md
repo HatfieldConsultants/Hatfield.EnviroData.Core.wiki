@@ -29,7 +29,9 @@ The process described below assumes that there are separate systems (not describ
 
 # Importer Process to bring ESDAT data file into ODM2
 
-* While importing, certain columns need to be checked for duplication. The order for this process should include Sampling Feature, Sites, Organizations, People, Affiliations, Methods, Variables, Processing Levels.
+* The importer needs to perform two functionalities: 
+- First, it must check whether a record tied to the entities mentioned above already exists or not
+- Second, it can then write new data to the database.
 
 ## SamplingFeatures:
 
