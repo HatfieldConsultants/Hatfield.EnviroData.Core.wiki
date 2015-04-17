@@ -36,7 +36,7 @@ The process described below assumes that there are separate systems (not describ
 ## SamplingFeatures:
 
 -Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen
--Justification: This information is relevant to the dataset and the analysis
+-Justification: This information is relevant to the result
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
 - Field_ID, or a reference to Results.UUID    
@@ -177,7 +177,7 @@ ODM2Core.People.PersonLastName:
 ## Affiliations
 
 -Description: Used to link people to organizations
--Justification: See 'People' and 'Organizations'  
+-Justification: To see which 'People' belong to what 'Organizations'  
 
 ODM2Core.Affiliations.AffiliationID:  
 - Identity column
@@ -192,7 +192,7 @@ ODM2Core.Affiliations.IsPrimaryOrganizationContact:
 - NULL
 
 ODM2Core.Affiliations.AffiliationStartDate:   
-- Obtain from CoC, or if unavailable DateTime.Now ??
+- Obtain from CoC, or if unavailable DateTime.Now 
 
 ODM2Core.Affiliations.AffiliationEndDate:   
 - NULL
@@ -212,7 +212,7 @@ ODM2Core.Affiliations.PersonLink:
 ## Actions
 
 -Description: Actions are performed by people and may have a result
--Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results
+-Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets
 
 ODM2.Actions.ActionID:  
 - Identity column  
@@ -314,19 +314,19 @@ ODM2Core.Results.ValueCount:
 ## Result Extension Properties
 
 -Description: Result extension properties  
--Justification: Necessary for data that doesn't fit anywhere else  
+-Justification: Necessary for additional data that doesn't fit anywhere else. Create a record for La  
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- Result.ResultUUID
+- Lab_Sample_ID , Lab_Report_Number  
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- Property.PropertyID
+- Result.ResultUUID
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Lab_Sample_ID , Lab_Report_Number  
+- Property.PropertyID
 
 ## Extension Properties - Lab Sample Id
 
@@ -359,7 +359,7 @@ ODM2.Property.PropertyDataTypeCV:
 ## Sampling Feature Extensions
 
 -Description: Additional information for sampling features
--Justification: Necessary for fields that don't fit in another table
+-Justification: Necessary for fields that don't fit in another table, such as sample_type
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
@@ -376,7 +376,6 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:
 ## Result Annotations
 
 -Description: annotations are needed to add comments to certain result values
--Justification: needed for data that doesn't fit anywhere else
 
 Annotations.ResultAnnotations.BridgeID:  
 - ??
@@ -394,6 +393,8 @@ Annotations.ResultAnnotations.EndDateTime:
 - default to DateTime.Now ??
 
 ## Annotations
+
+-Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created.
 
 Annotations.Annotations.AnnotationID:  
 - Identity column
@@ -422,6 +423,7 @@ Annotations.Annotations.CitationID:
 ## Units
 
 -Description: Units of measure
+-Justification: Units can be stored in the database, as they are reusable for various datasets
 
 ODM2Core.Units.UnitsID:  
 - Identity column
@@ -459,7 +461,7 @@ ODM2Core.ProcessingLevels.Explanation:
 ## Variables
 
 -Description: What was observed
--Justification: Crucial information
+-Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets.
 
 ODM2Core.Variables.VariableID:
 - ChemCode   
@@ -486,7 +488,7 @@ ODM2Core.Variables.NoDataValue:
 ## RelatedFeatures:
 
 -Description: Enables specifying relationships among Features (e.g., workflows, etc.)
--Justification: Necessary to make sense of data
+-Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively
 
 ODM2SamplingFeatures.RelatedFeatures.RelationID
 - Identity column
@@ -590,30 +592,6 @@ ODM2Results.ResultValues.ValueDateTimeUTCOffset:
 - ??
     
 
-## Annotations for ResultValues
-
-
-ODM2Annotations.Annotations.AnnotationID:  
-- Identity Column
-    
-ODM2Annotations.Annotations.AnnotationTypeCV:  
-- 'resultAnnotation'/'measurementResultValueAnnotation'
-    
-ODM2Annotations.Annotations.AnnotationCode:  
-- NULL
-    
-ODM2Annotations.Annotations.AnnotationText:  
-- default to '' 
-   
-ODM2Annotations.Annotations.AnnotationDateTime:  
-- NULL
- 
-ODM2Annotations.Annotations.AnnotationUTCOffset:  
-- NULL
-
-ODM2Annotations.Annotations.AnnotatorID:  
-- NULL
-
 
 ## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
@@ -631,7 +609,7 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 ## Data Quality
 
 -Description: Information about the quality of observations
--Justification: Necessary information
+-Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)
 
 ODM2.DataQuality.DataQualityID:  
 - Identity column
