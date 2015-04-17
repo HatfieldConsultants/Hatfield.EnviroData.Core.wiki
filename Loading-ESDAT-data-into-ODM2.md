@@ -2,9 +2,9 @@
 
 The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory. This document is structured as to go through each entity in the ODM and relate its columns to the data in the aforementioned documents.
 
-Required ODM2 Schemas
+# Required ODM2 Schemas #
 
-The following ODM2 schemas are required for the transformation:
+The following ODM2 schemas are required to load an ESDAT file:
 
 - ODM2Core
 - ODM2DataQuality
@@ -15,6 +15,19 @@ The following ODM2 schemas are required for the transformation:
 - ODM2CV 
 
 The CVs are available here: http://vocabulary.odm2.org/resulttype/
+
+# Assumptions
+
+The process described below assumes that there are separate systems (not described here) that allow the management of the following:
+* Sampling sites/locations
+* Sampling methods; 
+* Organizations and people (together); 
+* Units;
+* Variables;
+* Processing Levels; and
+* .. potentially other entities.
+
+# Importer Process to bring ESDAT data file into ODM2
 
 ## SamplingFeatures:
 
