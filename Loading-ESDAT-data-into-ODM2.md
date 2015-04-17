@@ -31,6 +31,10 @@ The process described below assumes that there are separate systems (not describ
 
 ## SamplingFeatures:
 
+Description: Information about sampling features on which observations are made.
+
+Justification: This information is relevant to the dataset and the analysis
+
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
 - Field_ID, Reference to Results.UUID    
 
@@ -60,6 +64,10 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 
 ## Specimen
 
+Description: Specimens are equivalent to "samples"
+
+Justification: Mandatory information for further analysis
+
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
  
@@ -74,6 +82,10 @@ ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
    
 
 ## Sites
+
+Description: Specimens are typically collected at a Site
+
+Justification: Good information to store as multiple samples might be collected at the same site
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
 - References SamplingFeatures.SamplingFeatureUUID 
@@ -92,6 +104,10 @@ Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
     
 
 ## Methods
+
+Description: The procedure used to perform an action
+
+Justification: Methods need to be stored as it might be used multiple times and is necessary in the context of an analysis
 
 ODM2.Methods.MethodID:  
 - Identity column
@@ -115,6 +131,10 @@ ODM2.Methods.OrganizationID:
 - NULL, or Organizations.OrganizationID
 
 ## Organizations
+
+Description: A group of people (lab, company, etc)
+
+Justification: We need to know who performs an action, especially analysis
 
 ODM2Core.Organizations.OrganizationID:  
 - Identity column
@@ -140,6 +160,10 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
+Description: Individuals that perform actions.
+
+Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)
+
 ODM2Core.People.PersonID:  
 - Identity Column
 
@@ -152,7 +176,11 @@ ODM2Core.People.PersonMiddleName:
 ODM2Core.People.PersonLastName: 
 - Obtain from CoC, or default to ‘’  
 
-## Affiliations  
+## Affiliations
+
+Description: Used to link people to organizations
+
+Justification: See 'People' and 'Organizations'  
 
 ODM2Core.Affiliations.AffiliationID:  
 - Identity column
@@ -185,6 +213,10 @@ ODM2Core.Affiliations.PersonLink:
 - NULL  
 
 ## Actions
+
+Description: Actions are performed by people and may have a result
+
+Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results
 
 ODM2.Actions.ActionID:  
 - Identity column  
@@ -226,6 +258,8 @@ ODM2.ActionBy.RoleDescription:
 
 ## Feature Actions
 
+Description: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed
+
 ODM2Core.FeatureActions.FeatureActionID:  
 - Identity column  
 
@@ -236,6 +270,8 @@ ODM2Core.FeatureActions.ActionID:
 - Actions.ActionID  
 
 ## Results 
+
+Description: The result of an action
 
 ODM2Core.Results.ResultID: 
 - Identity column
