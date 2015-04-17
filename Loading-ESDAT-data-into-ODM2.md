@@ -18,7 +18,7 @@ The CVs are available here: http://vocabulary.odm2.org/resulttype/
 
 # Assumptions
 
-The process described below assumes that there are separate systems (not described here) that allow the management of the following:
+The process described below assumes that there are separate systems (not described here) that allow the management of the following, as each of those may apply to multiple values:
 * Sampling sites/locations
 * Sampling methods; 
 * Organizations and people (together); 
@@ -29,7 +29,7 @@ The process described below assumes that there are separate systems (not describ
 
 # Importer Process to bring ESDAT data file into ODM2
 
-
+* While importing, a number of entities need to be cross referenced to see whether they already exist or not. The order for this should be Sampling Feature, Sites, Organizations, People, Affiliations, Methods, Variables, Processing Levels.
 
 ## SamplingFeatures:
 
