@@ -30,28 +30,28 @@ The process described below assumes that there are separate systems (not describ
 # Importer Process to bring ESDAT data file into ODM2
 
 * The importer needs to perform two functionalities: 
-- First, it must check whether a record tied to the entities mentioned above already exists or not
-- Second, it can then write new data to the database.
+- It must first check whether a record tied to the entities mentioned above already exists or not
+- New data can then be appropriately extracted and written to the database.
 
 ## SamplingFeatures:
 
--Description: Information about sampling features on which observations are made.
+-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen
 -Justification: This information is relevant to the dataset and the analysis
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
-- Field_ID, Reference to Results.UUID    
+- Field_ID, or a reference to Results.UUID    
 
 ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- 'site', 'specimen'       
+- 'site', or 'specimen'       
 
 ODM2Core.SamplingFeatures.SamplingFeatureCode: 
 - default to ''      
 
 ODM2Core.SamplingFeatures.SamplingFeatureName: 
-- NULL, or obtain from COC or default to '', Specimen_name    
+- NULL, or obtain from COC or default to '', or Specimen_name    
 
 ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- obtain from CoC, default to NULL  
+- obtain from CoC, or default to NULL  
     
 ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
 - NULL     
@@ -68,7 +68,7 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 ## Specimen
 
 -Description: Specimens are equivalent to "samples"
--Justification: Mandatory information for further analysis
+-Justification: Important information for interpretation of results
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
@@ -80,19 +80,19 @@ ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
 - Obtain from CoC (i.e. water, sediment, etc.), or default to 'LiquidAqueous'
   
 ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
-- true
+- default to 'true'
    
 
 ## Sites
 
 -Description: Specimens are typically collected at a Site
--Justification: Good information to store as multiple samples might be collected at the same site
+-Justification: We need to store site records as multiple samples might be collected at the same site
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
 - References SamplingFeatures.SamplingFeatureUUID 
     
 Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- Sample File --> Obtain from CoC, or default to 'Unknown'  
+- Obtain from CoC, or default to 'Unknown'  
     
 Set ODM2SamplingFeatures.Sites.Latitude:
 - Obtain from CoC, or default to -1.79E+308 
@@ -101,7 +101,7 @@ Set ODM2SamplingFeatures.Sites.Longitude:
 - Obtain from CoC, or default to -1.79E+308
     
 Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
-- Sample File --> (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
+- (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
     
 
 ## Methods
@@ -132,8 +132,8 @@ ODM2.Methods.OrganizationID:
 
 ## Organizations
 
--Description: A group of people (lab, company, etc)
--Justification: We need to know who performs an action, especially during analysis
+-Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset 
+-Justification: It is useful to know who performed an action for accountability purposes
 
 ODM2Core.Organizations.OrganizationID:  
 - Identity column
