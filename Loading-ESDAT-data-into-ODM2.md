@@ -1,6 +1,6 @@
 ***This document covers the import of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
-This document's aim is to go through each required entity in the ODM2 schema and explain the required mapping of ESDAT data.
+This document aims to explain the required mapping of ESDAT data into an ODM2 schema, entity-by-entity.
 
 # Required ODM2 Schemas #
 
@@ -14,24 +14,25 @@ The importer requires a database with the following [schemas](http://uchic.githu
 - ODM2Annotations
 - ODM2CV 
 
-The CV terms for each category are listed here: http://vocabulary.odm2.org/
+The various CV terms for each entity are listed here: http://vocabulary.odm2.org/
 
-# Assumptions
 
-The process described below assumes that there are separate systems (not described here) that allow the management of the following, as each of those may apply to multiple values:
-* Sampling sites/locations
-* Sampling methods; 
-* Organizations and people (together); 
-* Units;
-* Variables;
-* Processing Levels; and
-* .. potentially other entities.
+# Importer Process to bring ESDAT data file into ODM2  
 
-# Importer Process to bring ESDAT data file into ODM2
+* The importer needs to perform two tasks: 
 
-* The importer needs to perform two functionalities: 
-- It must first check whether a record tied to the entities mentioned above already exists or not
-- New data can then be appropriately extracted and written to the database.
+Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into an existing record or gather more information
+
+This applies to Sites, as well as the following:
+•	Sampling methods; 
+•	Organizations and people (together); 
+•	Units;
+•	Variables;
+•	Processing Levels; and
+•	.. potentially other entities
+
+
+Once this process is completed, data can then be appropriately extracted and written to the database.
 
 ## SamplingFeatures:
 
