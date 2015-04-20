@@ -13,7 +13,7 @@ The importer requires a database with the following [schemas](http://uchic.githu
 - ODM2Annotations
 - ODM2CV 
 
-The various CV terms for each entity are listed here: http://vocabulary.odm2.org/
+The various CV terms used in the schema are listed here: http://vocabulary.odm2.org/
 
 
 # Importer Process to bring ESDAT data file into ODM2  
