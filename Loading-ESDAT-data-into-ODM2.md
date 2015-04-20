@@ -1,10 +1,10 @@
-***This document covers the loading of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
+***This document covers the import of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
-The ESDAT format includes a sample file and a chemistry file. The sample file refers to the sample collected by a field crew on a site; the chemistry file refers to the various specimen in the sample analysed by a laboratory. This document is structured as to go through each entity in the ODM and relate its columns to the data in the aforementioned documents.
+This document's aim is to go through each required entity in the ODM2 schema and explain the required mapping of ESDAT data.
 
 # Required ODM2 Schemas #
 
-The following ODM2 schemas are required to load an ESDAT file:
+The importer requires a database with the following [schemas](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/index.html):
 
 - ODM2Core
 - ODM2DataQuality
@@ -14,7 +14,7 @@ The following ODM2 schemas are required to load an ESDAT file:
 - ODM2Annotations
 - ODM2CV 
 
-The CVs are available here: http://vocabulary.odm2.org/resulttype/
+The CV terms for each category are listed here: http://vocabulary.odm2.org/
 
 # Assumptions
 
