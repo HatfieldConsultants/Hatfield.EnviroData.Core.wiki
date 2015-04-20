@@ -1,4 +1,4 @@
-***This document aims to explain the required mapping of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into an ODM2 schema, entity-by-entity. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
+***This document aims to explain the required mapping of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into an [ODM2](https://github.com/UCHIC/ODM2) schema, entity-by-entity. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
  
 # Required ODM2 Schemas #
