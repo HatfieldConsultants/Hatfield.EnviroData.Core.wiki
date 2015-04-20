@@ -24,12 +24,12 @@ The various CV terms for each entity are listed here: http://vocabulary.odm2.org
 Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into an existing record or gather more information
 
 This applies to Sites, as well as the following:
-•	Sampling methods; 
-•	Organizations and people (together); 
-•	Units;
-•	Variables;
-•	Processing Levels; and
-•	.. potentially other entities
+- Sampling methods; 
+- Organizations and people (together); 
+- Units;
+- Variables;
+- Processing Levels; and
+- .. potentially other entities
 
 
 Once this process is completed, data can then be appropriately extracted and written to the database.
