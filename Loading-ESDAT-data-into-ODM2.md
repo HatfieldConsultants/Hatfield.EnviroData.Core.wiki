@@ -34,7 +34,7 @@ Once this process is completed, other data can then be appropriately extracted a
 
 ## SamplingFeatures:
 
--Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen
+-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
 -Justification: This information is relevant to the result
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
@@ -66,8 +66,8 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 
 ## Specimen
 
--Description: Specimens are equivalent to "samples"
--Justification: Important information for interpretation of results
+-Description: Specimens are equivalent to "samples"  
+-Justification: Mandatory information for interpretation of results
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
@@ -84,7 +84,7 @@ ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 
 ## Sites
 
--Description: Specimens are typically collected at a Site
+-Description: Specimens are typically collected at a Site  
 -Justification: We need to store site records as multiple samples might be collected at the same site
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
