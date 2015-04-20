@@ -1,7 +1,6 @@
-***This document covers the import of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into the [ODM2](https://github.com/UCHIC/ODM2) schema. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
+***This aims to explain the required mapping of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into an ODM2 schema, entity-by-entity. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
-This document aims to explain the required mapping of ESDAT data into an ODM2 schema, entity-by-entity.
-
+ 
 # Required ODM2 Schemas #
 
 The importer requires a database with the following [schemas](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/index.html):
@@ -19,7 +18,7 @@ The various CV terms for each entity are listed here: http://vocabulary.odm2.org
 
 # Importer Process to bring ESDAT data file into ODM2  
 
-The importer needs to perform two tasks: 
+## The importer needs to perform two tasks: 
 
 Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into an existing records or gather more information
 
