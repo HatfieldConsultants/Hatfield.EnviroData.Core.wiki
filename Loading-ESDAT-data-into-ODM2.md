@@ -34,8 +34,8 @@ Once this process is completed, other data can then be appropriately extracted a
 
 ## SamplingFeatures:
 
--Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
--Justification: This information is relevant to the result
+_-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
+-Justification: This information is relevant to the result_
 
 ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
 - Field_ID, or a reference to Results.UUID    
@@ -66,7 +66,7 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 
 ## Specimen
 
--Description: Specimens are equivalent to "samples"  
+_-Description: Specimens are equivalent to "samples"  
 -Justification: Mandatory information for interpretation of results
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
@@ -84,7 +84,7 @@ ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 
 ## Sites
 
--Description: Specimens are typically collected at a Site  
+_-Description: Specimens are typically collected at a Site  
 -Justification: We need to store site records as multiple samples might be collected at the same site
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
@@ -105,7 +105,7 @@ Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 
 ## Methods
 
--Description: The procedure used to perform an action  
+_-Description: The procedure used to perform an action  
 -Justification: Methods need to be stored as they might be used multiple times  
 
 ODM2.Methods.MethodID:  
@@ -131,7 +131,7 @@ ODM2.Methods.OrganizationID:
 
 ## Organizations
 
--Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset  
+_-Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset  
 -Justification: It is useful to know who performed an action for accountability purposes
 
 ODM2Core.Organizations.OrganizationID:  
@@ -158,7 +158,7 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
--Description: Individuals that perform actions.  
+_-Description: Individuals that perform actions.  
 -Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)
 
 ODM2Core.People.PersonID:  
@@ -210,7 +210,7 @@ ODM2Core.Affiliations.PersonLink:
 
 ## Actions
 
--Description: Actions are performed by people and may have a result  
+_-Description: Actions are performed by people and may have a result  
 -Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets
 
 ODM2.Actions.ActionID:  
@@ -253,7 +253,7 @@ ODM2.ActionBy.RoleDescription:
 
 ## Feature Actions
 
--Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  
+_-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  
 
 ODM2Core.FeatureActions.FeatureActionID:  
 - Identity column  
@@ -266,7 +266,7 @@ ODM2Core.FeatureActions.ActionID:
 
 ## Results 
 
--Description: The result of an action  
+_-Description: The result of an action  
 
 ODM2Core.Results.ResultID: 
 - Identity column
@@ -312,7 +312,7 @@ ODM2Core.Results.ValueCount:
 
 ## Result Extension Properties
 
--Description: Result extension properties  
+_-Description: Result extension properties  
 -Justification: Necessary for additional data that doesn't fit anywhere else.  
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
@@ -357,7 +357,7 @@ ODM2.Property.PropertyDataTypeCV:
 
 ## Sampling Feature Extensions
 
--Description: Additional information for sampling features  
+_-Description: Additional information for sampling features  
 -Justification: Necessary for fields that don't fit in another table, such as sample_type
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
@@ -374,7 +374,7 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:
 
 ## Result Annotations
 
--Description: annotations are needed to add comments to certain result values
+_-Description: annotations are needed to add comments to certain result values
 
 Annotations.ResultAnnotations.BridgeID:  
 - ??
@@ -393,7 +393,7 @@ Annotations.ResultAnnotations.EndDateTime:
 
 ## Annotations
 
--A table to store additional textual information 
+_-A table to store additional textual information 
 -Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created.
 
 Annotations.Annotations.AnnotationID:  
@@ -422,7 +422,7 @@ Annotations.Annotations.CitationID:
  
 ## Units
 
--Description: Units of measure  
+_-Description: Units of measure  
 -Justification: Units can be stored in the database, as they are reusable for various datasets
 
 ODM2Core.Units.UnitsID:  
@@ -442,7 +442,7 @@ ODM2Core.Units.UnitsLink:
 
 ## Processing Levels
 
--Description: Levels to which data have been quality controlled  
+_-Description: Levels to which data have been quality controlled  
 -Justification: data relevant to the analysis
 
 ODM2Core.ProcessingLevels.ProcessingLevelID:  
@@ -460,7 +460,7 @@ ODM2Core.ProcessingLevels.Explanation:
 
 ## Variables
 
--Description: What was observed  
+_-Description: What was observed  
 -Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets  
 
 ODM2Core.Variables.VariableID:
@@ -487,7 +487,7 @@ ODM2Core.Variables.NoDataValue:
 
 ## RelatedFeatures:
 
--Description: Enables specifying relationships among Features (e.g., workflows, etc.)  
+_-Description: Enables specifying relationships among Features (e.g., workflows, etc.)  
 -Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively
 
 ODM2SamplingFeatures.RelatedFeatures.RelationID
@@ -508,7 +508,7 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 
 ## Related Actions
 
--Description: Enables specifying relationships among Actions (e.g., workflows, etc.)  
+_-Description: Enables specifying relationships among Actions (e.g., workflows, etc.)  
 -Justification: Needed to make sense of data
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
@@ -528,7 +528,7 @@ ODM2Core.RelatedActions.RelatedActionID:
 
 ## MeasurementResults for Sample-based Results
 
--Description: A single data value resulting from a sample analysis.  
+_-Description: A single data value resulting from a sample analysis.  
 -Justification: Result properties of a measurement
 
 ODM2Results.MeasurementResults.ResultID:  
@@ -589,7 +589,6 @@ ODM2Results.ResultValues.ValueDateTimeUTCOffset:
 - ??
     
 
-
 ## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
 
 ODM2Annotations.MeasurementResultValueAnnotations.BridgeID:  
@@ -605,7 +604,7 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 
 ## Data Quality
 
--Description: Information about the quality of observations  
+_-Description: Information about the quality of observations  
 -Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)
 
 ODM2.DataQuality.DataQualityID:  
@@ -636,7 +635,7 @@ ODM2.DataQuality.DataQualityLink:
 
 ## DataSets
 
--Description: Enables grouping of results into a larger dataset  
+_-Description: Enables grouping of results into a larger dataset  
 -Justification:
 
 ODM2.DataSets.DataSetID:
