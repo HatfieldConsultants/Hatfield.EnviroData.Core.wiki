@@ -105,8 +105,8 @@ Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 
 ## Methods
 
--Description: The procedure used to perform an action
--Justification: Methods need to be stored as it might be used multiple times and is necessary in the context of an analysis
+-Description: The procedure used to perform an action  
+-Justification: Methods need to be stored as they might be used multiple times  
 
 ODM2.Methods.MethodID:  
 - Identity column
@@ -131,7 +131,7 @@ ODM2.Methods.OrganizationID:
 
 ## Organizations
 
--Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset 
+-Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset  
 -Justification: It is useful to know who performed an action for accountability purposes
 
 ODM2Core.Organizations.OrganizationID:  
@@ -158,7 +158,7 @@ ODM2Core.Organization.ParentOrganizationID:
 
 ## People
 
--Description: Individuals that perform actions.
+-Description: Individuals that perform actions.  
 -Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)
 
 ODM2Core.People.PersonID:  
@@ -175,7 +175,7 @@ ODM2Core.People.PersonLastName:
 
 ## Affiliations
 
--Description: Used to link people to organizations
+-Description: Used to link people to organizations  
 -Justification: To see which 'People' belong to what 'Organizations'  
 
 ODM2Core.Affiliations.AffiliationID:  
@@ -210,7 +210,7 @@ ODM2Core.Affiliations.PersonLink:
 
 ## Actions
 
--Description: Actions are performed by people and may have a result
+-Description: Actions are performed by people and may have a result  
 -Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets
 
 ODM2.Actions.ActionID:  
@@ -253,7 +253,7 @@ ODM2.ActionBy.RoleDescription:
 
 ## Feature Actions
 
--Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed
+-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  
 
 ODM2Core.FeatureActions.FeatureActionID:  
 - Identity column  
@@ -266,7 +266,7 @@ ODM2Core.FeatureActions.ActionID:
 
 ## Results 
 
--Description: The result of an action
+-Description: The result of an action  
 
 ODM2Core.Results.ResultID: 
 - Identity column
@@ -357,7 +357,7 @@ ODM2.Property.PropertyDataTypeCV:
 
 ## Sampling Feature Extensions
 
--Description: Additional information for sampling features
+-Description: Additional information for sampling features  
 -Justification: Necessary for fields that don't fit in another table, such as sample_type
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
@@ -393,6 +393,7 @@ Annotations.ResultAnnotations.EndDateTime:
 
 ## Annotations
 
+-A table to store additional textual information 
 -Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created.
 
 Annotations.Annotations.AnnotationID:  
@@ -421,7 +422,7 @@ Annotations.Annotations.CitationID:
  
 ## Units
 
--Description: Units of measure
+-Description: Units of measure  
 -Justification: Units can be stored in the database, as they are reusable for various datasets
 
 ODM2Core.Units.UnitsID:  
@@ -486,7 +487,7 @@ ODM2Core.Variables.NoDataValue:
 
 ## RelatedFeatures:
 
--Description: Enables specifying relationships among Features (e.g., workflows, etc.)
+-Description: Enables specifying relationships among Features (e.g., workflows, etc.)  
 -Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively
 
 ODM2SamplingFeatures.RelatedFeatures.RelationID
@@ -507,7 +508,7 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 
 ## Related Actions
 
--Description: Enables specifying relationships among Actions (e.g., workflows, etc.)
+-Description: Enables specifying relationships among Actions (e.g., workflows, etc.)  
 -Justification: Needed to make sense of data
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
@@ -527,7 +528,7 @@ ODM2Core.RelatedActions.RelatedActionID:
 
 ## MeasurementResults for Sample-based Results
 
--Description: A single data value resulting from a sample analysis.
+-Description: A single data value resulting from a sample analysis.  
 -Justification: Result properties of a measurement
 
 ODM2Results.MeasurementResults.ResultID:  
@@ -571,7 +572,6 @@ ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID:
     
 
 ## MeasurementResultValues for Sample-based Results
-
 
 ODM2Results.MeasurementResultValues.ValueID:  
 - Identity column
