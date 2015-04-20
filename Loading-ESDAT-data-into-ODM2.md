@@ -18,8 +18,7 @@ The various CV terms for each entity are listed here: http://vocabulary.odm2.org
 
 # Importer Process to bring ESDAT data file into ODM2  
 
-## The importer needs to perform two tasks: 
-
+### The importer needs to perform two tasks: 
 Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into an existing records or gather more information
 
 This applies to Sites, as well as the following:
