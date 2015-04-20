@@ -315,7 +315,7 @@ ODM2Core.Results.ValueCount:
 ## Result Extension Properties
 
 -Description: Result extension properties  
--Justification: Necessary for additional data that doesn't fit anywhere else. Create a record for La  
+-Justification: Necessary for additional data that doesn't fit anywhere else.  
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
@@ -401,7 +401,7 @@ Annotations.Annotations.AnnotationID:
 - Identity column
 
 Annotations.Annotations.AnnotationTypeCV:    
-- 'resultAnnotation' ??  
+- 'resultAnnotation'   
 
 Annotations.Annotations.AnnotationCode:  
 - NULL
@@ -443,7 +443,7 @@ ODM2Core.Units.UnitsLink:
 
 ## Processing Levels
 
--Description: Levels to which data have been quality controlled
+-Description: Levels to which data have been quality controlled  
 -Justification: data relevant to the analysis
 
 ODM2Core.ProcessingLevels.ProcessingLevelID:  
@@ -461,14 +461,14 @@ ODM2Core.ProcessingLevels.Explanation:
 
 ## Variables
 
--Description: What was observed
--Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets.
+-Description: What was observed  
+-Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets  
 
 ODM2Core.Variables.VariableID:
 - ChemCode   
 
 ODM2Core.Variables.VariableTypeCV:  
-- 'Chemistry'/'WaterQuality'/'Hydrology'/'Unknown' ??
+- 'Chemistry'
    
 ODM2Core.Variables.VariableCode:  
 - default to ''
@@ -521,7 +521,7 @@ ODM2Core.RelatedActions.ActionID:
 - Action.ActionID
     
 ODM2Core.RelatedActions.RelationshipTypeCV:  
-- 'isParentOf', 'isChildOf' ??
+- 'isParentOf', 'isChildOf' 
     
 ODM2Core.RelatedActions.RelatedActionID:  
 - Action.ActionID (of the related action)
@@ -529,10 +529,8 @@ ODM2Core.RelatedActions.RelatedActionID:
 
 ## MeasurementResults for Sample-based Results
 
--A single data value resulting from a sample analysis.
--Justification: Result qualities of measurement
-
-Add the records for each Measurement Result to the MeasurementResults table.
+-Description: A single data value resulting from a sample analysis.
+-Justification: Result properties of a measurement
 
 ODM2Results.MeasurementResults.ResultID:  
 - Result.ResultUUID
@@ -559,14 +557,14 @@ ODM2Results.MeasurementResults.SpatialReferenceID:
 - NULL
     
 ODM2Results.MeasurementResults.CensorCodeCV:  
-- 'greaterThan'/'lessThan'/'nonDetect'/'notCensored'/'presentButNotQuantified' ??
+- 'notCensored'
    
 ODM2Results.MeasurementResults.QualityCodeCV:  
-- 'bad'/'good'/'marginal'/'none'/'unknown' ??
+- 'unknown' 
 
 ODM2Results.MeasurementResults.AggregationStatisticCV:
-- 'average'/'bestEasySystematicEstimator'/'categorical'/'constantOverInterval'/'continuous'/'cumulative'/'incremental'/'maximum'/'median'/'minimum'/'mode'/'sporadic'/'standardDeviation'/'unknown'/'variance' ??
-  
+- 'unknown'
+
 ODM2Results.MeasurementResults.TimeAggregationInterval:  
 - ??
     
@@ -609,7 +607,7 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 
 ## Data Quality
 
--Description: Information about the quality of observations
+-Description: Information about the quality of observations  
 -Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)
 
 ODM2.DataQuality.DataQualityID:  
@@ -640,17 +638,17 @@ ODM2.DataQuality.DataQualityLink:
 
 ## DataSets
 
--Description: Enables grouping of results into a larger dataset
+-Description: Enables grouping of results into a larger dataset  
 -Justification:
 
 ODM2.DataSets.DataSetID:
 - Identity column
 
 ODM2.DataSets.DataSetUUID:
--  SDG ??
+-  SDG 
 
 ODM2.DataSets.DataSetTypeCV:
-- 'multiTimeSeries'/'multiVariableSpecimenMeasurements'/'other'/'singleTimeSeries'/'specimenTimeSeries' ??
+- 'other'
 
 ODM2.DataSets.DataSetCode:
 - default to ''   
