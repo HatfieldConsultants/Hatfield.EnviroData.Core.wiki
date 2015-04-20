@@ -106,7 +106,7 @@ Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 ## Methods
 
 _-Description: The procedure used to perform an action  
--Justification: Methods need to be stored as they might be used multiple times _ 
+-Justification: Methods need to be stored as they might be used multiple times_
 
 ODM2.Methods.MethodID:  
 - Identity column
@@ -176,7 +176,7 @@ ODM2Core.People.PersonLastName:
 ## Affiliations
 
 _-Description: Used to link people to organizations  
--Justification: To see which 'People' belong to what 'Organizations' _ 
+-Justification: To see which 'People' belong to what 'Organizations'_ 
 
 ODM2Core.Affiliations.AffiliationID:  
 - Identity column
@@ -253,7 +253,7 @@ ODM2.ActionBy.RoleDescription:
 
 ## Feature Actions
 
-_-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  _
+_-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed_
 
 ODM2Core.FeatureActions.FeatureActionID:  
 - Identity column  
@@ -266,7 +266,7 @@ ODM2Core.FeatureActions.ActionID:
 
 ## Results 
 
-_-Description: The result of an action  _
+_-Description: The result of an action_
 
 ODM2Core.Results.ResultID: 
 - Identity column
@@ -313,7 +313,7 @@ ODM2Core.Results.ValueCount:
 ## Result Extension Properties
 
 _-Description: Result extension properties  
--Justification: Necessary for additional data that doesn't fit anywhere else. _ 
+-Justification: Necessary for additional data that doesn't fit anywhere else._ 
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
@@ -393,7 +393,7 @@ Annotations.ResultAnnotations.EndDateTime:
 
 ## Annotations
 
-_-A table to store additional textual information 
+_-Description: a table to store additional textual information  
 -Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created._
 
 Annotations.Annotations.AnnotationID:  
@@ -461,7 +461,7 @@ ODM2Core.ProcessingLevels.Explanation:
 ## Variables
 
 _-Description: What was observed  
--Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets  _
+-Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets_
 
 ODM2Core.Variables.VariableID:
 - ChemCode   
