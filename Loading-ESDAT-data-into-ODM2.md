@@ -67,7 +67,7 @@ ODM2Core.SamplingFeautres.ElevationDatumCV:
 ## Specimen
 
 _-Description: Specimens are equivalent to "samples"  
--Justification: Mandatory information for interpretation of results
+-Justification: Mandatory information for interpretation of results_
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
@@ -85,7 +85,7 @@ ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
 ## Sites
 
 _-Description: Specimens are typically collected at a Site  
--Justification: We need to store site records as multiple samples might be collected at the same site
+-Justification: We need to store site records as multiple samples might be collected at the same site_
 
 Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
 - References SamplingFeatures.SamplingFeatureUUID 
@@ -106,7 +106,7 @@ Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
 ## Methods
 
 _-Description: The procedure used to perform an action  
--Justification: Methods need to be stored as they might be used multiple times  
+-Justification: Methods need to be stored as they might be used multiple times _ 
 
 ODM2.Methods.MethodID:  
 - Identity column
@@ -132,7 +132,7 @@ ODM2.Methods.OrganizationID:
 ## Organizations
 
 _-Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset  
--Justification: It is useful to know who performed an action for accountability purposes
+-Justification: It is useful to know who performed an action for accountability purposes_
 
 ODM2Core.Organizations.OrganizationID:  
 - Identity column
@@ -159,7 +159,7 @@ ODM2Core.Organization.ParentOrganizationID:
 ## People
 
 _-Description: Individuals that perform actions.  
--Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)
+-Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)_
 
 ODM2Core.People.PersonID:  
 - Identity Column
@@ -175,8 +175,8 @@ ODM2Core.People.PersonLastName:
 
 ## Affiliations
 
--Description: Used to link people to organizations  
--Justification: To see which 'People' belong to what 'Organizations'  
+_-Description: Used to link people to organizations  
+-Justification: To see which 'People' belong to what 'Organizations' _ 
 
 ODM2Core.Affiliations.AffiliationID:  
 - Identity column
@@ -211,7 +211,7 @@ ODM2Core.Affiliations.PersonLink:
 ## Actions
 
 _-Description: Actions are performed by people and may have a result  
--Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets
+-Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets_
 
 ODM2.Actions.ActionID:  
 - Identity column  
@@ -253,7 +253,7 @@ ODM2.ActionBy.RoleDescription:
 
 ## Feature Actions
 
-_-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  
+_-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed  _
 
 ODM2Core.FeatureActions.FeatureActionID:  
 - Identity column  
@@ -266,7 +266,7 @@ ODM2Core.FeatureActions.ActionID:
 
 ## Results 
 
-_-Description: The result of an action  
+_-Description: The result of an action  _
 
 ODM2Core.Results.ResultID: 
 - Identity column
@@ -313,7 +313,7 @@ ODM2Core.Results.ValueCount:
 ## Result Extension Properties
 
 _-Description: Result extension properties  
--Justification: Necessary for additional data that doesn't fit anywhere else.  
+-Justification: Necessary for additional data that doesn't fit anywhere else. _ 
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
@@ -358,7 +358,7 @@ ODM2.Property.PropertyDataTypeCV:
 ## Sampling Feature Extensions
 
 _-Description: Additional information for sampling features  
--Justification: Necessary for fields that don't fit in another table, such as sample_type
+-Justification: Necessary for fields that don't fit in another table, such as sample_type_
 
 ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
 - ??
@@ -374,7 +374,7 @@ ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:
 
 ## Result Annotations
 
-_-Description: annotations are needed to add comments to certain result values
+_-Description: annotations are needed to add comments to certain result values_
 
 Annotations.ResultAnnotations.BridgeID:  
 - ??
@@ -394,7 +394,7 @@ Annotations.ResultAnnotations.EndDateTime:
 ## Annotations
 
 _-A table to store additional textual information 
--Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created.
+-Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created._
 
 Annotations.Annotations.AnnotationID:  
 - Identity column
@@ -423,7 +423,7 @@ Annotations.Annotations.CitationID:
 ## Units
 
 _-Description: Units of measure  
--Justification: Units can be stored in the database, as they are reusable for various datasets
+-Justification: Units can be stored in the database, as they are reusable for various datasets_
 
 ODM2Core.Units.UnitsID:  
 - Identity column
@@ -443,7 +443,7 @@ ODM2Core.Units.UnitsLink:
 ## Processing Levels
 
 _-Description: Levels to which data have been quality controlled  
--Justification: data relevant to the analysis
+-Justification: data relevant to the analysis_
 
 ODM2Core.ProcessingLevels.ProcessingLevelID:  
 - Identity column
@@ -461,7 +461,7 @@ ODM2Core.ProcessingLevels.Explanation:
 ## Variables
 
 _-Description: What was observed  
--Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets  
+-Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets  _
 
 ODM2Core.Variables.VariableID:
 - ChemCode   
@@ -488,7 +488,7 @@ ODM2Core.Variables.NoDataValue:
 ## RelatedFeatures:
 
 _-Description: Enables specifying relationships among Features (e.g., workflows, etc.)  
--Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively
+-Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively_
 
 ODM2SamplingFeatures.RelatedFeatures.RelationID
 - Identity column
@@ -509,7 +509,7 @@ ODM2SamplingFeatures.FeatureParents.SpatialOffsetID:
 ## Related Actions
 
 _-Description: Enables specifying relationships among Actions (e.g., workflows, etc.)  
--Justification: Needed to make sense of data
+-Justification: Needed to make sense of data_
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
@@ -529,7 +529,7 @@ ODM2Core.RelatedActions.RelatedActionID:
 ## MeasurementResults for Sample-based Results
 
 _-Description: A single data value resulting from a sample analysis.  
--Justification: Result properties of a measurement
+-Justification: Result properties of a measurement_
 
 ODM2Results.MeasurementResults.ResultID:  
 - Result.ResultUUID
@@ -605,7 +605,7 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 ## Data Quality
 
 _-Description: Information about the quality of observations  
--Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)
+-Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)_
 
 ODM2.DataQuality.DataQualityID:  
 - Identity column
@@ -636,7 +636,7 @@ ODM2.DataQuality.DataQualityLink:
 ## DataSets
 
 _-Description: Enables grouping of results into a larger dataset  
--Justification:
+-Justification:_
 
 ODM2.DataSets.DataSetID:
 - Identity column
