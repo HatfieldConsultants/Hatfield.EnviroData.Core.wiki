@@ -18,8 +18,10 @@ The various CV terms used in the ODM2CV schema are listed here: http://vocabular
 
 # Importer Process:  
 
+ESDAT Data comes in the form of a two CSV files (Sample and Chemistry files), as well as an XML header file containing general information.
+
 ### The importer needs to perform two tasks: 
-Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into existing records or gather more information, as needed.
+Certain entities need to be managed by a separate application; this separate application should find partially provided records and parse these to be merged into existing records or gather more information, as needed.
 
 This applies to Sites, as well as the following:
 
@@ -30,7 +32,8 @@ This applies to Sites, as well as the following:
 - Processing Levels; and
 - .. potentially other entities
 
-Once this process is completed, data can then be appropriately extracted from the datasets and written to the database.
+Once this process is completed, data can then be parsed and appropriately extracted from the datasets, and then written to the database.
+
 
 ____
 
