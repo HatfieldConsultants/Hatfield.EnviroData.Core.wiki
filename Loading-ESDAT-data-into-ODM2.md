@@ -16,7 +16,7 @@ The importer requires a database with the following [schemas](http://uchic.githu
 The various CV terms used in the ODM2CV schema are listed here: http://vocabulary.odm2.org/
 
 
-# Importer Process to bring ESDAT data file into ODM2  
+# Importer Process:  
 
 ### The importer needs to perform two tasks: 
 Certain entities need to be managed by a separate application; this separate application should find partially provided records and allow these to be merged into an existing records or gather more information
