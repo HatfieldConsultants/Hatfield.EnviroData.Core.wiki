@@ -32,6 +32,8 @@ This applies to Sites, as well as the following:
 
 Once this process is completed, other data can then be appropriately extracted and written to the database.
 
+____
+
 ## SamplingFeatures:
 
 _-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
