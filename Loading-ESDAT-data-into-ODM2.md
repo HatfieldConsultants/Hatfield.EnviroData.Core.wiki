@@ -37,42 +37,28 @@ Once this process is completed, data can then be parsed and appropriately extrac
 
 ____
 
-## SamplingFeatures:
+## SamplingFeatures (ODM2Core.SamplingFeatures)
 
 _-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
 -Justification: This information is relevant to the result_
 
-ODM2Core.SamplingFeatures.SamplingFeatureUUID:  
-- Field_ID, or a reference to Results.UUID    
+| ODM2 Column                | Mapping                                                     |
+|----------------------------|-------------------------------------------------------------|
+| SamplingFeatureUUID        | Field_ID, or a reference to Results.UUID                    |
+| SamplingFeatureTypeCV      | 'site', or 'specimen'                                       |
+| SamplingFeatureCode        | default to ''                                               |
+| SamplingFeatureName        | NULL, or obtain from COC or default to '', or Specimen_name |
+| SamplingFeatureDescription | obtain from CoC, or default to NULL                         |
+| SamplingFeatureGeoTypeCV   | NULL                                                        |
+| FeatureGeometry            | NULL                                                        |
+| Elevation_m                | NULL, or Depth                                              |
+| ElevationDatumCV           | NULL                                                        |
 
-ODM2Core.SamplingFeatures.SamplingFeatureTypeCV:  
-- 'site', or 'specimen'       
-
-ODM2Core.SamplingFeatures.SamplingFeatureCode: 
-- default to ''      
-
-ODM2Core.SamplingFeatures.SamplingFeatureName: 
-- NULL, or obtain from COC or default to '', or Specimen_name    
-
-ODM2Core.SamplingFeatures.SamplingFeatureDescription:  
-- obtain from CoC, or default to NULL  
-    
-ODM2Core.SamplingFeatures.SamplingFeatureGeoTypeCV:  
-- NULL     
-
-ODM2Core.SamplingFeatures.FeatureGeometry:  
-- NULL      
-
-ODM2Core.SamplingFeatures.Elevation_m:  
-- NULL, or Depth 
-
-ODM2Core.SamplingFeautres.ElevationDatumCV:  
-- NULL      
 
 ## Specimen
 
-_-Description: Specimens are equivalent to "samples"  
--Justification: Mandatory information for interpretation of results_
+_Description: Specimens are equivalent to "samples"  
+Justification: Mandatory information for interpretation of results_
 
 ODM2SamplingFeatures.Specimens.SamplingFeatureID:
 - References SamplingFeatures.SamplingFeatureUUID  
