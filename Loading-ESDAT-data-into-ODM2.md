@@ -82,31 +82,21 @@ _-Description: Specimens are typically collected at a Site
 | SpatialReferenceID | (Foreign key that describes the coordinates)    |
 
 
-## Methods
+## Methods (ODM2.Methods)
 
 _-Description: The procedure used to perform an action  
 -Justification: Methods need to be stored as they might be used multiple times_
 
-ODM2.Methods.MethodID:  
-- Identity column
+| ODM2 Column       | Mapping                                                           |
+|-------------------|-------------------------------------------------------------------|
+| MethodID          | Identity column                                                   |
+| MethodTypeCV      | 'fieldActivity' for a site visit, 'specimenAnalysis' for a sample |
+| MethodCode        | obtain from CoC or default to ''                                  |
+| MethodName        | Default to 'Sample Collection', or Method_Name                    |
+| MethodDescription | NULL                                                              |
+| MethodLink        | NULL                                                              |
+| OrganizationID    | NULL, or Organizations.OrganizationID                             |
 
-ODM2.Methods.MethodTypeCV:  
-- 'fieldActivity' when making a site visit, 'specimenAnalysis' when the lab analyses a sample  
-
-ODM2.Methods.MethodCode:  
-- obtain from CoC or default to ''  
-
-Set ODM2.Methods.MethodName:  
-- Default to 'Sample Collection', or Method_Name   
-
-Set ODM2.Methods.MethodDescription:  
-- NULL  
-
-ODM2.Methods.MethodLink:  
-- NULL 
-
-ODM2.Methods.OrganizationID:
-- NULL, or Organizations.OrganizationID
 
 ## Organizations
 
