@@ -575,28 +575,20 @@ _-Description: Information about the quality of observations
 | DataQualityLink         | NULL                                           |
 
 
-## DataSets
+## DataSets (ODM2.DataSets)
 
 _-Description: Enables grouping of results into a larger dataset  
 -Justification:_
 
-ODM2.DataSets.DataSetID:
-- Identity column
+| ODM2 Column     | Mapping                           |
+|-----------------|-----------------------------------|
+| DataSetID       | Identity column                   |
+| DataSetUUID     | SDG                               |
+| DataSetTypeCV   | 'other'                           |
+| DataSetCode     | default to ''                     |
+| DataSetTitle    | Obtain from CoC, or default to '' |
+| DataSetAbstract | default to ''                     |
 
-ODM2.DataSets.DataSetUUID:
--  SDG 
-
-ODM2.DataSets.DataSetTypeCV:
-- 'other'
-
-ODM2.DataSets.DataSetCode:
-- default to ''   
-
-ODM2.DataSets.DataSetTitle:
-- Obtain from CoC, or default to '' 
-
-ODM2.DataSets.DataSetAbstract:
-- default to '' 
 
 ## DataSet Results (ODM2.DataSetsResults)
 
