@@ -68,26 +68,19 @@ Justification: Mandatory information for interpretation of results_
 | IsFieldSpecimen   | default to 'true'                                                                    |
 
 
-## Sites
+## Sites (ODM2SamplingFeatures.Sites)
 
 _-Description: Specimens are typically collected at a Site  
 -Justification: We need to store site records as multiple samples might be collected at the same site_
 
-Set ODM2SamplingFeatures.Sites.SamplingFeautureID:
-- References SamplingFeatures.SamplingFeatureUUID 
-    
-Set ODM2SamplingFeatures.Sites.SiteTypeCV:
-- Obtain from CoC, or default to 'Unknown'  
-    
-Set ODM2SamplingFeatures.Sites.Latitude:
-- Obtain from CoC, or default to -1.79E+308 
-    
-Set ODM2SamplingFeatures.Sites.Longitude:
-- Obtain from CoC, or default to -1.79E+308
-    
-Set ODM2SamplingFeatures.Sites.SpatialReferenceID:
-- (Foreign key identifier for the Spatial Reference System that describes the latitude and longitude coordinates)   
-    
+| ODM2 Column        | Mapping                                         |
+|--------------------|-------------------------------------------------|
+| SamplingFeautureID | References SamplingFeatures.SamplingFeatureUUID |
+| SiteTypeCV         | Obtain from CoC, or default to 'Unknown'        |
+| Latitude           | Obtain from CoC, or default to -1.79E+308       |
+| Longitude          | Obtain from CoC, or default to -1.79E+308       |
+| SpatialReferenceID | (Foreign key that describes the coordinates)    |
+
 
 ## Methods
 
