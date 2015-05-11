@@ -55,23 +55,18 @@ _-Description: Information about sampling features on which observations are mad
 | ElevationDatumCV           | NULL                                                        |
 
 
-## Specimen
+## Specimen (ODM2SamplingFeatures.Specimens)
 
 _Description: Specimens are equivalent to "samples"  
 Justification: Mandatory information for interpretation of results_
 
-ODM2SamplingFeatures.Specimens.SamplingFeatureID:
-- References SamplingFeatures.SamplingFeatureUUID  
- 
-ODM2SamplingFeatures.Specimens.SpecimenTypeCV:
-- Obtain from CoC (e.g., aquatic sample, core, etc.), or default to 'individualSample'  
- 
-ODM2SamplingFeatures.Specimens.SpecimenMediumCV:
-- Obtain from CoC (i.e. water, sediment, etc.), or default to 'LiquidAqueous'
-  
-ODM2SamplingFeatures.Specimens.IsFieldSpecimen:
-- default to 'true'
-   
+| ODM2 Column       | Mapping                                                                              |
+|-------------------|--------------------------------------------------------------------------------------|
+| SamplingFeatureID | References SamplingFeatures.SamplingFeatureUUID                                      |
+| SpecimenTypeCV    | Obtain from CoC (e.g., aquatic sample, core, etc.), or default to 'individualSample' |
+| SpecimenMediumCV  | Obtain from CoC (i.e. water, sediment, etc.), or default to 'LiquidAqueous'          |
+| IsFieldSpecimen   | default to 'true'                                                                    |
+
 
 ## Sites
 
