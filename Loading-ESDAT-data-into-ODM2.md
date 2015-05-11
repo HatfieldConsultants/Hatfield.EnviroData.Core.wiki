@@ -98,31 +98,20 @@ _-Description: The procedure used to perform an action
 | OrganizationID    | NULL, or Organizations.OrganizationID                             |
 
 
-## Organizations
+## Organizations (ODM2Core.Organizations)
 
 _-Description: A group of people (lab, company, etc) such as Hatfield, ALS. There may often be multiple organizations involved with each dataset  
 -Justification: It is useful to know who performed an action for accountability purposes_
 
-ODM2Core.Organizations.OrganizationID:  
-- Identity column
-
-ODM2Core.Organizations.OrganizationTypeCV:  
-- 'Company', or 'Analytical laboratory' depending on whether related to a site visit or sample collection action
-
-ODM2Core.Organizations.OrganizationCode:  
-- First 3 letters of Org Name  
-
-ODM2Core.Organization.OrganizationName:  
-- Lab_Name, get from CoC or default to '' 
-
-ODM2Core.Organization.OrganizationDescription:  
-- NULL
-
-ODM2Core.Organization.OrganizationLink:  
-- NULL
-
-ODM2Core.Organization.ParentOrganizationID:  
-- NULL
+| ODM2 Column             | Mapping                                 |
+|-------------------------|-----------------------------------------|
+| OrganizationID          | Identity column                         |
+| OrganizationTypeCV      | 'Company', or 'Analytical laboratory'   |
+| OrganizationCode        | First 3 letters of Org Name             |
+| OrganizationName        | Lab_Name, get from CoC or default to '' |
+| OrganizationDescription | NULL                                    |
+| OrganizationLink        | NULL                                    |
+| ParentOrganizationID    | NULL                                    |
 
 
 ## People
