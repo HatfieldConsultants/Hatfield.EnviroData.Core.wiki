@@ -598,13 +598,10 @@ ODM2.DataSets.DataSetTitle:
 ODM2.DataSets.DataSetAbstract:
 - default to '' 
 
-## DataSet Results
+## DataSet Results (ODM2.DataSetsResults)
 
-ODM2.DataSetsResults.BridgeID  
-- NULL
-
-ODM2.DataSetsResults.DataSetID  
-- DataSet.DataSetID
-
-ODM2.DataSetsResults.ResultID  
-- Result.ResultID
+| ODM2 Column | Mapping           |
+|-------------|-------------------|
+| BridgeID    | NULL              |
+| DataSetID   | DataSet.DataSetID |
+| ResultID    | Result.ResultID   |
