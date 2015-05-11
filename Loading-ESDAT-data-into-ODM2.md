@@ -570,37 +570,21 @@ ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:
 - Annotation.AnnotationID
      
 
-
-## Data Quality
+## Data Quality (ODM2.DataQuality)
 
 _-Description: Information about the quality of observations  
 -Justification: Necessary information for interpretation and analysis, create 2 records (LCL and EQL)_
 
-ODM2.DataQuality.DataQualityID:  
-- Identity column
-   
-ODM2.DataQuality.DataQualityTypeCV:  
-- 'MethodDetectionLimit'  
-- 'LowerConfidenceLimit'  
+| ODM2 Column             | Mapping                                        |
+|-------------------------|------------------------------------------------|
+| DataQualityID           | Identity column                                |
+| DataQualityTypeCV       | 'MethodDetectionLimit', 'LowerConfidenceLimit' |
+| DataQualityCode         | ECL, LCL, EQL                                  |
+| DataQualityValue        | UCL, LCL, EQL                                  |
+| DataQualityValueUnitsID | EQL_Units                                      |
+| DataQualityDescription  | NULL                                           |
+| DataQualityLink         | NULL                                           |
 
-ODM2.DataQuality.DataQualityCode:  
-- ECL 
-- LCL
-- EQL   
-
-ODM2.DataQuality.DataQualityValue:  
-- UCL
-- LCL
-- EQL 
-
-ODM2.DataQuality.DataQualityValueUnitsID:  
-- EQL_Units 
-
-ODM2.DataQuality.DataQualityDescription:  
-- NULL
-   
-ODM2.DataQuality.DataQualityLink:  
-- NULL  
 
 ## DataSets
 
