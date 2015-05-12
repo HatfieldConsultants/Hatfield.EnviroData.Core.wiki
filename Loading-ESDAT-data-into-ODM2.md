@@ -222,51 +222,27 @@ ODM2Core.FeatureActions.SamplingFeatureID:
 ODM2Core.FeatureActions.ActionID:  
 - Actions.ActionID  
 
-## Results 
+## Results (ODM2Core.Results)
 
 _-Description: The result of an action_
 
-ODM2Core.Results.ResultID: 
-- Identity column
+| ODM2 Column            | Mapping                                                     |
+|------------------------|-------------------------------------------------------------|
+| ResultID               | Identity column                                             |
+| ResultUUID             | SampleCode                                                  |
+| FeatureActionID        | FeatureActions.FeatureActionID                              |
+| ResultTypeCV           | 'measurement'                                               |
+| VariableID             | Variable.VariableID                                         |
+| UnitsID                | Units.UnitID                                                |
+| TaxonomicClassifierID  | NULL                                                        |
+| ProcessingLevelID      | ProcessingLevel.ProcessingLevelID                           |
+| ResultDateTime         | NULL                                                        |
+| ValidDateTime          | NULL                                                        |
+| ValidDateTimeUTCOffset | NULL                                                        |
+| StatusCV               | NULL                                                        |
+| SampledMediumCV        | Matrix_Type, obtain from COC, or default to 'liquidAqueous' |
+| ValueCount             | 1 ??                                                        |
 
-ODM2Core.Results.ResultUUID: 
-- SampleCode
-
-ODM2Core.Results.FeatureActionID:  
-- FeatureActions.FeatureActionID
-
-ODM2Core.Results.ResultTypeCV: 
-- 'measurement' 
-
-ODM2Core.Results.VariableID:
-- Variable.VariableID
-
-ODM2Core.Results.UnitsID:
-- Units.UnitID
-
-ODM2Core.Results.TaxonomicClassifierID: 
-- NULL
-
-ODM2Core.Results.ProcessingLevelID: 
-- ProcessingLevel.ProcessingLevelID
-
-ODM2Core.Results.ResultDateTime: 
-- NULL
-
-ODM2Core.Results.ValidDateTime:  
-- NULL
-
-ODM2Core.Results.ValidDateTimeUTCOffset:   
-- NULL
-
-ODM2Core.Results.StatusCV:  
-- NULL
-
-ODM2Core.Results.SampledMediumCV:  
-- Matrix_Type, obtain from COC, or default to 'liquidAqueous' 
-
-ODM2Core.Results.ValueCount: 
-- 1 ??
 
 ## Result Extension Properties
 
