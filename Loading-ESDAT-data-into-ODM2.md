@@ -219,98 +219,68 @@ _-Description: Result extension properties
 | PropertyValue | Property.PropertyID               |
 
 
-## Extension Properties - Lab Sample Id
+## Extension Properties - Lab Sample Id (ODM2.Property)
 
-ODM2.Property.PropertyID:
-- Identity column  
+| ODM2 Column         | Mapping         |
+|---------------------|-----------------|
+| PropertyID          | Identity column |
+| PropertyName        | 'Lab Sample ID' |
+| PropertyDescription | NULL            |
+| PropertyDataTypeCV  | 'integer'       |
 
-ODM2.Property.PropertyName:
-- 'Lab Sample ID'
 
-ODM2.Property.PropertyDescription:
-- NULL
+## Extension Properties - Lab Report Number (ODM2.Property)
 
-ODM2.Property.PropertyDataTypeCV:
-- 'integer'
+| ODM2 Column         | Mapping             |
+|---------------------|---------------------|
+| PropertyID          | Identity column     |
+| PropertyName        | 'Lab Report Number' |
+| PropertyDescription | NULL                |
+| PropertyDataTypeCV  | 'integer'           |
 
-## Extension Properties - Lab Report Number
 
-ODM2.Property.PropertyID:
-- Identity column  
-
-ODM2.Property.PropertyName:
-- 'Lab Report Number'
-
-ODM2.Property.PropertyDescription:
-- NULL
-
-ODM2.Property.PropertyDataTypeCV:
-- 'integer'
-
-## Sampling Feature Extensions
+## Sampling Feature Extensions (ODM2ExtensionProperties.ResultExtensionPropertyValues)
 
 _-Description: Additional information for sampling features  
 -Justification: Necessary for fields that don't fit in another table, such as sample_type_
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- ??
+| ODM2 Column       | Mapping                             |
+|-------------------|-------------------------------------|
+| BridgeID          | ?                                   |
+| SamplingFeatureID | SamplingFeature.SamplingFeatureUUID |
+| PropertyID        | Property.PropertyID                 |
+| PropertyValue     | Sample_Type                         |
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.SamplingFeatureID:  
-- SamplingFeature.SamplingFeatureUUID
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- Property.PropertyID
-
-ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Sample_Type
-
-## Result Annotations
+## Result Annotations (Annotations.ResultAnnotations)
 
 _-Description: annotations are needed to add comments to certain result values_
 
-Annotations.ResultAnnotations.BridgeID:  
-- ??
+| ODM2 Column   | Mapping                    |
+|---------------|----------------------------|
+| BridgeID      | ?                          |
+| ResultID      | Result.ResultUUID          |
+| AnnotationID  | Annotations.AnnotationID   |
+| BeginDateTime | Sample_Date_Time           |
+| EndDateTime   | default to DateTime.Now ?? |
 
-Annotations.ResultAnnotations.ResultID:  
-- Result.ResultUUID
 
-Annotations.ResultAnnotations.AnnotationID:  
-- Annotations.AnnotationID
-
-Annotations.ResultAnnotations.BeginDateTime:  
-- Sample_Date_Time
-
-Annotations.ResultAnnotations.EndDateTime:  
-- default to DateTime.Now ??
-
-## Annotations
+## Annotations (Annotations.Annotations)
 
 _-Description: a table to store additional textual information  
 -Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created._
 
-Annotations.Annotations.AnnotationID:  
-- Identity column
+| ODM2 Column         | Mapping                |
+|---------------------|------------------------|
+| AnnotationID        | Identity column        |
+| AnnotationTypeCV    | 'resultAnnotation'     |
+| AnnotationCode      | NULL                   |
+| AnnotationText      | Lab_Comments, Comments |
+| AnnotationDateTime  | NULL                   |
+| AnnotationUTCOffset | NULL                   |
+| AnnotatorID         | NULL                   |
+| CitationID          | NULL                   |
 
-Annotations.Annotations.AnnotationTypeCV:    
-- 'resultAnnotation'   
-
-Annotations.Annotations.AnnotationCode:  
-- NULL
-
-Annotations.Annotations.AnnotationText:  
-- Lab_Comments, Comments
-
-Annotations.Annotations.AnnotationDateTime:  
-- NULL
-
-Annotations.Annotations.AnnotationUTCOffset:  
-- NULL
-
-Annotations.Annotations.AnnotatorID:  
-- NULL
-  
-Annotations.Annotations.CitationID:  
-- NULL
  
 ## Units
 
