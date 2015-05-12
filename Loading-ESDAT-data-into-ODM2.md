@@ -354,80 +354,47 @@ The "Sample collection" Activities are related to the "Sample analysis" Actions 
 | RelatedActionID    | Action.ActionID (of the related action) |
 
 
-## MeasurementResults for Sample-based Results
+## MeasurementResults for Sample-based Results (ODM2Results.MeasurementResults)
 
 _-Description: A single data value resulting from a sample analysis.  
 -Justification: Result properties of a measurement_
 
-ODM2Results.MeasurementResults.ResultID:  
-- Result.ResultUUID
-    
-ODM2Results.MeasurementResults.XLocation:  
-- NULL
+| ODM2 Column                    | Mapping           |
+|--------------------------------|-------------------|
+| ResultID                       | Result.ResultUUID |
+| XLocation                      | NULL              |
+| XLocationUnitsID               | NULL              |
+| YLocation                      | NULL              |
+| YLocationUnitsID               | NULL              |
+| ZLocation                      | NULL              |
+| ZLocationUnitsID               | NULL              |
+| SpatialReferenceID             | NULL              |
+| CensorCodeCV                   | 'notCensored'     |
+| QualityCodeCV                  | 'unknown'         |
+| AggregationStatisticCV         | 'unknown'         |
+| TimeAggregationInterval        | ?                 |
+| TimeAggregationIntervalUnitsID | ?                 |
 
-ODM2Results.MeasurementResults.XLocationUnitsID :  
-- NULL
 
-ODM2Results.MeasurementResults.YLocation:  
-- NULL
+## MeasurementResultValues for Sample-based Results (ODM2Results.MeasurementResultValues)
 
-ODM2Results.MeasurementResults.YLocationUnitsID:  
-- NULL
+| ODM2 Column            | Mapping                    |
+|------------------------|----------------------------|
+| ValueID                | Identity column            |
+| ResultID               | MeasurementResult.ResultID |
+| DataValue              | Chemistry File --> Result  |
+| ValueDateTime          | Analysed_Date              |
+| ValueDateTimeUTCOffset | ?                          |
 
-ODM2Results.MeasurementResults.ZLocation:  
-- NULL  
 
-ODM2Results.MeasurementResults.ZLocationUnitsID:  
-- NULL
-    
-ODM2Results.MeasurementResults.SpatialReferenceID:  
-- NULL
-    
-ODM2Results.MeasurementResults.CensorCodeCV:  
-- 'notCensored'
-   
-ODM2Results.MeasurementResults.QualityCodeCV:  
-- 'unknown' 
+## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table (ODM2Annotations.MeasurementResultValueAnnotations)
 
-ODM2Results.MeasurementResults.AggregationStatisticCV:
-- 'unknown'
+| ODM2 Column  | Mapping                         |
+|--------------|---------------------------------|
+| BridgeID     | NULL                            |
+| ValueID      | MeasurementResultValues.ValueID |
+| AnnotationID | Annotation.AnnotationID         |
 
-ODM2Results.MeasurementResults.TimeAggregationInterval:  
-- ??
-    
-ODM2Results.MeasurementResults.TimeAggregationIntervalUnitsID:  
-- ??
-    
-
-## MeasurementResultValues for Sample-based Results
-
-ODM2Results.MeasurementResultValues.ValueID:  
-- Identity column
-    
-ODM2Results.MeasurementResultValues.ResultID:  
-- MeasurementResult.ResultID
-    
-ODM2Results.ResultValues.DataValue:  
-- Chemistry File --> Result
-    
-ODM2Results.ResultValues.ValueDateTime:  
-- Analysed_Date  
-
-ODM2Results.ResultValues.ValueDateTimeUTCOffset:  
-- ??
-    
-
-## Adding records to the ODM2Annotations.MeasurementResultValueAnnotations table:
-
-ODM2Annotations.MeasurementResultValueAnnotations.BridgeID:  
-- NULL
-
-ODM2Annotations.MeasurementResultValueAnnotations.ValueID:  
-- MeasurementResultValues.ValueID
-   
-ODM2Annotations.MeasurementResultValueAnnotations.AnnotationID:  
-- Annotation.AnnotationID
-     
 
 ## Data Quality (ODM2.DataQuality)
 
