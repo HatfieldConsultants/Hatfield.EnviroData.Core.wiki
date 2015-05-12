@@ -146,61 +146,43 @@ _-Description: Used to link people to organizations
 | PersonLink                   | NULL                                                    |
 
 
-## Actions
+## Actions (ODM2.Actions)
 
 _-Description: Actions are performed by people and may have a result  
 -Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets_
 
-ODM2.Actions.ActionID:  
-- Identity column  
+| ODM2 Column          | Mapping                                  |
+|----------------------|------------------------------------------|
+| ActionID             | Identity column                          |
+| ActionTypeCV         | 'specimenCollection', 'specimenAnalysis' |
+| BeginDateTime        | Sampled_Date_Time                        |
+| EndDateTime          | NULL                                     |
+| EndDateTimeUTCOffset | NULL                                     |
+| ActionDescription    | NULL                                     |
+| ActionFileLink       | NULL                                     |
 
-ODM2.Actions.ActionTypeCV:  
-- 'specimenCollection', 'specimenAnalysis'
 
-ODM2.Actions.BeginDateTime:  
-- Sampled_Date_Time 
+## Action By (ODM2.ActionBy)
 
-ODM2.Actions.EndDateTime:  
-- NULL
+| ODM2 Column     | Mapping                                                         |
+|-----------------|-----------------------------------------------------------------|
+| BridgeID        | Primary key for a bridge table, enabling many-to-many joins. ?? |
+| ActionID        | Actions.ActionID                                                |
+| AffiliationID   | Affiliations.AffiliationID                                      |
+| IsActionLead    | true                                                            |
+| RoleDescription | NULL                                                            |
 
-ODM2.Actions.EndDateTimeUTCOffset:  
-- NULL
 
-ODM2.Actions.ActionDescription:   
-- NULL
-
-ODM2.Actions.ActionFileLink:    
-- NULL  
-
-## Action By
-
-ODM2.ActionBy.BridgeID:  
-- Primary key for a bridge table, enabling many-to-many joins. ??
-
-ODM2.ActionBy.ActionID:  
-- Actions.ActionID
-
-ODM2.ActionBy.AffiliationID:  
-- Affiliations.AffiliationID
-
-ODM2.ActionBy.IsActionLead:  
-- true
-
-ODM2.ActionBy.RoleDescription:  
-- NULL
-
-## Feature Actions
+## Feature Actions (ODM2Core.FeatureActions)
 
 _-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed_
 
-ODM2Core.FeatureActions.FeatureActionID:  
-- Identity column  
+| ODM2 Column       | Mapping                              |
+|-------------------|--------------------------------------|
+| FeatureActionID   | Identity column                      |
+| SamplingFeatureID | SamplingFeatures.SamplingFeatureUUID |
+| ActionID          | Actions.ActionID                     |
 
-ODM2Core.FeatureActions.SamplingFeatureID:  
-- SamplingFeatures.SamplingFeatureUUID  
-
-ODM2Core.FeatureActions.ActionID:  
-- Actions.ActionID  
 
 ## Results (ODM2Core.Results)
 
@@ -224,22 +206,18 @@ _-Description: The result of an action_
 | ValueCount             | 1 ??                                                        |
 
 
-## Result Extension Properties
+## Result Extension Properties (ODM2ExtensionProperties.ResultExtensionPropertyValues)
 
 _-Description: Result extension properties  
 -Justification: Necessary for additional data that doesn't fit anywhere else._ 
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.BridgeID:   
-- ??
+| ODM2 Column   | Mapping                           |
+|---------------|-----------------------------------|
+| BridgeID      | ?                                 |
+| ResultID      | Lab_Sample_ID , Lab_Report_Number |
+| PropertyID    | Result.ResultUUID                 |
+| PropertyValue | Property.PropertyID               |
 
-ODM2ExtensionProperties.ResultExtensionPropertyValues.ResultID:  
-- Lab_Sample_ID , Lab_Report_Number  
-
-ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyID:  
-- Result.ResultUUID
-
-ODM2ExtensionProperties.ResultExtensionPropertyValues.PropertyValue:  
-- Property.PropertyID
 
 ## Extension Properties - Lab Sample Id
 
