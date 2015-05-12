@@ -149,10 +149,13 @@ _-Description: Used to link people to organizations
 | PersonLink                   | NULL                                                    |
 
 
-## Actions (ODM2.Actions)
+## Actions
 
-_-Description: Actions are performed by people and may have a result  
--Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets_
+Description: Actions are performed by people and may have a result  
+
+Justification: The fundamental Action type associated with an observation is an "Observation act," but there are other Action types that may generate Results. Two records may be extracted for every dataset that is imported, and actions will be stored as they will most likely apply to all datasets
+
+Namespace: ODM2.Actions
 
 | ODM2 Column          | Mapping                                  |
 |----------------------|------------------------------------------|
