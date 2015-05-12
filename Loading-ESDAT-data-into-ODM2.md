@@ -16,7 +16,7 @@ The importer requires a database with the following [schemas](http://uchic.githu
 The various CV terms used in the ODM2CV schema are listed here: http://vocabulary.odm2.org/
 
 
-# Importer Process:  
+# Importer Process
 
 ESDAT Data comes in the form of a two CSV files (Sample and Chemistry files), as well as an XML header file containing general information.
 
@@ -37,10 +37,13 @@ Once this process is completed, data can then be parsed and appropriately extrac
 
 ____
 
-## SamplingFeatures (ODM2Core.SamplingFeatures)
+## SamplingFeatures
 
-_-Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen  
--Justification: This information is relevant to the result_
+Description: Information about sampling features on which observations are made. Generally, two records should be added: one for the top-level sampling feature (i.e. site), and another for the actual specimen
+
+Justification: This information is relevant to the result
+
+Namespace: ODM2Core.SamplingFeatures
 
 | ODM2 Column                | Mapping                                                     |
 |----------------------------|-------------------------------------------------------------|
@@ -265,10 +268,13 @@ _-Description: annotations are needed to add comments to certain result values_
 | EndDateTime   | default to DateTime.Now ?? |
 
 
-## Annotations (Annotations.Annotations)
+## Annotations
 
-_-Description: a table to store additional textual information  
--Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created._
+Description: a table to store additional textual information  
+
+Justification: needed for data that doesn't fit anywhere else, such as comments, lab_comments. 2 records should be created.
+
+Namespace: Annotations.Annotations
 
 | ODM2 Column         | Mapping                |
 |---------------------|------------------------|
