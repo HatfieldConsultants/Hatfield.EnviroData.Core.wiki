@@ -168,7 +168,9 @@ Namespace: ODM2.Actions
 | ActionFileLink       | NULL                                     |
 
 
-## Action By (ODM2.ActionBy)
+## Action By
+
+Namespace: ODM2.ActionBy
 
 | ODM2 Column     | Mapping                                                         |
 |-----------------|-----------------------------------------------------------------|
