@@ -282,69 +282,47 @@ _-Description: a table to store additional textual information
 | CitationID          | NULL                   |
 
  
-## Units
+## Units (ODM2Core.Units)
 
 _-Description: Units of measure  
 -Justification: Units can be stored in the database, as they are reusable for various datasets_
 
-ODM2Core.Units.UnitsID:  
-- Identity column
+| ODM2 Column       | Mapping                                |
+|-------------------|----------------------------------------|
+| UnitsID           | Identity column                        |
+| UnitsTypeCV       | Result_Unit                            |
+| UnitsAbbreviation | Take first 2 2 letters of column below |
+| UnitsName         | Result_Unit                            |
+| UnitsLink         | NULL                                   |
 
-ODM2Core.Units.UnitsTypeCV :  
-- Result_Unit
 
-ODM2Core.Units.UnitsAbbreviation:   
-- Take first 2 2 letters of column below
-
-ODM2Core.Units.UnitsName:   
-- Result_Unit
-
-ODM2Core.Units.UnitsLink:   
-- NULL 
-
-## Processing Levels
+## Processing Levels (ODM2Core.ProcessingLevels)
 
 _-Description: Levels to which data have been quality controlled  
 -Justification: data relevant to the analysis_
 
-ODM2Core.ProcessingLevels.ProcessingLevelID:  
-- Identity column
-    
-ODM2Core.ProcessingLevels.ProcessingLevelCode:  
-- auto-incrementing column
-    
-ODM2Core.ProcessingLevels.Definition:  
-- NULL
-   
-ODM2Core.ProcessingLevels.Explanation:  
-- NULL
-    
+| ODM2 Column         | Mapping                  |
+|---------------------|--------------------------|
+| ProcessingLevelID   | Identity column          |
+| ProcessingLevelCode | auto-incrementing column |
+| Definition          | NULL                     |
+| Explanation         | NULL                     |
 
-## Variables
+
+## Variables (ODM2Core.Variables)
 
 _-Description: What was observed  
 -Justification: Crucial information for result interpretation and analysis. Many records can be created for every import, and stored for future use with othe datasets_
 
-ODM2Core.Variables.VariableID:
-- ChemCode   
-
-ODM2Core.Variables.VariableTypeCV:  
-- 'Chemistry'
-   
-ODM2Core.Variables.VariableCode:  
-- default to ''
-     
-ODM2Core.Variables.VaribleNameCV:  
-- OriginalChemName
-     
-ODM2Core.Variables.VariableDefinition:  
-- NULL 
-    
-ODM2Core.Variables.SpeciationCV:  
-- 'notApplicable' 
-     
-ODM2Core.Variables.NoDataValue:  
-- -9999 
+| ODM2 Column        | Mapping          |
+|--------------------|------------------|
+| VariableID         | ChemCode         |
+| VariableTypeCV     | 'Chemistry'      |
+| VariableCode       | default to ''    |
+| VaribleNameCV      | OriginalChemName |
+| VariableDefinition | NULL             |
+| SpeciationCV       | 'notApplicable'  |
+| NoDataValue        | -9999            |
      
 
 ## RelatedFeatures:
