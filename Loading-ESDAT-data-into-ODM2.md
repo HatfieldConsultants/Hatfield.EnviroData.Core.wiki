@@ -325,46 +325,34 @@ _-Description: What was observed
 | NoDataValue        | -9999            |
      
 
-## RelatedFeatures:
+## RelatedFeatures (ODM2SamplingFeatures.RelatedFeatures)
 
 _-Description: Enables specifying relationships among Features (e.g., workflows, etc.)  
 -Justification: Necessary to make sense of data. Create 2 records, for parent and child respectively_
 
-ODM2SamplingFeatures.RelatedFeatures.RelationID
-- Identity column
+| ODM2 Column        | Mapping                             |
+|--------------------|-------------------------------------|
+| RelationID         | Identity column                     |
+| SamplingFeatureID  | SamplingFeature.SamplingFeatureUUID |
+| RelationshipTypeCV | 'IsParentOf', 'IsChildOf'           |
+| RelatedFeatureID   | Parent_Sample                       |
+| SpatialOffsetID    | NULL                                |
 
-ODM2SamplingFeatures.RelatedFeatures.SamplingFeatureID:  
-- SamplingFeature.SamplingFeatureUUID
- 
-ODM2SamplingFeatures.FeatureParents.RelationshipTypeCV: 
-- 'IsParentOf', 'IsChildOf'  
- 
-ODM2SamplingFeatures.FeatureParents.RelatedFeatureID: 
-- Parent_Sample 
 
-ODM2SamplingFeatures.FeatureParents.SpatialOffsetID: 
-- NULL 
-    
-
-## Related Actions
+## Related Actions (ODM2Core.RelatedActions)
 
 _-Description: Enables specifying relationships among Actions (e.g., workflows, etc.)  
 -Justification: Needed to make sense of data_
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
-ODM2Core.RelatedActions.RelationID:  
-- Auto-incrementing identity column
+| ODM2 Column        | Mapping                                 |
+|--------------------|-----------------------------------------|
+| RelationID         | Auto-incrementing identity column       |
+| ActionID           | Action.ActionID                         |
+| RelationshipTypeCV | 'isParentOf', 'isChildOf'               |
+| RelatedActionID    | Action.ActionID (of the related action) |
 
-ODM2Core.RelatedActions.ActionID:  
-- Action.ActionID
-    
-ODM2Core.RelatedActions.RelationshipTypeCV:  
-- 'isParentOf', 'isChildOf' 
-    
-ODM2Core.RelatedActions.RelatedActionID:  
-- Action.ActionID (of the related action)
-    
 
 ## MeasurementResults for Sample-based Results
 
