@@ -114,57 +114,37 @@ _-Description: A group of people (lab, company, etc) such as Hatfield, ALS. Ther
 | ParentOrganizationID    | NULL                                    |
 
 
-## People
+## People (ODM2Core.People)
 
 _-Description: Individuals that perform actions.  
 -Justification: It may be important to know who performed sampling or analysis work (for accountability purposes)_
 
-ODM2Core.People.PersonID:  
-- Identity Column
+| ODM2 Column      | Mapping                           |
+|------------------|-----------------------------------|
+| PersonID         | Identity Column                   |
+| PersonFirstName  | Obtain from CoC, or default to ‘’ |
+| PersonMiddleName | NULL                              |
+| PersonLastName   | Obtain from CoC, or default to ‘’ |
 
-ODM2Core.People.PersonFirstName:  
-- Obtain from CoC, or default to ‘’ 
 
-ODM2Core.People.PersonMiddleName:
-- NULL
-
-ODM2Core.People.PersonLastName: 
-- Obtain from CoC, or default to ‘’  
-
-## Affiliations
+## Affiliations (ODM2Core.Affiliations)
 
 _-Description: Used to link people to organizations  
 -Justification: To see which 'People' belong to what 'Organizations'_ 
 
-ODM2Core.Affiliations.AffiliationID:  
-- Identity column
+| ODM2 Column                  | Mapping                                                 |
+|------------------------------|---------------------------------------------------------|
+| AffiliationID                | Identity column                                         |
+| PersonID                     | People.PersonID                                         |
+| OrganizationID               | Organization.OrganizationID (may vary based on context) |
+| IsPrimaryOrganizationContact | NULL                                                    |
+| AffiliationStartDate         | Obtain from CoC, or if unavailable DateTime.Now         |
+| AffiliationEndDate           | NULL                                                    |
+| PrimaryPhone                 | NULL                                                    |
+| PrimaryEmail                 | Obtain from CoC, or default to ''                       |
+| PrimaryAddress               | NULL                                                    |
+| PersonLink                   | NULL                                                    |
 
-ODM2Core.Affiliations.PersonID:  
-- People.PersonID
-
-ODM2Core.Affiliations.OrganizationID:  
-- Organization.OrganizationID (might vary depending on Sample or Chemistry file context)
-
-ODM2Core.Affiliations.IsPrimaryOrganizationContact:   
-- NULL
-
-ODM2Core.Affiliations.AffiliationStartDate:   
-- Obtain from CoC, or if unavailable DateTime.Now 
-
-ODM2Core.Affiliations.AffiliationEndDate:   
-- NULL
-
-ODM2Core.Affiliations.PrimaryPhone:  
-- NULL  
- 
-ODM2Core.Affiliations.PrimaryEmail:  
-- Obtain from CoC, or default to ''
-
-ODM2Core.Affiliations.PrimaryAddress:  
-- NULL
-
-ODM2Core.Affiliations.PersonLink:  
-- NULL  
 
 ## Actions
 
