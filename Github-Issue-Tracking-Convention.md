@@ -5,6 +5,11 @@
 Always include the issue number along with the commit message:
 >Implement FooBar #23
 
+## Pull Requesting
+
+Always include the issue number in the comments section:
+>Implements #29
+
 # Issues
 
 Only child issues should reference their parents (and not the other way around). The only exception is when manually [closing issues](#closing-issues).
