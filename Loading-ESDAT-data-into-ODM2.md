@@ -157,15 +157,15 @@ Justification: The fundamental Action type associated with an observation is an 
 
 Namespace: ODM2.Actions
 
-| ODM2 Column          | Mapping                                  |
-|----------------------|------------------------------------------|
-| ActionID             | Identity column                          |
-| ActionTypeCV         | 'specimenCollection', 'specimenAnalysis' |
-| BeginDateTime        | Sampled_Date_Time                        |
-| EndDateTime          | NULL                                     |
-| EndDateTimeUTCOffset | NULL                                     |
-| ActionDescription    | NULL                                     |
-| ActionFileLink       | NULL                                     |
+| ODM2 Column          | Mapping                                  | Implemented | Verified |
+|----------------------|------------------------------------------|-------------|----------|
+| ActionID             | Identity column                          |      ✔      |          |
+| ActionTypeCV         | 'specimenCollection', 'specimenAnalysis' |             |          |
+| BeginDateTime        | Sampled_Date_Time                        |      ✔      |          |
+| EndDateTime          | NULL                                     |      ✔      |          |
+| EndDateTimeUTCOffset | NULL                                     |      ✔      |          |
+| ActionDescription    | NULL                                     |      ✔      |          |
+| ActionFileLink       | NULL                                     |      ✔      |          |
 
 
 ## Action By
