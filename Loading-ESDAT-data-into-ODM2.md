@@ -356,13 +356,12 @@ _-Description: Enables specifying relationships among Actions (e.g., workflows, 
 
 The "Sample collection" Activities are related to the "Sample analysis" Actions and I want to store that relationship. So, I need to relate them in the ODM2Core.RelatedActions table.
 
-| ODM2 Column        | Mapping                                 |
-|--------------------|-----------------------------------------|
-| RelationID         | Auto-incrementing identity column       |
-| ActionID           | Action.ActionID                         |
-| RelationshipTypeCV | 'isParentOf', 'isChildOf'               |
-| RelatedActionID    | Action.ActionID (of the related action) |
-
+| ODM2 Column        | Mapping                                 | Implemented | Verified |
+|--------------------|-----------------------------------------|-------------|----------|
+| RelationID         | Auto-incrementing identity column       |      ✔      |          |
+| ActionID           | Action.ActionID                         |      ✔      |          |
+| RelationshipTypeCV | 'isParentOf', 'isChildOf'               |             |          |
+| RelatedActionID    | Action.ActionID (of the related action) |             |          |
 
 ## MeasurementResults for Sample-based Results (ODM2Results.MeasurementResults)
 
