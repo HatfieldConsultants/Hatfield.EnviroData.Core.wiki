@@ -157,7 +157,7 @@ Justification: The fundamental Action type associated with an observation is an 
 
 Namespace: ODM2.Actions
 
-| ODM2 Column          | Mapping                                | Implement | Unit Test | Verify |
+| ODM2 Column          | Map                                    | Implement | Unit Test | Verify |
 |----------------------|----------------------------------------|-----------|-----------|--------|
 | ActionID             | Identity column                        | ✔         | ✔         |        |
 | ActionTypeCV         | specimenCollection, 'specimenAnalysis' |           |           |        |
