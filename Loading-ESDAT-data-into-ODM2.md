@@ -280,17 +280,16 @@ Justification: needed for data that doesn't fit anywhere else, such as comments,
 
 Namespace: Annotations.Annotations
 
-| ODM2 Column         | Mapping                |
-|---------------------|------------------------|
-| AnnotationID        | Identity column        |
-| AnnotationTypeCV    | 'resultAnnotation'     |
-| AnnotationCode      | NULL                   |
-| AnnotationText      | Lab_Comments, Comments |
-| AnnotationDateTime  | NULL                   |
-| AnnotationUTCOffset | NULL                   |
-| AnnotatorID         | NULL                   |
-| CitationID          | NULL                   |
-
+| ODM2 Column         | Mapping                | Implemented | Verified |
+|---------------------|------------------------|:-----------:|:--------:|
+| AnnotationID        | Identity column        |      ✔      |          |
+| AnnotationTypeCV    | 'resultAnnotation'     |      ✔      |          |
+| AnnotationCode      | NULL                   |      ✔      |          |
+| AnnotationText      | Lab_Comments, Comments |             |          |
+| AnnotationDateTime  | NULL                   |      ✔      |          |
+| AnnotationUTCOffset | NULL                   |      ✔      |          |
+| AnnotatorID         | NULL                   |      ✔      |          |
+| CitationID          | NULL                   |      ✔      |          |
  
 ## Units (ODM2Core.Units)
 
