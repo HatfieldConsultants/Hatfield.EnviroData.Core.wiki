@@ -161,7 +161,7 @@ Namespace: ODM2.Actions
 |----------------------|------------------------------------------|-------------|----------|
 | ActionID             | Identity column                          |      ✔      |          |
 | ActionTypeCV         | 'specimenCollection', 'specimenAnalysis' |             |          |
-| BeginDateTime        | Sampled_Date_Time                        |      ✔      |          |
+| BeginDateTime        | Sampled_Date_Time                        |             |          |
 | EndDateTime          | NULL                                     |      ✔      |          |
 | EndDateTimeUTCOffset | NULL                                     |      ✔      |          |
 | ActionDescription    | NULL                                     |      ✔      |          |
