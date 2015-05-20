@@ -185,12 +185,11 @@ Namespace: ODM2.ActionBy
 
 _-Description/Justification: Provides flexible linkage between Actions and the SamplingFeatures on which or at which they were performed_
 
-| ODM2 Column       | Mapping                              |
-|-------------------|--------------------------------------|
-| FeatureActionID   | Identity column                      |
-| SamplingFeatureID | SamplingFeatures.SamplingFeatureUUID |
-| ActionID          | Actions.ActionID                     |
-
+| ODM2 Column       | Mapping                              | Implemented | Verified |
+|-------------------|--------------------------------------|-------------|----------|
+| FeatureActionID   | Identity column                      |      ✔      |          |
+| SamplingFeatureID | SamplingFeatures.SamplingFeatureUUID |             |          |
+| ActionID          | Actions.ActionID                     |      ✔      |          |
 
 ## Results (ODM2Core.Results)
 
