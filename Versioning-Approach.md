@@ -17,7 +17,7 @@ In this design, new versions are created by inserting a new record and creating 
 * Traversal overhead (depending on history size)
 
 
-## Option 2:
+## Option 2: Revision Snapshots
 
 In this design, new versions are created by inserting a new record and creating a parent/child link from between the records. The new entry point is the newest record and the full link has to be traversed to reach the oldest version. New snapshots are created each time thus resulting in major data duplication.
 
