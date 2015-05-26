@@ -1,6 +1,11 @@
 ***This document aims to explain the required mapping of [ESDAT ELDF](http://www.esdat.net/Lab_Specifications.aspx) data into an [ODM2](https://github.com/UCHIC/ODM2) schema, entity-by-entity. It is subject to change as the validity of the mapping will need to be verified over multiple iterations***
 
- 
+# Mapping Diagram #
+
+The following diagram shows the mapping from ESDAT to ODM2.
+
+![](https://cloud.githubusercontent.com/assets/4367787/7825611/c450f894-03c3-11e5-9480-4922c1730896.jpg)
+
 # Required ODM2 Schemas #
 
 The importer requires a database with the following [schemas](http://uchic.github.io/ODM2/schemas/ODM2_Current/diagrams/index.html):
