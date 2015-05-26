@@ -27,7 +27,7 @@ In this design, new versions are created by inserting a new record and creating 
 
 * Fast query (No traversal overhead)
 
-### Option 2 Advantages
+### Option 2 Disadvantages
 
 * Data duplication
 
