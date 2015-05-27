@@ -1,8 +1,12 @@
 # Discussion
 
-The following designs were discussed and considered for implementing version control. The goal is to track all changes made to the data hence only **inserts** are allowed (no **updates**).
+The goal of versioning data is to track all changes made to the data, allowing auditing of changes and for non-linear multi-level undo to be done. Hence all commands executed on the database should a) be persisted, and b) implement both Do() and UnDo() functions. For Do() functions, only **inserts** are allowed on versioned entities (no **updates**).
 
-## Option 1: Full History Tree Traversal
+## Design Pattern References:
+* Command design pattern for multi-level undo: http://en.wikipedia.org/wiki/Command_pattern
+* Memento design pattern: http://en.wikipedia.org/wiki/Memento_pattern 
+
+## Database Design Option 1: Full History Tree Traversal
 
 In this design, new versions are created by inserting a new record and creating a parent/child link from between the records. The entry point is always the oldest record and the full link has to be traversed to reach the latest version.
 
@@ -17,7 +21,7 @@ In this design, new versions are created by inserting a new record and creating 
 * Traversal overhead (depending on history size)
 
 
-## Option 2: Revision Snapshots
+## Database Design Option 2: Revision Snapshots
 
 In this design, new versions are created by inserting a new record and creating a parent/child link from between the records. The new entry point is the newest record and the full link has to be traversed to reach the oldest version. New snapshots are created each time thus resulting in major data duplication.
 
