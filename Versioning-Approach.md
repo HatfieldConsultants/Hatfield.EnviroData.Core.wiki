@@ -5,6 +5,7 @@ The goal of versioning data is to track all changes made to the data, allowing a
 ## Design Pattern References:
 * Command design pattern for multi-level undo: http://en.wikipedia.org/wiki/Command_pattern
 * Memento design pattern: http://en.wikipedia.org/wiki/Memento_pattern 
+* Temporal Patterns: http://martinfowler.com/eaaDev/timeNarrative.html
 
 ## Database Design Option 1: Full History Tree Traversal
 
