@@ -1,23 +1,43 @@
+# Permissions
+
+|                        | Create | Read | Update | Delete |
+|------------------------|--------|------|--------|--------|
+| Action                 |        |      |        |        |
+| ActionBy               |        |      |        |        |
+| Affiliation            |        |      |        |        |
+| Dataset                |        |      |        |        |
+| DatasetResult          |        |      |        |        |
+| FeatureAction          |        |      |        |        |
+| MeasurementResult      |        |      |        |        |
+| MeasurementResultValue |        |      |        |        |
+| Method                 |        |      |        |        |
+| Organization           |        |      |        |        |
+| Person                 |        |      |        |        |
+| ProcessingLevel        |        |      |        |        |
+| RelatedAction          |        |      |        |        |
+| Result                 |        |      |        |        |
+| SamplingFeature        |        |      |        |        |
+| Unit                   |        |      |        |        |
+|                        |        |      |        |        |
+
 # Roles
 A role is a collection of permissions, and possibly other roles. Each role is granted access to certain resources.
 
-Examples
-* Authenticated User (Read)
-* Developer (Read-Write)
-* Administrator (Read-Write)
+* Anonymous
+* Authenticated
+* Developer
+* Administrator
 
 # Groups
 A group is a collection of users, and possibly other groups. Each group is granted access to certain resources.
 
-Examples
-* Managers(Administrator, Developer, Authenticated User)
-* Executives (Administrator, Authenticated User)
+* Management
+* Partners
+* Administrative
+* Technical
 
-#Custom permissions
-It should be discussed whether the system should allow certain permissions to be granted to individual users. This functionality would provide flexibility at the expense of complexity with regards to user management.
-
-#Conclusion
-Pending.
+#User permissions
+The functionality to grant permissions to individual users should be available, but scarcely used. This functionality would provide flexibility at the expense of complexity with regards to permissions management.
 
 # References
 
