@@ -2,6 +2,8 @@
 
 The goal of versioning data is to track all changes made to the data, allowing auditing of changes and for non-linear multi-level undo to be done. Hence all commands executed on the database should a) be persisted, and b) implement both Do() and UnDo() functions. For Do() functions, only **inserts** are allowed on versioned entities (no **updates**).
 
+An approach to managing revisions would be to track actions on **core** objects. For this project, the core objects would be Project/Facility > Site > Sample > Measurement.
+
 ## Design Pattern References:
 * Command design pattern for multi-level undo: http://en.wikipedia.org/wiki/Command_pattern
 * Memento design pattern: http://en.wikipedia.org/wiki/Memento_pattern 
