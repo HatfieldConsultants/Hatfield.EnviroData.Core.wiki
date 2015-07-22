@@ -1,24 +1,15 @@
 # Permissions
 
-|                        | Create | Read | Update | Delete |
-|------------------------|--------|------|--------|--------|
-| Action                 |        |      |        |        |
-| ActionBy               |        |      |        |        |
-| Affiliation            |        |      |        |        |
-| Dataset                |        |      |        |        |
-| DatasetResult          |        |      |        |        |
-| FeatureAction          |        |      |        |        |
-| MeasurementResult      |        |      |        |        |
-| MeasurementResultValue |        |      |        |        |
-| Method                 |        |      |        |        |
-| Organization           |        |      |        |        |
-| Person                 |        |      |        |        |
-| ProcessingLevel        |        |      |        |        |
-| RelatedAction          |        |      |        |        |
-| Result                 |        |      |        |        |
-| SamplingFeature        |        |      |        |        |
-| Unit                   |        |      |        |        |
-|                        |        |      |        |        |
+* Import data
+* Run CV importer
+* Set import default values
+* Create instance for new data
+* Set new data to be null
+* Throw exception for new data
+* Receive warning for new data
+* See info messages
+* See warning messages
+* See error messages
 
 # Roles
 A role is a collection of permissions, and possibly other roles. Each role is granted access to certain resources.
