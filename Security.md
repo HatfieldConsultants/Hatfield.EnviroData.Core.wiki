@@ -1,12 +1,21 @@
 # Permissions
 
-* Import data
+## Importing data
+* Import ESDAT
+* Import using local file
+* Import using http
+* Import using ftp
+* Import using network file
+
+## Importer & Default values
 * Run CV importer
 * Set import default values
 * Create instance for new data
 * Set new data to be null
 * Throw exception for new data
 * Receive warning for new data
+
+## Messages & Logging
 * See info messages
 * See warning messages
 * See error messages
