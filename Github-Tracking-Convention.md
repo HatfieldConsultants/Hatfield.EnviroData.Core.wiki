@@ -13,7 +13,7 @@ Always include the issue number in the comments section:
 # Issues
 
 Issues will be centrally managed from the Hatfield.EnviroData.Core project.
---  Please add 3 tags to each issue, representing issue type, module, and sprint (milestone)
+ --  Please add 3 tags to each issue, representing issue type, module, and sprint (milestone)
 
 Only child issues should reference their parents (and not the other way around). The only exception is when manually [closing issues](#closing-issues).
 
