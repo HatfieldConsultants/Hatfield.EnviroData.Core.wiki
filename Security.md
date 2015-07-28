@@ -1,24 +1,8 @@
 # Permissions
 
-## Importing data
-* Import ESDAT
-* Import using local file
-* Import using http
-* Import using ftp
-* Import using network file
-
-## Importer & Default values
+* Import data
 * Run CV importer
-* Set import default values
-* Create instance for new data
-* Set new data to be null
-* Throw exception for new data
-* Receive warning for new data
-
-## Messages & Logging
-* See info messages
-* See warning messages
-* See error messages
+* Set converter default values
 
 # Roles
 A role is a collection of permissions, and possibly other roles. Each role is granted access to certain resources.
