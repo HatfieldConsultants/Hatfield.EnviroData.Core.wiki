@@ -1,3 +1,7 @@
+#CQRS and Event Sourcing
+
+We have just learned about CQRS and Event Sourcing, and believe this is the design paradigm needed for EnviroData versioning (due to the audit log paradigm). The remainder of this article is not necessarily complete, so be warned!
+
 # Discussion
 
 The goal of versioning data is to track all changes made to the data, allowing auditing of changes and for non-linear multi-level undo to be done. Hence all commands executed on the database should a) be persisted, and b) implement both Do() and UnDo() functions. For Do() functions, only **inserts** are allowed on versioned entities (no **updates**).
