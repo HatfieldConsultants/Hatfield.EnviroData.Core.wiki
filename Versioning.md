@@ -5,6 +5,7 @@ The goal of versioning data is to track all changes made to the data, allowing a
 An approach to managing revisions would be to track actions on **core** objects. For this project, the core objects would be Project/Facility > Site > Sample > Measurement.
 
 ## Design Pattern References:
+* CQRS and Event Sourcing: https://www.youtube.com/watch?v=JHGkaShoyNs http://www.infoq.com/news/2014/09/greg-young-event-sourcing
 * Command design pattern for multi-level undo: http://en.wikipedia.org/wiki/Command_pattern
 * Memento design pattern: http://en.wikipedia.org/wiki/Memento_pattern 
 * Temporal Patterns: http://martinfowler.com/eaaDev/timeNarrative.html
