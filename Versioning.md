@@ -1,7 +1,7 @@
-#Versioning Goals
+#EnviroData Versioning Goals
 
 The goals of EnviroData's Versioning system are as follows:
-* allow all changes to datasets to be tracked (and migrated) back to previous states (provenance)
+* allow all changes to datasets to be tracked (and migrated) back to previous states (provenance). In particular, quality assurance changes can be rolled-forward, and rolled-back.
 * keep an audit record of changes made to all datasets 
 
 #CQRS and Event Sourcing
