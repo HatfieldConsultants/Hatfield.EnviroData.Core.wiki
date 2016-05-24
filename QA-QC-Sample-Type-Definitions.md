@@ -1,8 +1,9 @@
-Here are some Sample Type Definitions.
+QAQC information provides an estimate of the total uncertainty and degree of contamination associated with the data. Total uncertainty is the variability (precision plus bias) associated with the sample collection and sample analyses. An allowable upper limit on total uncertainty (i.e., data quality objectives) should be established for each program and this value should not be exceeded. The limit will reflect the required level of confidence in the data and is arrived at with the assistance of a statistician (an example of the required level of confidence might be - 95% confidence that the data are within 30% of the true conditions). In those instances where the level is exceeded, all associated sample values (or outliers) must be flagged in both the database and in the final report. The decision whether to use data that fail to meet the prescribed data quality objectives is a matter of discretion, but all data must be included in the report. The authors must identify and provide the rationale for the exclusion of any data from interpretation.
 
 References:
 * [AGAT labs](http://www.agatlabs.com/cms/files/projects/1/documents/UnderstandingQuality.pdf)
 * [AESRD](http://esrd.alberta.ca/water/programs-and-services/surface-water-quality-program/documents/QualityAssuranceSurfaceWater-Jul2006.pdf)
+* [BC MELP](https://www.for.gov.bc.ca/hts/risc/pubs/aquatic/interp/index.htm)
 
 Table:  General guidelines for types of quality control samples and their frequency
 
